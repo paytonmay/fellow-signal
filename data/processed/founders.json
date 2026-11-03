@@ -721,7 +721,21 @@
   "Unspent": [
     {
       "name": "Katie Williamson",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Katie Williamson",
+      "institution": null,
+      "training_institution": null,
+      "affiliations": [],
+      "field": "Environmental Science",
+      "works_count": 4,
+      "cited_by_count": 0,
+      "h_index": 0,
+      "pre_founding_topics": [
+        "Workplace Health and Well-being",
+        "Disaster Management and Resilience"
+      ],
+      "first_pub_year": 2012,
+      "years_to_founding": 13
     }
   ],
   "VectorWave": [
@@ -1125,7 +1139,62 @@
   "Heliotrope Photonics": [
     {
       "name": "Minh Tran",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Nghia Minh Tran",
+      "institution": "Children's Hospital 1",
+      "training_institution": "Can Tho University of Medicine and Pharmacy",
+      "affiliations": [
+        {
+          "name": "Can Tho University of Medicine and Pharmacy",
+          "type": "education",
+          "country": "VN",
+          "since": 2022
+        },
+        {
+          "name": "University of Washington",
+          "type": "education",
+          "country": "US",
+          "since": 2024
+        },
+        {
+          "name": "Institute for Health Metrics and Evaluation",
+          "type": "facility",
+          "country": "US",
+          "since": 2024
+        },
+        {
+          "name": "University of Technology Sydney",
+          "type": "education",
+          "country": "AU",
+          "since": 2025
+        },
+        {
+          "name": "Children's Hospital 1",
+          "type": "healthcare",
+          "country": "VN",
+          "since": 2025
+        },
+        {
+          "name": "Taipei Medical University",
+          "type": "education",
+          "country": "TW",
+          "since": 2025
+        }
+      ],
+      "field": "Health Professions",
+      "works_count": 24,
+      "cited_by_count": 19622,
+      "h_index": 15,
+      "pre_founding_topics": [
+        "Medication Adherence and Compliance",
+        "Spine and Intervertebral Disc Pathology",
+        "Cardiovascular Health and Risk Factors",
+        "Insurance, Mortality, Demography, Risk Management",
+        "Global Health and Epidemiology",
+        "Pneumonia and Respiratory Infections"
+      ],
+      "first_pub_year": 2022,
+      "years_to_founding": 2
     }
   ],
   "HiT Nano": [
@@ -1218,7 +1287,62 @@
   "LumiStrain, Inc.": [
     {
       "name": "Wei Meng",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Wei Meng",
+      "institution": "North China University of Science and Technology",
+      "training_institution": "Peking University",
+      "affiliations": [
+        {
+          "name": "Peking University",
+          "type": "education",
+          "country": "CN",
+          "since": 1988
+        },
+        {
+          "name": "Chinese Research Academy of Environmental Sciences",
+          "type": "nonprofit",
+          "country": "CN",
+          "since": 2004
+        },
+        {
+          "name": "University of Electronic Science and Technology of China",
+          "type": "education",
+          "country": "CN",
+          "since": 2009
+        },
+        {
+          "name": "Tsinghua University",
+          "type": "education",
+          "country": "CN",
+          "since": 2009
+        },
+        {
+          "name": "Tianjin University of Commerce",
+          "type": "education",
+          "country": "CN",
+          "since": 2011
+        },
+        {
+          "name": "Chinese Academy of Sciences",
+          "type": "government",
+          "country": "CN",
+          "since": 2013
+        }
+      ],
+      "field": "Energy",
+      "works_count": 144,
+      "cited_by_count": 6707,
+      "h_index": 43,
+      "pre_founding_topics": [
+        "Physics of Superconductivity and Magnetism",
+        "Liquid Crystal Research Advancements",
+        "Marine and coastal ecosystems",
+        "Water resources management and optimization",
+        "Environmental Toxicology and Ecotoxicology",
+        "Aquatic Ecosystems and Phytoplankton Dynamics"
+      ],
+      "first_pub_year": 1988,
+      "years_to_founding": 36
     }
   ],
   "Manifest Technologies": [
@@ -3051,7 +3175,18 @@
   "Morphosis": [
     {
       "name": "Will Liberti",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Will Liberti",
+      "institution": null,
+      "training_institution": null,
+      "affiliations": [],
+      "field": "Neuroscience",
+      "works_count": 1,
+      "cited_by_count": 0,
+      "h_index": 0,
+      "pre_founding_topics": [],
+      "first_pub_year": 2025,
+      "years_to_founding": -2
     }
   ],
   "Novel Farms": [
@@ -3167,7 +3302,27 @@
   "OsRostrum Inc": [
     {
       "name": "Catie McVey",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Catie McVey",
+      "institution": "University of California, Davis",
+      "training_institution": "University of California, Davis",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "type": "education",
+          "country": "US",
+          "since": 2020
+        }
+      ],
+      "field": "Computer Science",
+      "works_count": 1,
+      "cited_by_count": 3,
+      "h_index": 1,
+      "pre_founding_topics": [
+        "Advanced Clustering Algorithms Research"
+      ],
+      "first_pub_year": 2020,
+      "years_to_founding": 3
     }
   ],
   "Pascal": [
@@ -6106,7 +6261,18 @@
   "GigaCrop": [
     {
       "name": "Chris Eiben",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Chris Eiben",
+      "institution": null,
+      "training_institution": null,
+      "affiliations": [],
+      "field": "Engineering",
+      "works_count": 2,
+      "cited_by_count": 1,
+      "h_index": 1,
+      "pre_founding_topics": [],
+      "first_pub_year": 2024,
+      "years_to_founding": -4
     }
   ],
   "Irradiant Technologies": [
@@ -6494,7 +6660,18 @@
   "Umaro Foods": [
     {
       "name": "Amanda Stiles",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Amanda Stiles",
+      "institution": null,
+      "training_institution": null,
+      "affiliations": [],
+      "field": "Agricultural and Biological Sciences",
+      "works_count": 1,
+      "cited_by_count": 0,
+      "h_index": 0,
+      "pre_founding_topics": [],
+      "first_pub_year": 2022,
+      "years_to_founding": -2
     }
   ],
   "Zanskar": [
@@ -8338,7 +8515,25 @@
   "Visolis": [
     {
       "name": "Deepak Dugar",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Deepak Dugar",
+      "institution": "Visolis (United States)",
+      "training_institution": "Visolis (United States)",
+      "affiliations": [
+        {
+          "name": "Visolis (United States)",
+          "type": "company",
+          "country": "US",
+          "since": 2025
+        }
+      ],
+      "field": "Environmental Science",
+      "works_count": 1,
+      "cited_by_count": 0,
+      "h_index": 0,
+      "pre_founding_topics": [],
+      "first_pub_year": 2025,
+      "years_to_founding": -10
     }
   ]
 }

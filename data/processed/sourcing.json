@@ -1,123 +1,123 @@
 {
   "areas": [
     {
-      "topic": "Advanced Battery Technologies Research",
-      "id": "T10663",
+      "topic": "Advanced Battery Materials and Technologies",
+      "id": "T10281",
       "field": "Engineering",
-      "research_growth": 3.08,
+      "research_growth": 1.58,
       "activate_present": true,
       "funding_phrase": "rising (x20, $691M)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Sandia National Laboratories",
+          "name": "Argonne National Laboratory",
           "type": "facility",
-          "recent": 113,
-          "growth": 1.2,
-          "spec": 6.0,
-          "score": 10.273347050257417
-        },
-        {
-          "name": "University of California, Merced",
-          "type": "education",
-          "recent": 43,
-          "growth": 3,
-          "spec": 4.5,
-          "score": 8.65383464154127
-        },
-        {
-          "name": "University of Michigan\u2013Dearborn",
-          "type": "education",
-          "recent": 51,
-          "growth": 1.2,
-          "spec": 20.1,
-          "score": 8.567797858392558
-        },
-        {
-          "name": "Idaho National Laboratory",
-          "type": "facility",
-          "recent": 64,
-          "growth": 1.4,
-          "spec": 8.8,
-          "score": 8.370720539410625
-        },
-        {
-          "name": "Texas Tech University",
-          "type": "education",
-          "recent": 57,
-          "growth": 3,
-          "spec": 2.3,
-          "score": 8.283953665968983
-        },
-        {
-          "name": "University of California, Davis",
-          "type": "education",
-          "recent": 75,
-          "growth": 3.0,
-          "spec": 1.1,
-          "score": 7.450821306065803
+          "recent": 360,
+          "growth": 1.1,
+          "spec": 14.2,
+          "score": 47.247880565661696
         },
         {
           "name": "Oak Ridge National Laboratory",
           "type": "facility",
-          "recent": 87,
-          "growth": 1.6,
-          "spec": 2.9,
-          "score": 7.420123030949363
+          "recent": 291,
+          "growth": 1.5,
+          "spec": 8.9,
+          "score": 41.75825319508668
         },
         {
-          "name": "University of South Carolina",
+          "name": "National Synchrotron Light Source II",
+          "type": "facility",
+          "recent": 71,
+          "growth": 2.4,
+          "spec": 46.3,
+          "score": 37.40906007885599
+        },
+        {
+          "name": "Center for Integrated Nanotechnologies",
+          "type": "facility",
+          "recent": 53,
+          "growth": 3,
+          "spec": 37.6,
+          "score": 30.837528407255263
+        },
+        {
+          "name": "Brookhaven National Laboratory",
+          "type": "facility",
+          "recent": 136,
+          "growth": 1.6,
+          "spec": 11.4,
+          "score": 23.835981912498927
+        },
+        {
+          "name": "University of Chicago",
           "type": "education",
-          "recent": 63,
-          "growth": 2.2,
-          "spec": 2.4,
-          "score": 7.006231957178196
+          "recent": 138,
+          "growth": 3,
+          "spec": 2.1,
+          "score": 18.99011917961704
+        },
+        {
+          "name": "The University of Texas at Austin",
+          "type": "education",
+          "recent": 283,
+          "growth": 1.0,
+          "spec": 4.6,
+          "score": 18.474270478024955
+        },
+        {
+          "name": "Sandia National Laboratories",
+          "type": "facility",
+          "recent": 113,
+          "growth": 1.9,
+          "spec": 6.4,
+          "score": 16.687850306227045
         }
       ],
       "bottlenecks": [
         {
-          "term": "efficiency",
-          "count": 12,
+          "term": "stability",
+          "count": 24,
           "samples": [
-            "A Comprehensive Review of Power Converter Topologies and Control Methods for Electric Vehicle Fast Charging Applications",
-            "Review of Electric Vehicle Charging Technologies, Standards, Architectures, and Converter Configurations",
-            "A review of battery energy storage systems and advanced battery management system for different applications: Challenges and recommendations"
-          ]
-        },
-        {
-          "term": "degradation",
-          "count": 10,
-          "samples": [
-            "Physics-informed neural network for lithium-ion battery degradation stable modeling and prognosis",
-            "Application of Electrochemical Impedance Spectroscopy to Degradation and Aging Research of Lithium-Ion Batteries",
-            "Deep learning to estimate lithium-ion battery state of health without additional degradation experiments"
+            "Designing better electrolytes",
+            "Ether-based electrolytes for sodium ion batteries",
+            "Solid-state lithium batteries: Safety and prospects"
           ]
         },
         {
           "term": "cost",
-          "count": 10,
+          "count": 15,
           "samples": [
-            "A Comprehensive Review of Power Converter Topologies and Control Methods for Electric Vehicle Fast Charging Applications",
-            "Lithium-Ion Batteries\u2014The Crux of Electric Vehicles with Opportunities and Challenges",
-            "Bidirectional Onboard Chargers for Electric Vehicles: State-of-the-Art and Future Trends"
+            "Ionic Conduction in Polymer\u2010Based Solid Electrolytes",
+            "Ether-based electrolytes for sodium ion batteries",
+            "Recent Advances and Strategies toward Polysulfides Shuttle Inhibition for High\u2010Performance Li\u2013S Batteries"
           ]
         },
         {
-          "term": "lifetime",
-          "count": 9,
+          "term": "efficiency",
+          "count": 11,
           "samples": [
-            "Immersion cooling for lithium-ion batteries \u2013 A review",
-            "Battery thermal management systems: Recent progress and challenges",
-            "Grid-connected battery energy storage system: a review on application and integration"
+            "Ether-based electrolytes for sodium ion batteries",
+            "Fluorinated ether electrolyte with controlled solvation structure for high voltage lithium metal batteries",
+            "Advances in the Development of Single\u2010Atom Catalysts for High\u2010Energy\u2010Density Lithium\u2013Sulfur Batteries"
           ]
         },
         {
-          "term": "stability",
-          "count": 6,
+          "term": "degradation",
+          "count": 4,
           "samples": [
-            "Immersion cooling for lithium-ion batteries \u2013 A review",
-            "Energy storage technologies: An integrated survey of developments, global economical/environmental effects, optimal scheduling model, and sustainable ",
-            "Review of Electric Vehicle Charging Technologies, Standards, Architectures, and Converter Configurations"
+            "Self-assembled monolayers direct a LiF-rich interphase toward long-life lithium metal batteries",
+            "Understanding the Catalytic Kinetics of Polysulfide Redox Reactions on Transition Metal Compounds in Li\u2013S Batteries",
+            "P\u2010Doped NiTe 2 with Te\u2010Vacancies in Lithium\u2013Sulfur Batteries Prevents Shuttling and Promotes Polysulfide Conversion"
+          ]
+        },
+        {
+          "term": "corrosion",
+          "count": 4,
+          "samples": [
+            "Opportunities of Flexible and Portable Electrochemical Devices for Energy Storage: Expanding the Spotlight onto Semi-solid/Solid Electrolytes",
+            "Designing an asymmetric ether-like lithium salt to enable fast-cycling high-energy lithium metal batteries",
+            "Tailoring polymer electrolyte ionic conductivity for production of low- temperature operating quasi-all-solid-state lithium metal batteries"
           ]
         }
       ],
@@ -125,16 +125,16 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "matched keyword",
-        "abstract_coverage": 0.51
+        "abstract_coverage": 0.68
       },
-      "why_now": "The field's share of publications is up ~3.08x over the past several years; the federal funding signal is rising (x20, $691M); Activate is already in this space. Recurring bottlenecks: efficiency, degradation, cost.",
+      "why_now": "The field's share of publications is up ~1.58x over the past several years; the federal funding signal is rising (x20, $691M); Activate is already in this space. Recurring bottlenecks: stability, cost, efficiency.",
       "n_works": 120
     },
     {
       "topic": "Concrete and Cement Materials Research",
       "id": "T10033",
       "field": "Engineering",
-      "research_growth": 2.35,
+      "research_growth": 1.07,
       "activate_present": true,
       "funding_phrase": "newly present (~$176M)",
       "orphan": false,
@@ -142,66 +142,66 @@
         {
           "name": "Missouri University of Science and Technology",
           "type": "education",
-          "recent": 111,
-          "growth": 1.7,
-          "spec": 17.0,
-          "score": 23.983309365552437
-        },
-        {
-          "name": "Texas State University",
-          "type": "education",
-          "recent": 69,
-          "growth": 2.1,
-          "spec": 7.8,
-          "score": 12.728271105940127
+          "recent": 128,
+          "growth": 2.0,
+          "spec": 20.5,
+          "score": 36.68566421981695
         },
         {
           "name": "The University of Texas at Arlington",
           "type": "education",
-          "recent": 78,
-          "growth": 2.0,
-          "spec": 6.0,
-          "score": 12.07071579982612
+          "recent": 85,
+          "growth": 3,
+          "spec": 6.8,
+          "score": 21.089510232825823
         },
         {
-          "name": "Stevens Institute of Technology",
+          "name": "Texas State University",
           "type": "education",
-          "recent": 29,
-          "growth": 3,
-          "spec": 3.9,
-          "score": 5.460719172283914
+          "recent": 73,
+          "growth": 1.8,
+          "spec": 8.7,
+          "score": 12.128959907911444
         },
         {
           "name": "Clarkson University",
           "type": "education",
-          "recent": 23,
-          "growth": 2.3,
-          "spec": 7.7,
-          "score": 4.652100710667422
-        },
-        {
-          "name": "Oregon State University",
-          "type": "education",
-          "recent": 67,
-          "growth": 1.4,
-          "spec": 2.3,
-          "score": 4.577029551580451
-        },
-        {
-          "name": "University of Illinois Urbana-Champaign",
-          "type": "education",
-          "recent": 72,
-          "growth": 1.8,
-          "spec": 1.0,
-          "score": 4.150694695843369
+          "recent": 24,
+          "growth": 3.0,
+          "spec": 8.6,
+          "score": 6.675447893926461
         },
         {
           "name": "Pennsylvania State University",
           "type": "education",
-          "recent": 60,
+          "recent": 73,
+          "growth": 2.4,
+          "spec": 1.0,
+          "score": 5.755763012108814
+        },
+        {
+          "name": "University of Illinois Urbana-Champaign",
+          "type": "education",
+          "recent": 77,
           "growth": 1.9,
-          "spec": 0.8,
-          "score": 3.289145246902201
+          "spec": 1.2,
+          "score": 4.974153509370853
+        },
+        {
+          "name": "Oregon State University",
+          "type": "education",
+          "recent": 63,
+          "growth": 1.7,
+          "spec": 1.9,
+          "score": 4.711164429952586
+        },
+        {
+          "name": "University of California, Los Angeles",
+          "type": "education",
+          "recent": 71,
+          "growth": 1.9,
+          "spec": 0.7,
+          "score": 3.4470642343802282
         }
       ],
       "bottlenecks": [
@@ -209,18 +209,27 @@
           "term": "durability",
           "count": 24,
           "samples": [
-            "Review on the deterioration and approaches to enhance the durability of concrete in the freeze\u2013thaw environment",
+            "A Comprehensive Review on the Ground Granulated Blast Furnace Slag (GGBS) in Concrete Production",
             "Durability Performance of Geopolymer Concrete: A Review",
-            "A Comprehensive Review on the Ground Granulated Blast Furnace Slag (GGBS) in Concrete Production"
+            "Fly ash for sustainable construction: A review of fly ash concrete and its beneficial use case studies"
           ]
         },
         {
           "term": "cost",
-          "count": 10,
+          "count": 9,
           "samples": [
             "Geopolymer concrete as a cleaner construction material: An overview on materials and structural performances",
             "Properties of geopolymers sourced from construction and demolition waste: A review",
             "Engineered geopolymer composites: A state-of-the-art review"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 3,
+          "samples": [
+            "Decarbonising cement and concrete production: Strategies, challenges and pathways for sustainable development",
+            "Production, characteristics, and utilization of rice husk ash in alkali activated materials: An overview of fresh and hardened state properties",
+            "Carbonation mechanisms and kinetics of lime-based binders: An overview"
           ]
         },
         {
@@ -233,19 +242,11 @@
           ]
         },
         {
-          "term": "stability",
+          "term": "sensitivity",
           "count": 2,
           "samples": [
-            "Stabilization of expansive soils using chemical additives: A review",
-            "Stability of hemicarbonate under cement paste-like conditions"
-          ]
-        },
-        {
-          "term": "degradation",
-          "count": 2,
-          "samples": [
-            "Decarbonising cement and concrete production: Strategies, challenges and pathways for sustainable development",
-            "Production, characteristics, and utilization of rice husk ash in alkali activated materials: An overview of fresh and hardened state properties"
+            "One part alkali activated materials: A state-of-the-art review",
+            "Estimating compressive strength of lightweight foamed concrete using neural, genetic and ensemble machine learning approaches"
           ]
         }
       ],
@@ -255,230 +256,91 @@
         "funding_match": "matched keyword",
         "abstract_coverage": 0.46
       },
-      "why_now": "The field's share of publications is up ~2.35x over the past several years; the federal funding signal is newly present (~$176M); Activate is already in this space. Recurring bottlenecks: durability, cost, efficiency.",
-      "n_works": 120
-    },
-    {
-      "topic": "Advancements in Battery Materials",
-      "id": "T10018",
-      "field": "Engineering",
-      "research_growth": 1.75,
-      "activate_present": true,
-      "funding_phrase": "rising (x20, $691M)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "Argonne National Laboratory",
-          "type": "facility",
-          "recent": 763,
-          "growth": 1.0,
-          "spec": 27.9,
-          "score": 127.58228922963602
-        },
-        {
-          "name": "Oak Ridge National Laboratory",
-          "type": "facility",
-          "recent": 308,
-          "growth": 1.0,
-          "spec": 10.3,
-          "score": 30.455474681021073
-        },
-        {
-          "name": "Brookhaven National Laboratory",
-          "type": "facility",
-          "recent": 264,
-          "growth": 0.8,
-          "spec": 19.8,
-          "score": 29.878776634644872
-        },
-        {
-          "name": "Northeastern University",
-          "type": "education",
-          "recent": 153,
-          "growth": 3,
-          "spec": 4.1,
-          "score": 29.272938639600483
-        },
-        {
-          "name": "Stanford Synchrotron Radiation Lightsource",
-          "type": "facility",
-          "recent": 96,
-          "growth": 1.0,
-          "spec": 74.2,
-          "score": 26.9915606327206
-        },
-        {
-          "name": "SLAC National Accelerator Laboratory",
-          "type": "facility",
-          "recent": 155,
-          "growth": 0.8,
-          "spec": 16.0,
-          "score": 15.682907694231382
-        },
-        {
-          "name": "Lawrence Berkeley National Laboratory",
-          "type": "facility",
-          "recent": 315,
-          "growth": 0.7,
-          "spec": 4.3,
-          "score": 14.49847103080946
-        },
-        {
-          "name": "University of Chicago",
-          "type": "education",
-          "recent": 114,
-          "growth": 3,
-          "spec": 1.5,
-          "score": 13.172233521681871
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "stability",
-          "count": 22,
-          "samples": [
-            "Designing better electrolytes",
-            "Ether-based electrolytes for sodium ion batteries",
-            "Direct regeneration of degraded lithium-ion battery cathodes with a multifunctional organic lithium salt"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 21,
-          "samples": [
-            "High\u2010Energy Lithium\u2010Ion Batteries: Recent Progress and a Promising Future in Applications",
-            "A non-academic perspective on the future of lithium-based batteries",
-            "Advanced Anode Materials for Rechargeable Sodium-Ion Batteries"
-          ]
-        },
-        {
-          "term": "efficiency",
-          "count": 12,
-          "samples": [
-            "Ether-based electrolytes for sodium ion batteries",
-            "Fluorinated ether electrolyte with controlled solvation structure for high voltage lithium metal batteries",
-            "Advancing energy storage: The future trajectory of lithium-ion battery technologies"
-          ]
-        },
-        {
-          "term": "degradation",
-          "count": 7,
-          "samples": [
-            "Origin of structural degradation in Li-rich layered oxide cathode",
-            "Review\u2014\u201cKnees\u201d in Lithium-Ion Battery Aging Trajectories",
-            "Layered Oxide Cathodes for Sodium-Ion Batteries: Storage Mechanism, Electrochemistry, and Techno-economics"
-          ]
-        },
-        {
-          "term": "lifetime",
-          "count": 3,
-          "samples": [
-            "Review\u2014\u201cKnees\u201d in Lithium-Ion Battery Aging Trajectories",
-            "Solid-state batteries: The critical role of mechanics",
-            "Electron and Ion Transport in Lithium and Lithium-Ion Battery Negative and Positive Composite Electrodes"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "matched keyword",
-        "abstract_coverage": 0.68
-      },
-      "why_now": "The field's share of publications is up ~1.75x over the past several years; the federal funding signal is rising (x20, $691M); Activate is already in this space. Recurring bottlenecks: stability, cost, efficiency.",
+      "why_now": "The field's share of publications is up ~1.07x over the past several years; the federal funding signal is newly present (~$176M); Activate is already in this space. Recurring bottlenecks: durability, cost, degradation.",
       "n_works": 120
     },
     {
       "topic": "Genomics and Phylogenetic Studies",
       "id": "T10015",
       "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 4.5,
+      "research_growth": 1.08,
       "activate_present": true,
       "funding_phrase": "rising (x11, $1928M)",
       "orphan": false,
       "institutions": [
         {
-          "name": "University of California, Santa Cruz",
-          "type": "education",
-          "recent": 157,
-          "growth": 1.6,
-          "spec": 7.3,
-          "score": 21.26387234445398
-        },
-        {
-          "name": "National Center for Biotechnology Information",
-          "type": "facility",
-          "recent": 75,
-          "growth": 0.9,
-          "spec": 54.9,
-          "score": 15.885787192946006
-        },
-        {
           "name": "Rockefeller University",
           "type": "education",
-          "recent": 63,
-          "growth": 2.2,
-          "spec": 10.1,
-          "score": 13.728766666702787
+          "recent": 98,
+          "growth": 3,
+          "spec": 18.1,
+          "score": 39.507582663254205
         },
         {
-          "name": "Midwestern University",
+          "name": "University of California, Santa Cruz",
           "type": "education",
-          "recent": 43,
-          "growth": null,
-          "spec": 13.2,
-          "score": 9.875458757912947
+          "recent": 198,
+          "growth": 1.6,
+          "spec": 10.9,
+          "score": 32.26504149270147
+        },
+        {
+          "name": "Agricultural Research Service",
+          "type": "government",
+          "recent": 165,
+          "growth": 1.1,
+          "spec": 5.9,
+          "score": 14.06970828653428
         },
         {
           "name": "Howard Hughes Medical Institute",
           "type": "facility",
-          "recent": 117,
-          "growth": 1.0,
-          "spec": 5.1,
-          "score": 8.294099431624316
-        },
-        {
-          "name": "University of California, Berkeley",
-          "type": "education",
-          "recent": 188,
-          "growth": 1.1,
-          "spec": 1.5,
-          "score": 8.176305841839383
+          "recent": 128,
+          "growth": 1.2,
+          "spec": 7.5,
+          "score": 13.781612589178089
         },
         {
           "name": "National Institutes of Health",
           "type": "government",
-          "recent": 165,
-          "growth": 0.8,
-          "spec": 2.6,
-          "score": 6.874815013588268
+          "recent": 220,
+          "growth": 1.1,
+          "spec": 2.9,
+          "score": 12.85766004484722
         },
         {
-          "name": "Joint Genome Institute",
-          "type": "facility",
-          "recent": 95,
-          "growth": 0.9,
-          "spec": 6.7,
-          "score": 6.816345084541003
+          "name": "Pennsylvania State University",
+          "type": "education",
+          "recent": 152,
+          "growth": 1.8,
+          "spec": 2.2,
+          "score": 12.561095775512644
+        },
+        {
+          "name": "United States Department of Agriculture",
+          "type": "government",
+          "recent": 140,
+          "growth": 1.3,
+          "spec": 4.4,
+          "score": 11.83845550455963
+        },
+        {
+          "name": "Smithsonian Institution",
+          "type": "government",
+          "recent": 107,
+          "growth": 1.3,
+          "spec": 7.1,
+          "score": 11.495486770715187
         }
       ],
       "bottlenecks": [
         {
           "term": "throughput",
-          "count": 6,
+          "count": 7,
           "samples": [
             "Next-Generation Sequencing Technology: Current Trends and Advancements",
-            "SeqKit2: A Swiss army knife for sequence and alignment processing",
-            "BWA-MEME: BWA-MEM emulated with a machine learning approach"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 5,
-          "samples": [
-            "Ultrafast one\u2010pass FASTQ data preprocessing, quality control, and deduplication using fastp",
-            "Next-Generation Sequencing Technology: Current Trends and Advancements",
-            "Dali server: structural unification of protein families"
+            "Analysing high-throughput sequencing data in Python with HTSeq 2.0",
+            "Automated assembly scaffolding using RagTag elevates a new tomato system for high-throughput genome editing"
           ]
         },
         {
@@ -488,6 +350,15 @@
             "Ultrafast one\u2010pass FASTQ data preprocessing, quality control, and deduplication using fastp",
             "Rapid and sensitive detection of genome contamination at scale with FCS-GX",
             "Database resources of the National Center for Biotechnology Information"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 4,
+          "samples": [
+            "Ultrafast one\u2010pass FASTQ data preprocessing, quality control, and deduplication using fastp",
+            "Next-Generation Sequencing Technology: Current Trends and Advancements",
+            "How genomics can help biodiversity conservation"
           ]
         },
         {
@@ -501,10 +372,9 @@
         },
         {
           "term": "sensitivity",
-          "count": 3,
+          "count": 2,
           "samples": [
             "Next-Generation Sequencing Technology: Current Trends and Advancements",
-            "High-coverage whole-genome sequencing of the expanded 1000 Genomes Project cohort including 602 trios",
             "Rapid and sensitive detection of genome contamination at scale with FCS-GX"
           ]
         }
@@ -513,125 +383,16 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "matched keyword",
-        "abstract_coverage": 0.92
+        "abstract_coverage": 0.91
       },
-      "why_now": "The field's share of publications is up ~4.5x over the past several years; the federal funding signal is rising (x11, $1928M); Activate is already in this space. Recurring bottlenecks: throughput, cost, contamination.",
-      "n_works": 120
-    },
-    {
-      "topic": "Cancer Genomics and Diagnostics",
-      "id": "T11287",
-      "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 2.26,
-      "activate_present": true,
-      "funding_phrase": "rising (x11, $1928M)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "Memorial Sloan Kettering Cancer Center",
-          "type": "healthcare",
-          "recent": 576,
-          "growth": 1.1,
-          "spec": 16.8,
-          "score": 81.72359215952821
-        },
-        {
-          "name": "The University of Texas MD Anderson Cancer Center",
-          "type": "healthcare",
-          "recent": 623,
-          "growth": 0.9,
-          "spec": 13.4,
-          "score": 67.05056849603336
-        },
-        {
-          "name": "Dana-Farber Cancer Institute",
-          "type": "facility",
-          "recent": 486,
-          "growth": 0.9,
-          "spec": 18.3,
-          "score": 60.22927994559602
-        },
-        {
-          "name": "Sidney Kimmel Comprehensive Cancer Center",
-          "type": "facility",
-          "recent": 166,
-          "growth": 1.5,
-          "spec": 35.3,
-          "score": 47.5211799836938
-        },
-        {
-          "name": "Weill Cornell Medicine",
-          "type": "education",
-          "recent": 331,
-          "growth": 1.4,
-          "spec": 8.3,
-          "score": 41.026459761681814
-        },
-        {
-          "name": "Harvard University",
-          "type": "education",
-          "recent": 618,
-          "growth": 1.1,
-          "spec": 2.1,
-          "score": 31.126061034632357
-        },
-        {
-          "name": "National Cancer Institute",
-          "type": "government",
-          "recent": 314,
-          "growth": 0.8,
-          "spec": 14.8,
-          "score": 30.02022599977263
-        },
-        {
-          "name": "Johns Hopkins University",
-          "type": "education",
-          "recent": 373,
-          "growth": 1.3,
-          "spec": 2.7,
-          "score": 25.46470768750553
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "sensitivity",
-          "count": 9,
-          "samples": [
-            "Molecular Biomarkers in Cancer",
-            "A Cell-free DNA Blood-Based Test for Colorectal Cancer Screening",
-            "Clinical and analytical validation of FoundationOne\u00aeCDx, a comprehensive genomic profiling assay for solid tumors"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 2,
-          "samples": [
-            "Recommendations for the use of next-generation sequencing (NGS) for patients with advanced cancer in 2024: a report from the ESMO Precision Medicine W",
-            "Detecting Liver Cancer Using Cell-Free DNA Fragmentomes"
-          ]
-        },
-        {
-          "term": "throughput",
-          "count": 1,
-          "samples": [
-            "The application of long-read sequencing in clinical settings"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "matched keyword",
-        "abstract_coverage": 0.77
-      },
-      "why_now": "The field's share of publications is up ~2.26x over the past several years; the federal funding signal is rising (x11, $1928M); Activate is already in this space. Recurring bottlenecks: sensitivity, cost, throughput.",
+      "why_now": "The field's share of publications is up ~1.08x over the past several years; the federal funding signal is rising (x11, $1928M); Activate is already in this space. Recurring bottlenecks: throughput, contamination, cost.",
       "n_works": 120
     },
     {
       "topic": "Advanced Photocatalysis Techniques",
       "id": "T10078",
       "field": "Energy",
-      "research_growth": 2.64,
+      "research_growth": 1.48,
       "activate_present": true,
       "funding_phrase": "rising (x9, $61M)",
       "orphan": false,
@@ -639,72 +400,72 @@
         {
           "name": "New Jersey Institute of Technology",
           "type": "education",
-          "recent": 37,
-          "growth": 2.1,
-          "spec": 4.3,
-          "score": 5.01583900852512
+          "recent": 38,
+          "growth": 2.5,
+          "spec": 4.9,
+          "score": 6.7248506726116535
         },
         {
           "name": "Kean University",
           "type": "education",
-          "recent": 18,
+          "recent": 26,
           "growth": null,
-          "spec": 9.2,
-          "score": 3.4596553270581847
-        },
-        {
-          "name": "Illinois Institute of Technology",
-          "type": "education",
-          "recent": 18,
-          "growth": null,
-          "spec": 2.8,
-          "score": 1.8973665961010275
-        },
-        {
-          "name": "Pennsylvania State University",
-          "type": "education",
-          "recent": 53,
-          "growth": 1.2,
-          "spec": 0.7,
-          "score": 1.6255430002593692
-        },
-        {
-          "name": "Georgia Institute of Technology",
-          "type": "education",
-          "recent": 58,
-          "growth": 0.8,
-          "spec": 1.1,
-          "score": 1.610177401176645
+          "spec": 13.7,
+          "score": 6.078138941322069
         },
         {
           "name": "North Carolina Central University",
           "type": "education",
-          "recent": 9,
+          "recent": 17,
           "growth": null,
-          "spec": 7.0,
-          "score": 1.505820743639533
+          "spec": 13.4,
+          "score": 3.943027815579086
         },
         {
-          "name": "Rice University",
-          "type": "education",
-          "recent": 37,
-          "growth": 0.9,
-          "spec": 1.8,
-          "score": 1.4887888722232459
+          "name": "Lawrence Berkeley National Laboratory",
+          "type": "facility",
+          "recent": 94,
+          "growth": 1.0,
+          "spec": 1.1,
+          "score": 2.9337544326791973
         },
         {
-          "name": "University of California, Santa Barbara",
+          "name": "Yale University",
           "type": "education",
-          "recent": 25,
-          "growth": 2.1,
+          "recent": 58,
+          "growth": 1.9,
+          "spec": 0.6,
+          "score": 2.703219320221221
+        },
+        {
+          "name": "Georgia Institute of Technology",
+          "type": "education",
+          "recent": 60,
+          "growth": 1.1,
+          "spec": 1.2,
+          "score": 2.247399671013515
+        },
+        {
+          "name": "Texas A&M University",
+          "type": "education",
+          "recent": 51,
+          "growth": 1.5,
           "spec": 0.8,
-          "score": 1.471210164307224
+          "score": 2.2429369631369407
+        },
+        {
+          "name": "University of North Carolina at Chapel Hill",
+          "type": "education",
+          "recent": 49,
+          "growth": 2.0,
+          "spec": 0.5,
+          "score": 2.1988023564918087
         }
       ],
       "bottlenecks": [
         {
           "term": "efficiency",
-          "count": 32,
+          "count": 31,
           "samples": [
             "Solar-to-hydrogen efficiency of more than 9% in photocatalytic water splitting",
             "Solar-Driven Hydrogen Production: Recent Advances, Challenges, and Future Perspectives",
@@ -712,30 +473,30 @@
           ]
         },
         {
-          "term": "degradation",
-          "count": 19,
+          "term": "selectivity",
+          "count": 18,
           "samples": [
-            "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+            "Unraveling the dual defect sites in graphite carbon nitride for ultra-high photocatalytic H 2 O 2 evolution",
+            "Engineering Single-Atom Active Sites on Covalent Organic Frameworks for Boosting CO 2 Photoreduction",
+            "Developing Ni single-atom sites in carbon nitride for efficient photocatalytic H2O2 production"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 14,
+          "samples": [
             "Photocatalytic Dye Degradation from Textile Wastewater: A Review",
-            "A Review on Photocatalysis Used For Wastewater Treatment: Dye Degradation"
+            "A Review on Photocatalysis Used For Wastewater Treatment: Dye Degradation",
+            "Photo-Fenton degradation of tetracycline over Z-scheme Fe-g-C3N4/Bi2WO6 heterojunctions: Mechanism insight, degradation pathways and DFT calculation"
           ]
         },
         {
           "term": "cost",
-          "count": 16,
-          "samples": [
-            "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
-            "Non-Noble Plasmonic Metal-Based Photocatalysts",
-            "Protruding Pt single-sites on hexagonal ZnIn2S4 to accelerate photocatalytic hydrogen evolution"
-          ]
-        },
-        {
-          "term": "selectivity",
           "count": 13,
           "samples": [
-            "Unraveling the dual defect sites in graphite carbon nitride for ultra-high photocatalytic H 2 O 2 evolution",
-            "Water decontamination via nonradical process by nanoconfined Fenton-like catalysts",
-            "Developing Ni single-atom sites in carbon nitride for efficient photocatalytic H2O2 production"
+            "Non-Noble Plasmonic Metal-Based Photocatalysts",
+            "Protruding Pt single-sites on hexagonal ZnIn2S4 to accelerate photocatalytic hydrogen evolution",
+            "Single-atom Cu anchored catalysts for photocatalytic renewable H2 production with a quantum efficiency of 56%"
           ]
         },
         {
@@ -754,14 +515,14 @@
         "funding_match": "matched keyword",
         "abstract_coverage": 0.6
       },
-      "why_now": "The field's share of publications is up ~2.64x over the past several years; the federal funding signal is rising (x9, $61M); Activate is already in this space. Recurring bottlenecks: efficiency, degradation, cost.",
+      "why_now": "The field's share of publications is up ~1.48x over the past several years; the federal funding signal is rising (x9, $61M); Activate is already in this space. Recurring bottlenecks: efficiency, selectivity, degradation.",
       "n_works": 120
     },
     {
       "topic": "Electrocatalysts for Energy Conversion",
       "id": "T10030",
       "field": "Energy",
-      "research_growth": 2.56,
+      "research_growth": 1.53,
       "activate_present": true,
       "funding_phrase": "rising (x9, $90M)",
       "orphan": false,
@@ -769,72 +530,72 @@
         {
           "name": "Argonne National Laboratory",
           "type": "facility",
-          "recent": 193,
+          "recent": 204,
           "growth": 0.8,
-          "spec": 7.1,
-          "score": 12.414428990204792
+          "spec": 8.1,
+          "score": 14.040016380246618
         },
         {
           "name": "Oak Ridge National Laboratory",
           "type": "facility",
-          "recent": 144,
-          "growth": 1.0,
-          "spec": 4.8,
-          "score": 9.852105156885063
-        },
-        {
-          "name": "Brookhaven National Laboratory",
-          "type": "facility",
-          "recent": 133,
-          "growth": 0.7,
-          "spec": 10.0,
-          "score": 8.783343816293696
+          "recent": 146,
+          "growth": 1.1,
+          "spec": 4.5,
+          "score": 10.23082267212742
         },
         {
           "name": "SLAC National Accelerator Laboratory",
           "type": "facility",
-          "recent": 92,
+          "recent": 107,
+          "growth": 0.9,
+          "spec": 12.2,
+          "score": 10.116950719662624
+        },
+        {
+          "name": "Center for Nanophase Materials Sciences",
+          "type": "facility",
+          "recent": 63,
           "growth": 0.8,
-          "spec": 9.5,
-          "score": 7.0580182573090005
+          "spec": 31.7,
+          "score": 8.725039890285084
         },
         {
           "name": "Northwestern University",
           "type": "education",
-          "recent": 100,
-          "growth": 1.9,
-          "spec": 1.3,
-          "score": 6.741296585790442
+          "recent": 109,
+          "growth": 2.0,
+          "spec": 1.5,
+          "score": 8.33222916792929
+        },
+        {
+          "name": "Brookhaven National Laboratory",
+          "type": "facility",
+          "recent": 130,
+          "growth": 0.6,
+          "spec": 10.9,
+          "score": 8.182169994739338
         },
         {
           "name": "California NanoSystems Institute",
           "type": "facility",
-          "recent": 37,
-          "growth": 1.2,
-          "spec": 20.1,
-          "score": 6.467526881978589
-        },
-        {
-          "name": "California Institute of Technology",
-          "type": "education",
-          "recent": 89,
+          "recent": 38,
           "growth": 1.3,
-          "spec": 2.1,
-          "score": 5.1894285985885835
+          "spec": 21.9,
+          "score": 7.125464656556185
         },
         {
           "name": "Massachusetts Institute of Technology",
           "type": "education",
-          "recent": 121,
+          "recent": 132,
           "growth": 1.1,
-          "spec": 1.4,
-          "score": 4.877621243079978
+          "spec": 1.8,
+          "score": 6.452434716614136
         }
       ],
       "bottlenecks": [
         {
           "term": "stability",
-          "count": 32,
+          "count": 34,
           "samples": [
             "Enhancing the stability of cobalt spinel oxide towards sustainable oxygen evolution in acid",
             "Stability and deactivation of OER electrocatalysts: A review",
@@ -843,7 +604,7 @@
         },
         {
           "term": "overpotential",
-          "count": 26,
+          "count": 27,
           "samples": [
             "La- and Mn-doped cobalt spinel oxygen evolution catalyst for proton exchange membrane electrolysis",
             "Oxygen Evolution Reaction in Alkaline Environment: Material Challenges and Solutions",
@@ -854,27 +615,27 @@
           "term": "efficiency",
           "count": 17,
           "samples": [
+            "Water electrolysis: from textbook knowledge to the latest scientific strategies and industrial developments",
             "Oxygen Evolution Reaction in Alkaline Environment: Material Challenges and Solutions",
-            "Unraveling the electronegativity-dominated intermediate adsorption on high-entropy alloy electrocatalysts",
-            "Revealing the role of interfacial water and key intermediates at ruthenium surfaces in the alkaline hydrogen evolution reaction"
+            "Unraveling the electronegativity-dominated intermediate adsorption on high-entropy alloy electrocatalysts"
           ]
         },
         {
           "term": "durability",
-          "count": 12,
+          "count": 14,
           "samples": [
             "RuO2 electronic structure and lattice strain dual engineering for enhanced acidic oxygen evolution reaction performance",
             "Electrocatalysis in Alkaline Media and Alkaline Membrane-Based Energy Technologies",
-            "High Durability of Fe\u2013N\u2013C Single\u2010Atom Catalysts with Carbon Vacancies toward the Oxygen Reduction Reaction in Alkaline Media"
+            "Unraveling oxygen vacancy site mechanism of Rh-doped RuO2 catalyst for long-lasting acidic water oxidation"
           ]
         },
         {
-          "term": "degradation",
+          "term": "cost",
           "count": 11,
           "samples": [
-            "Bifunctional Electrocatalysts for Overall and Hybrid Water Splitting",
             "La- and Mn-doped cobalt spinel oxygen evolution catalyst for proton exchange membrane electrolysis",
-            "Oxygen Evolution Reaction in Alkaline Environment: Material Challenges and Solutions"
+            "Electrochemical Water Splitting: Bridging the Gaps Between Fundamental Research and Industrial Applications",
+            "Atomically dispersed Pt and Fe sites and Pt\u2013Fe nanoparticles for durable proton exchange membrane fuel cells"
           ]
         }
       ],
@@ -882,102 +643,93 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "matched keyword",
-        "abstract_coverage": 0.77
+        "abstract_coverage": 0.78
       },
-      "why_now": "The field's share of publications is up ~2.56x over the past several years; the federal funding signal is rising (x9, $90M); Activate is already in this space. Recurring bottlenecks: stability, overpotential, efficiency.",
+      "why_now": "The field's share of publications is up ~1.53x over the past several years; the federal funding signal is rising (x9, $90M); Activate is already in this space. Recurring bottlenecks: stability, overpotential, efficiency.",
       "n_works": 120
     },
     {
       "topic": "Gut microbiota and health",
       "id": "T10066",
       "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 2.89,
+      "research_growth": 1.73,
       "activate_present": false,
-      "funding_phrase": "rising (x4, $3686M)",
+      "funding_phrase": "rising (x4, $3687M)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Chan Zuckerberg Biohub San Francisco",
-          "type": "facility",
-          "recent": 127,
-          "growth": 1.5,
-          "spec": 36.2,
-          "score": 36.958624133880505
-        },
-        {
           "name": "Harvard University",
           "type": "education",
-          "recent": 594,
+          "recent": 600,
           "growth": 1.2,
-          "spec": 2.0,
-          "score": 30.66450251239873
+          "spec": 2.7,
+          "score": 36.006074924550276
+        },
+        {
+          "name": "Chan Zuckerberg Biohub San Francisco",
+          "type": "facility",
+          "recent": 98,
+          "growth": 1.9,
+          "spec": 35.1,
+          "score": 35.280709165905044
         },
         {
           "name": "University of California San Diego",
           "type": "education",
-          "recent": 378,
-          "growth": 1.1,
-          "spec": 3.0,
-          "score": 22.506280291563577
-        },
-        {
-          "name": "University of Chicago",
-          "type": "education",
-          "recent": 243,
-          "growth": 1.5,
-          "spec": 3.2,
-          "score": 20.123922191943052
+          "recent": 395,
+          "growth": 1.2,
+          "spec": 3.1,
+          "score": 25.361068162535084
         },
         {
           "name": "University of Wisconsin\u2013Madison",
           "type": "education",
-          "recent": 225,
-          "growth": 1.6,
-          "spec": 2.7,
-          "score": 18.791612743612607
+          "recent": 227,
+          "growth": 1.8,
+          "spec": 2.8,
+          "score": 21.881006811144537
         },
         {
-          "name": "Stanford University",
-          "type": "education",
-          "recent": 277,
+          "name": "Cleveland Clinic Research",
+          "type": "facility",
+          "recent": 105,
           "growth": 1.4,
-          "spec": 1.9,
-          "score": 16.780779901747852
+          "spec": 23.2,
+          "score": 21.82535677856611
         },
         {
-          "name": "Weill Cornell Medicine",
+          "name": "University of Colorado Anschutz",
           "type": "education",
-          "recent": 158,
-          "growth": 1.5,
-          "spec": 4.0,
-          "score": 14.80598086951175
+          "recent": 180,
+          "growth": 1.7,
+          "spec": 4.5,
+          "score": 20.13291833989118
         },
         {
-          "name": "The Ohio State University",
+          "name": "Yale University",
           "type": "education",
-          "recent": 187,
-          "growth": 1.6,
-          "spec": 2.3,
-          "score": 14.515073893927736
+          "recent": 202,
+          "growth": 2.0,
+          "spec": 2.0,
+          "score": 18.542820001718887
+        },
+        {
+          "name": "University of Chicago",
+          "type": "education",
+          "recent": 227,
+          "growth": 1.4,
+          "spec": 3.5,
+          "score": 18.372510521881534
         }
       ],
       "bottlenecks": [
         {
           "term": "crosstalk",
-          "count": 4,
-          "samples": [
-            "Gut microbiome and health: mechanistic insights",
-            "Microbiota-derived metabolites as drivers of gut\u2013brain communication",
-            "Mechanisms of Blood\u2013Brain Barrier Protection by Microbiota-Derived Short-Chain Fatty Acids"
-          ]
-        },
-        {
-          "term": "degradation",
           "count": 3,
           "samples": [
-            "Gut Bacteria and Neurotransmitters",
-            "Gut firmicutes: Relationship with dietary fiber and role in host homeostasis",
-            "Mechanisms of Blood\u2013Brain Barrier Protection by Microbiota-Derived Short-Chain Fatty Acids"
+            "Gut microbiome and health: mechanistic insights",
+            "Intratumoral microbiota: roles in cancer initiation, development and therapeutic efficacy",
+            "Microbiota-derived metabolites as drivers of gut\u2013brain communication"
           ]
         },
         {
@@ -998,10 +750,18 @@
           ]
         },
         {
-          "term": "yield",
+          "term": "degradation",
+          "count": 2,
+          "samples": [
+            "Gut Bacteria and Neurotransmitters",
+            "Gut firmicutes: Relationship with dietary fiber and role in host homeostasis"
+          ]
+        },
+        {
+          "term": "throughput",
           "count": 1,
           "samples": [
-            "Greengenes2 unifies microbial data in a single reference tree"
+            "The Gut Microbiota in Inflammatory Bowel Disease"
           ]
         }
       ],
@@ -1011,346 +771,321 @@
         "funding_match": "matched keyword",
         "abstract_coverage": 0.69
       },
-      "why_now": "The field's share of publications is up ~2.89x over the past several years; the federal funding signal is rising (x4, $3686M); Activate is not yet in this space. Recurring bottlenecks: crosstalk, degradation, sensitivity.",
+      "why_now": "The field's share of publications is up ~1.73x over the past several years; the federal funding signal is rising (x4, $3687M); Activate is not yet in this space. Recurring bottlenecks: crosstalk, sensitivity, efficiency.",
       "n_works": 120
     },
     {
-      "topic": "Advanced Sensor and Energy Harvesting Materials",
-      "id": "T10338",
-      "field": "Engineering",
-      "research_growth": 3.03,
-      "activate_present": true,
-      "funding_phrase": "rising (x4, $181M)",
+      "topic": "Species Distribution and Climate Change",
+      "id": "T10895",
+      "field": "Environmental Science",
+      "research_growth": 2.38,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Georgia Institute of Technology",
-          "type": "education",
-          "recent": 640,
-          "growth": 0.8,
-          "spec": 12.4,
-          "score": 59.90555020638017
-        },
-        {
-          "name": "Pennsylvania State University",
-          "type": "education",
-          "recent": 159,
-          "growth": 2.1,
-          "spec": 2.1,
-          "score": 15.337191440310406
-        },
-        {
-          "name": "Northeastern University",
-          "type": "education",
-          "recent": 93,
-          "growth": 3,
-          "spec": 2.5,
-          "score": 13.87246376161962
-        },
-        {
-          "name": "North Carolina State University",
-          "type": "education",
-          "recent": 181,
-          "growth": 1.1,
-          "spec": 4.2,
-          "score": 13.213425159759787
-        },
-        {
-          "name": "The Wallace H. Coulter Department of Biomedical Engineering",
-          "type": "education",
-          "recent": 45,
+          "name": "Rocky Mountain Research Station",
+          "type": "government",
+          "recent": 41,
           "growth": 1.3,
-          "spec": 16.2,
-          "score": 7.3703532815108606
+          "spec": 22.0,
+          "score": 8.035738380643188
         },
         {
-          "name": "Massachusetts Institute of Technology",
-          "type": "education",
-          "recent": 165,
-          "growth": 0.9,
-          "spec": 1.9,
-          "score": 6.495295474127586
+          "name": "United States Fish and Wildlife Service",
+          "type": "government",
+          "recent": 38,
+          "growth": 1.7,
+          "spec": 12.7,
+          "score": 7.393292651101912
         },
         {
-          "name": "University of California, Los Angeles",
+          "name": "University of Florida",
           "type": "education",
-          "recent": 173,
-          "growth": 1.0,
+          "recent": 121,
+          "growth": 1.4,
           "spec": 1.4,
-          "score": 6.448308446450608
+          "score": 6.292281276712988
         },
         {
-          "name": "Binghamton University",
+          "name": "US Forest Service",
+          "type": "government",
+          "recent": 77,
+          "growth": 0.8,
+          "spec": 8.9,
+          "score": 6.160032264716301
+        },
+        {
+          "name": "Colorado State University",
           "type": "education",
-          "recent": 61,
-          "growth": 1.2,
-          "spec": 7.2,
-          "score": 6.202367014449795
+          "recent": 57,
+          "growth": 1.7,
+          "spec": 1.8,
+          "score": 4.028831056653464
+        },
+        {
+          "name": "United States Department of Agriculture",
+          "type": "government",
+          "recent": 60,
+          "growth": 1.3,
+          "spec": 1.9,
+          "score": 3.4039873416403235
+        },
+        {
+          "name": "Yale University",
+          "type": "education",
+          "recent": 54,
+          "growth": 2.6,
+          "spec": 0.5,
+          "score": 3.2299638251973497
+        },
+        {
+          "name": "United States Geological Survey",
+          "type": "government",
+          "recent": 72,
+          "growth": 0.7,
+          "spec": 3.1,
+          "score": 2.9899080147148016
         }
       ],
       "bottlenecks": [
         {
           "term": "sensitivity",
-          "count": 18,
+          "count": 3,
           "samples": [
-            "Wearable Pressure Sensors for Pulse Wave Monitoring",
-            "Super Stretchable, Self\u2010Healing, Adhesive Ionic Conductive Hydrogels Based on Tailor\u2010Made Ionic Liquid for High\u2010Performance Strain Sensors",
-            "Perception\u2010to\u2010Cognition Tactile Sensing Based on Artificial\u2010Intelligence\u2010Motivated Human Full\u2010Skin Bionic Electronic Skin"
+            "MaxEnt brings comparable results when the input data are being completed; Model parameterization of four species distribution models",
+            "flexsdm : An r package for supporting a comprehensive and flexible species distribution modelling workflow",
+            "Predicting the potential habitat suitability of Saussurea species in China under future climate scenarios using the optimized Maximum Entropy (MaxEnt)"
           ]
         },
         {
-          "term": "stability",
-          "count": 11,
+          "term": "degradation",
+          "count": 2,
           "samples": [
-            "High\u2010Stretchability, Ultralow\u2010Hysteresis ConductingPolymer Hydrogel Strain Sensors for Soft Machines",
-            "Highly stable flexible pressure sensors with a quasi-homogeneous composition and interlinked interfaces",
-            "Future prospects and recent developments of polyvinylidene fluoride (PVDF) piezoelectric polymer; fabrication methods, structure, and electro-mechanic"
-          ]
-        },
-        {
-          "term": "efficiency",
-          "count": 7,
-          "samples": [
-            "The Emergence of AI-Based Wearable Sensors for Digital Health Technology: A Review",
-            "Super Stretchable, Self\u2010Healing, Adhesive Ionic Conductive Hydrogels Based on Tailor\u2010Made Ionic Liquid for High\u2010Performance Strain Sensors",
-            "Applications of nanotechnology in smart textile industry: A critical review"
+            "Identifying climate refugia for high\u2010elevation Alpine birds under current climate warming predictions",
+            "Forest tree species distribution for Europe 2000\u20132020: mapping potential and realized distributions using spatiotemporal machine learning"
           ]
         },
         {
           "term": "cost",
-          "count": 6,
+          "count": 2,
           "samples": [
-            "Wearable and flexible electrochemical sensors for sweat analysis: a review",
-            "Recent Advances in Triboelectric Nanogenerators: From Technological Progress to Commercial Applications",
-            "Applications of nanotechnology in smart textile industry: A critical review"
+            "Treating gaps and biases in biodiversity data as a missing data problem",
+            "Assessing the effect of sample bias correction in species distribution models"
           ]
         },
         {
-          "term": "durability",
-          "count": 3,
+          "term": "yield",
+          "count": 2,
           "samples": [
-            "Strong Tough Conductive Hydrogels via the Synergy of Ion\u2010Induced Cross\u2010Linking and Salting\u2010Out",
-            "Self-Healing Polymers for Electronics and Energy Devices",
-            "A Dual-Mode Triboelectric Nanogenerator for Wind Energy Harvesting and Self-Powered Wind Speed Monitoring"
+            "Evaluation of Maximum Entropy (Maxent) Machine Learning Model to Assess Relationships between Climate and Corn Suitability",
+            "Random forest and spatial cross-validation performance in predicting species abundance distributions"
+          ]
+        },
+        {
+          "term": "reproducibility",
+          "count": 1,
+          "samples": [
+            "wallace 2: a shiny app for modeling species niches and distributions redesigned to facilitate expansion via module contributions"
           ]
         }
       ],
       "evidence": {
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
-        "funding_match": "matched keyword",
-        "abstract_coverage": 0.73
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.79
       },
-      "why_now": "The field's share of publications is up ~3.03x over the past several years; the federal funding signal is rising (x4, $181M); Activate is already in this space. Recurring bottlenecks: sensitivity, stability, efficiency.",
+      "why_now": "The field's share of publications is up ~2.38x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: sensitivity, degradation, cost.",
       "n_works": 120
     },
     {
-      "topic": "Additive Manufacturing and 3D Printing Technologies",
-      "id": "T10783",
-      "field": "Engineering",
-      "research_growth": 2.38,
+      "topic": "Botany and Plant Ecology Studies",
+      "id": "T12618",
+      "field": "Agricultural and Biological Sciences",
+      "research_growth": 2.05,
       "activate_present": true,
-      "funding_phrase": "rising (x3, $1269M)",
+      "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Oak Ridge National Laboratory",
-          "type": "facility",
-          "recent": 244,
+          "name": "National Park Service",
+          "type": "government",
+          "recent": 49,
+          "growth": 3,
+          "spec": 13.8,
+          "score": 17.243657491179928
+        },
+        {
+          "name": "South Dakota State University",
+          "type": "education",
+          "recent": 45,
+          "growth": null,
+          "spec": 9.3,
+          "score": 8.670071405289528
+        },
+        {
+          "name": "US Forest Service",
+          "type": "government",
+          "recent": 24,
           "growth": 1.5,
-          "spec": 8.2,
-          "score": 32.190947434331086
+          "spec": 2.8,
+          "score": 1.9002278895019051
         },
         {
-          "name": "Auburn University",
+          "name": "University of Montana",
           "type": "education",
-          "recent": 91,
-          "growth": 2.5,
-          "spec": 4.3,
-          "score": 14.633375826671417
+          "recent": 10,
+          "growth": null,
+          "spec": 1.3,
+          "score": 0.7131949235536565
         },
         {
-          "name": "University of Massachusetts Lowell",
+          "name": "North Dakota State University",
           "type": "education",
-          "recent": 64,
+          "recent": 9,
+          "growth": null,
+          "spec": 1.2,
+          "score": 0.6163885571781775
+        },
+        {
+          "name": "North Carolina State University",
+          "type": "education",
+          "recent": 12,
           "growth": 2.4,
-          "spec": 8.7,
-          "score": 14.187949803533032
+          "spec": 0.3,
+          "score": 0.49242761525897605
         },
         {
-          "name": "Arizona State University",
+          "name": "United States Department of Agriculture",
+          "type": "government",
+          "recent": 19,
+          "growth": 1.1,
+          "spec": 0.6,
+          "score": 0.4908842968039739
+        },
+        {
+          "name": "University of Central Oklahoma",
           "type": "education",
-          "recent": 95,
-          "growth": 2.9,
-          "spec": 1.8,
-          "score": 11.44941800339006
-        },
-        {
-          "name": "Texas A&M University",
-          "type": "education",
-          "recent": 152,
-          "growth": 1.6,
-          "spec": 2.2,
-          "score": 11.203388205756005
-        },
-        {
-          "name": "Sandia National Laboratories",
-          "type": "facility",
-          "recent": 75,
-          "growth": 2.1,
-          "spec": 4.0,
-          "score": 9.831906539693009
-        },
-        {
-          "name": "The University of Texas at El Paso",
-          "type": "education",
-          "recent": 69,
-          "growth": 1.4,
-          "spec": 7.2,
-          "score": 7.9363185160632375
-        },
-        {
-          "name": "Pennsylvania State University",
-          "type": "education",
-          "recent": 149,
-          "growth": 1.2,
-          "spec": 2.0,
-          "score": 7.741450146824417
+          "recent": 6,
+          "growth": null,
+          "spec": 5.9,
+          "score": 0.4608572235855411
         }
       ],
       "bottlenecks": [
         {
-          "term": "cost",
-          "count": 16,
+          "term": "sensitivity",
+          "count": 4,
           "samples": [
-            "Additive manufacturing in the aerospace and automotive industries: Recent trends and role in achieving sustainable development goals",
-            "Machine learning techniques in additive manufacturing: a state of the art review on design, processes and production control",
-            "Extrusion-based additive manufacturing technologies: State of the art and future perspectives"
+            "Plasticity and not adaptation is the primary source of temperature-mediated variation in flowering phenology in North America",
+            "Wildflower phenological escape differs by continent and spring temperature",
+            "Warmer temperatures are linked to widespread phenological mismatch among native and non\u2010native forest plants"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 2,
+          "samples": [
+            "Plant extinction in the Anthropocene",
+            "Biological flora of Central Europe \u2013 Lupinus polyphyllus Lindley"
           ]
         },
         {
           "term": "efficiency",
-          "count": 7,
+          "count": 1,
           "samples": [
-            "Additive manufacturing in the aerospace and automotive industries: Recent trends and role in achieving sustainable development goals",
-            "Additive manufacturing of heat exchangers in aerospace applications: a review",
-            "Big data, machine learning, and digital twin assisted additive manufacturing: A review"
-          ]
-        },
-        {
-          "term": "stability",
-          "count": 5,
-          "samples": [
-            "Direct Ink Writing: A 3D Printing Technology for Diverse Materials",
-            "Enhancing Polylactic Acid (PLA) Performance: A Review of Additives in Fused Deposition Modelling (FDM) Filaments",
-            "Additive manufacturing of magnesium matrix composites: Comprehensive review of recent progress and research perspectives"
-          ]
-        },
-        {
-          "term": "corrosion",
-          "count": 3,
-          "samples": [
-            "Vat photopolymerization-based 3D printing of polymer nanocomposites: current trends and applications",
-            "An overview of additively manufactured metal matrix composites: preparation, performance, and challenge",
-            "Additive manufacturing of magnesium matrix composites: Comprehensive review of recent progress and research perspectives"
-          ]
-        },
-        {
-          "term": "scalability",
-          "count": 2,
-          "samples": [
-            "Recent advances of additive manufacturing in implant fabrication \u2013 A review",
-            "Electrochemical (Bio)Sensors Enabled by Fused Deposition Modeling-Based 3D Printing: A Guide to Selecting Designs, Printing Parameters, and Post-Treat"
+            "Conservation of rare and endangered plant species in China"
           ]
         }
       ],
       "evidence": {
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
-        "funding_match": "matched keyword",
-        "abstract_coverage": 0.68
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.75
       },
-      "why_now": "The field's share of publications is up ~2.38x over the past several years; the federal funding signal is rising (x3, $1269M); Activate is already in this space. Recurring bottlenecks: cost, efficiency, stability.",
+      "why_now": "The field's share of publications is up ~2.05x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: sensitivity, cost, efficiency.",
       "n_works": 120
     },
     {
       "topic": "Perovskite Materials and Applications",
       "id": "T10247",
       "field": "Engineering",
-      "research_growth": 3.15,
+      "research_growth": 1.84,
       "activate_present": true,
       "funding_phrase": "low/flat",
       "orphan": false,
       "institutions": [
         {
+          "name": "Molecular Foundry",
+          "type": "facility",
+          "recent": 78,
+          "growth": 1.2,
+          "spec": 46.8,
+          "score": 20.556941954543777
+        },
+        {
           "name": "Lamar University",
           "type": "education",
-          "recent": 63,
+          "recent": 64,
           "growth": null,
-          "spec": 21.5,
-          "score": 18.48226886221175
+          "spec": 22.5,
+          "score": 19.20487685747551
         },
         {
-          "name": "Purdue University West Lafayette",
-          "type": "education",
-          "recent": 146,
-          "growth": 1.8,
-          "spec": 2.2,
-          "score": 12.369128512247471
-        },
-        {
-          "name": "Center for Integrated Nanotechnologies",
+          "name": "Advanced Light Source",
           "type": "facility",
-          "recent": 42,
-          "growth": 1.7,
-          "spec": 28.7,
-          "score": 11.959403834726851
-        },
-        {
-          "name": "University of Colorado Boulder",
-          "type": "education",
-          "recent": 150,
+          "recent": 47,
           "growth": 1.4,
-          "spec": 3.2,
-          "score": 11.659346048331802
-        },
-        {
-          "name": "Brookhaven National Laboratory",
-          "type": "facility",
-          "recent": 93,
-          "growth": 1.5,
-          "spec": 7.0,
-          "score": 11.642400099545238
+          "spec": 31.8,
+          "score": 11.58194880188201
         },
         {
           "name": "University of Toledo",
           "type": "education",
-          "recent": 120,
-          "growth": 1.0,
-          "spec": 9.1,
-          "score": 11.445887455817962
+          "recent": 114,
+          "growth": 1.1,
+          "spec": 7.9,
+          "score": 10.703392515033782
         },
         {
-          "name": "Northwestern University",
+          "name": "University of Colorado Boulder",
           "type": "education",
-          "recent": 220,
-          "growth": 0.9,
-          "spec": 2.8,
-          "score": 10.598896230607671
+          "recent": 133,
+          "growth": 1.4,
+          "spec": 3.2,
+          "score": 10.420397709691846
         },
         {
-          "name": "Argonne National Laboratory",
+          "name": "Brookhaven National Laboratory",
           "type": "facility",
-          "recent": 153,
-          "growth": 0.9,
-          "spec": 5.6,
-          "score": 10.482047486673135
+          "recent": 79,
+          "growth": 1.6,
+          "spec": 6.6,
+          "score": 10.3833027440915
+        },
+        {
+          "name": "National Synchrotron Light Source II",
+          "type": "facility",
+          "recent": 32,
+          "growth": null,
+          "spec": 20.9,
+          "score": 9.246638641033854
+        },
+        {
+          "name": "University of North Carolina at Chapel Hill",
+          "type": "education",
+          "recent": 154,
+          "growth": 1.3,
+          "spec": 1.6,
+          "score": 8.227197872936078
         }
       ],
       "bottlenecks": [
         {
           "term": "efficiency",
-          "count": 58,
+          "count": 61,
           "samples": [
             "Inactive (PbI 2 ) 2 RbCl stabilizes perovskite films for efficient solar cells",
             "Improved charge extraction in inverted perovskite solar cells with dual-site-binding ligands",
@@ -1359,7 +1094,7 @@
         },
         {
           "term": "stability",
-          "count": 45,
+          "count": 46,
           "samples": [
             "Inactive (PbI 2 ) 2 RbCl stabilizes perovskite films for efficient solar cells",
             "Improved charge extraction in inverted perovskite solar cells with dual-site-binding ligands",
@@ -1367,17 +1102,8 @@
           ]
         },
         {
-          "term": "cost",
-          "count": 8,
-          "samples": [
-            "An extensive study on multiple ETL and HTL layers to design and simulation of high-performance lead-free CsSnCl3-based perovskite solar cells",
-            "Next-generation applications for integrated perovskite solar cells",
-            "Perovskite Light\u2010Emitting Diodes with an External Quantum Efficiency Exceeding 30%"
-          ]
-        },
-        {
           "term": "degradation",
-          "count": 7,
+          "count": 9,
           "samples": [
             "Damp heat\u2013stable perovskite solar cells with tailored-dimensionality 2D/3D heterojunctions",
             "Engineering ligand reactivity enables high-temperature operation of stable perovskite solar cells",
@@ -1385,12 +1111,21 @@
           ]
         },
         {
-          "term": "yield",
-          "count": 6,
+          "term": "cost",
+          "count": 9,
+          "samples": [
+            "An extensive study on multiple ETL and HTL layers to design and simulation of high-performance lead-free CsSnCl3-based perovskite solar cells",
+            "Next-generation applications for integrated perovskite solar cells",
+            "Perovskite Light\u2010Emitting Diodes with an External Quantum Efficiency Exceeding 30%"
+          ]
+        },
+        {
+          "term": "lifetime",
+          "count": 5,
           "samples": [
             "Minimizing buried interfacial defects for efficient inverted perovskite solar cells",
             "Bimolecularly passivated interface enables efficient and stable inverted perovskite solar cells",
-            "Amidination of ligands for chemical and field-effect passivation stabilizes perovskite solar cells"
+            "Reducing nonradiative recombination in perovskite solar cells with a porous insulator contact"
           ]
         }
       ],
@@ -1398,111 +1133,120 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "matched keyword",
-        "abstract_coverage": 0.62
+        "abstract_coverage": 0.6
       },
-      "why_now": "The field's share of publications is up ~3.15x over the past several years; the federal funding signal is low/flat; Activate is already in this space. Recurring bottlenecks: efficiency, stability, cost.",
+      "why_now": "The field's share of publications is up ~1.84x over the past several years; the federal funding signal is low/flat; Activate is already in this space. Recurring bottlenecks: efficiency, stability, degradation.",
       "n_works": 120
     },
     {
       "topic": "Computational Drug Discovery Methods",
       "id": "T10211",
       "field": "Computer Science",
-      "research_growth": 2.46,
+      "research_growth": 1.69,
       "activate_present": false,
       "funding_phrase": "low/flat",
       "orphan": true,
       "institutions": [
         {
-          "name": "University of Arkansas Medical Center",
-          "type": "healthcare",
-          "recent": 109,
-          "growth": null,
-          "spec": 78.9,
-          "score": 61.22315708798877
-        },
-        {
-          "name": "University of Arkansas for Medical Sciences",
+          "name": "University of California San Diego",
           "type": "education",
-          "recent": 123,
-          "growth": 3,
-          "spec": 9.6,
-          "score": 36.111512644585076
-        },
-        {
-          "name": "University of Florida",
-          "type": "education",
-          "recent": 210,
-          "growth": 3,
-          "spec": 2.1,
-          "score": 28.93743979618592
-        },
-        {
-          "name": "University of Toledo",
-          "type": "education",
-          "recent": 121,
-          "growth": null,
-          "spec": 9.2,
-          "score": 23.17851741260753
-        },
-        {
-          "name": "University of Minnesota",
-          "type": "education",
-          "recent": 159,
-          "growth": 3,
-          "spec": 1.8,
-          "score": 20.0510309364513
-        },
-        {
-          "name": "Wayne State University",
-          "type": "education",
-          "recent": 128,
-          "growth": null,
-          "spec": 5.2,
-          "score": 18.469573007490254
-        },
-        {
-          "name": "Massachusetts Institute of Technology",
-          "type": "education",
-          "recent": 172,
-          "growth": 1.6,
-          "spec": 1.9,
-          "score": 12.1900353782727
+          "recent": 985,
+          "growth": 1.0,
+          "spec": 7.6,
+          "score": 89.60092373316444
         },
         {
           "name": "National Center for Advancing Translational Sciences",
           "type": "government",
-          "recent": 55,
-          "growth": 0.7,
-          "spec": 36.7,
-          "score": 7.72839932068289
+          "recent": 79,
+          "growth": 1.0,
+          "spec": 59.4,
+          "score": 19.753824115513584
+        },
+        {
+          "name": "Stanford University",
+          "type": "education",
+          "recent": 152,
+          "growth": 2.2,
+          "spec": 1.1,
+          "score": 11.490291091873065
+        },
+        {
+          "name": "Carnegie Mellon University",
+          "type": "education",
+          "recent": 80,
+          "growth": 2.9,
+          "spec": 2.2,
+          "score": 10.81710912640688
+        },
+        {
+          "name": "Kean University",
+          "type": "education",
+          "recent": 37,
+          "growth": null,
+          "spec": 19.4,
+          "score": 10.318419673123854
+        },
+        {
+          "name": "Massachusetts Institute of Technology",
+          "type": "education",
+          "recent": 155,
+          "growth": 1.4,
+          "spec": 2.2,
+          "score": 9.896863544444551
+        },
+        {
+          "name": "Harvard University",
+          "type": "education",
+          "recent": 205,
+          "growth": 1.4,
+          "spec": 0.9,
+          "score": 8.743071035343695
+        },
+        {
+          "name": "Frederick National Laboratory for Cancer Research",
+          "type": "facility",
+          "recent": 53,
+          "growth": 1.2,
+          "spec": 14.7,
+          "score": 7.574010621847768
         }
       ],
       "bottlenecks": [
         {
           "term": "toxicity",
-          "count": 12,
+          "count": 13,
           "samples": [
+            "Why 90% of clinical drug development fails and how to improve it?",
             "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
-            "Artificial Intelligence in Pharmaceutical Technology and Drug Delivery Design",
-            "Metal Ions, Metal Chelators and Metal Chelating Assay as Antioxidant Method"
+            "Artificial Intelligence in Pharmaceutical Technology and Drug Delivery Design"
           ]
         },
         {
           "term": "cost",
-          "count": 8,
+          "count": 6,
           "samples": [
             "Computational approaches streamlining drug discovery",
-            "Machine Learning Methods for Small Data Challenges in Molecular Science",
+            "Drug repurposing for cancer therapy",
             "Deep learning in drug discovery: an integrative review and future challenges"
           ]
         },
         {
           "term": "efficiency",
-          "count": 3,
+          "count": 4,
           "samples": [
             "The Role of AI in Drug Discovery: Challenges, Opportunities, and Strategies",
             "Artificial Intelligence (AI) Applications in Drug Discovery and Drug Delivery: Revolutionizing Personalized Medicine",
             "Drug Repurposing: An Effective Tool in Modern Drug Discovery"
+          ]
+        },
+        {
+          "term": "throughput",
+          "count": 3,
+          "samples": [
+            "ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries",
+            "Deep-PK: deep learning for small molecule pharmacokinetic and toxicity prediction",
+            "Accurate prediction of molecular properties and drug targets using a self-supervised image representation learning framework"
           ]
         },
         {
@@ -1512,139 +1256,135 @@
             "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
             "Deep learning in drug discovery: an integrative review and future challenges"
           ]
-        },
-        {
-          "term": "yield",
-          "count": 2,
-          "samples": [
-            "A review of molecular representation in the age of machine learning",
-            "Deep-PK: deep learning for small molecule pharmacokinetic and toxicity prediction"
-          ]
         }
       ],
       "evidence": {
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "matched keyword",
-        "abstract_coverage": 0.82
+        "abstract_coverage": 0.79
       },
-      "why_now": "The field's share of publications is up ~2.46x over the past several years; the federal funding signal is low/flat; Activate is not yet in this space. Recurring bottlenecks: toxicity, cost, efficiency.",
+      "why_now": "The field's share of publications is up ~1.69x over the past several years; the federal funding signal is low/flat; Activate is not yet in this space. Recurring bottlenecks: toxicity, cost, efficiency.",
       "n_works": 120
     },
     {
-      "topic": "Methane Hydrates and Related Phenomena",
-      "id": "T10995",
+      "topic": "Advanced oxidation water treatment",
+      "id": "T10210",
       "field": "Environmental Science",
-      "research_growth": 2.27,
+      "research_growth": 1.27,
       "activate_present": true,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Environmental Molecular Sciences Laboratory",
-          "type": "facility",
-          "recent": 42592,
-          "growth": 0.4,
-          "spec": 34.6,
-          "score": 3510.867081772443
-        },
-        {
-          "name": "Pacific Northwest National Laboratory",
-          "type": "facility",
-          "recent": 43216,
-          "growth": 0.4,
-          "spec": 35.7,
-          "score": 3185.6196098859823
-        },
-        {
-          "name": "Oregon State University",
+          "name": "University of Cincinnati",
           "type": "education",
-          "recent": 1459,
-          "growth": 2.0,
-          "spec": 50.0,
-          "score": 664.8440326431501
+          "recent": 86,
+          "growth": 0.6,
+          "spec": 2.6,
+          "score": 2.7737422216691
         },
         {
-          "name": "University of California, Berkeley",
+          "name": "Texas A&M University",
           "type": "education",
-          "recent": 2871,
-          "growth": 1.3,
-          "spec": 23.3,
-          "score": 589.8401231812769
+          "recent": 62,
+          "growth": 1.2,
+          "spec": 1.0,
+          "score": 2.319430949055375
         },
         {
-          "name": "Worcester State University",
+          "name": "Northeastern University",
           "type": "education",
-          "recent": 384,
-          "growth": null,
-          "spec": 352.6,
-          "score": 456.0504539290863
+          "recent": 40,
+          "growth": 1.7,
+          "spec": 1.2,
+          "score": 2.289106545579454
         },
         {
-          "name": "Argonne National Laboratory",
-          "type": "facility",
-          "recent": 794,
-          "growth": 3,
-          "spec": 29.0,
-          "score": 405.7756903697776
-        },
-        {
-          "name": "University of Missouri",
+          "name": "University of Delaware",
           "type": "education",
-          "recent": 790,
-          "growth": 3,
-          "spec": 26.1,
-          "score": 382.53277209327575
+          "recent": 43,
+          "growth": 1.2,
+          "spec": 1.9,
+          "score": 2.229810312029483
         },
         {
-          "name": "Alabama Agricultural and Mechanical University",
+          "name": "Arizona State University",
           "type": "education",
-          "recent": 312,
-          "growth": null,
-          "spec": 250.8,
-          "score": 312.50120514237074
+          "recent": 49,
+          "growth": 1.4,
+          "spec": 1.0,
+          "score": 2.128283130283002
+        },
+        {
+          "name": "Montclair State University",
+          "type": "education",
+          "recent": 20,
+          "growth": 1.2,
+          "spec": 5.5,
+          "score": 1.852360113656908
+        },
+        {
+          "name": "University of Wyoming",
+          "type": "education",
+          "recent": 14,
+          "growth": 2.8,
+          "spec": 1.4,
+          "score": 1.490468131124157
+        },
+        {
+          "name": "Rice University",
+          "type": "education",
+          "recent": 28,
+          "growth": 1.2,
+          "spec": 1.6,
+          "score": 1.292743088227131
         }
       ],
       "bottlenecks": [
         {
-          "term": "stability",
-          "count": 9,
+          "term": "degradation",
+          "count": 57,
           "samples": [
-            "CO2 hydrate stability in oceanic sediments under brine conditions",
-            "Rock organic carbon oxidation CO2 release offsets silicate weathering sink",
-            "Evaluating liquid CO2 hydrate formation kinetics, morphology, and stability in oceanic sediments on a lab scale using top injection"
+            "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+            "Merits and Limitations of Radical vs. Nonradical Pathways in Persulfate-Based Advanced Oxidation Processes",
+            "Facile microwave-assisted synthesis of Sb2O3-CuO nanocomposites for catalytic degradation of p-nitrophenol"
           ]
         },
         {
           "term": "efficiency",
-          "count": 6,
+          "count": 25,
           "samples": [
-            "Capillary Sealing Efficiency Analysis of Caprocks: Implication for Hydrogen Geological Storage",
-            "Hydrate Technologies for CO 2 Capture and Sequestration: Status and Perspectives",
-            "Earth energy evolution, human development and carbon neutral strategy"
+            "Merits and Limitations of Radical vs. Nonradical Pathways in Persulfate-Based Advanced Oxidation Processes",
+            "Ozonation of organic compounds in water and wastewater: A critical review",
+            "Effects of Molecular Structure on Organic Contaminants\u2019 Degradation Efficiency and Dominant ROS in the Advanced Oxidation Process with Multiple ROS"
+          ]
+        },
+        {
+          "term": "selectivity",
+          "count": 13,
+          "samples": [
+            "Water decontamination via nonradical process by nanoconfined Fenton-like catalysts",
+            "Unveiling the Origins of Selective Oxidation in Single-Atom Catalysis via Co\u2013N 4 \u2013C Intensified Radical and Nonradical Pathways",
+            "Cobalt Single Atoms Anchored on Oxygen\u2010Doped Tubular Carbon Nitride for Efficient Peroxymonosulfate Activation: Simultaneous Coordination Structure an"
           ]
         },
         {
           "term": "cost",
-          "count": 3,
+          "count": 6,
           "samples": [
-            "Advances in subsea carbon dioxide utilization and storage",
-            "Assessing the technical aspects of ocean-alkalinity-enhancement approaches",
-            "The Origin and Occurrence of Natural Hydrogen"
+            "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+            "Simultaneous nanocatalytic surface activation of pollutants and oxidants for highly efficient water decontamination",
+            "Advanced oxidation processes for water and wastewater treatment \u2013 Guidance for systematic future research"
           ]
         },
         {
-          "term": "degradation",
-          "count": 1,
+          "term": "toxicity",
+          "count": 5,
           "samples": [
-            "Geological Hydrogen Storage: Geochemical Reactivity of Hydrogen with Sandstone Reservoirs"
-          ]
-        },
-        {
-          "term": "contamination",
-          "count": 1,
-          "samples": [
-            "Advances in subsea carbon dioxide utilization and storage"
+            "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+            "ADVANCED OXIDATION PROCESS: A remediation technique for organic and non-biodegradable pollutant",
+            "Recent advances in photocatalytic advanced oxidation processes for organic compound degradation: A review"
           ]
         }
       ],
@@ -1652,382 +1392,771 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "unavailable",
-        "abstract_coverage": 0.5
+        "abstract_coverage": 0.53
       },
-      "why_now": "The field's share of publications is up ~2.27x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: stability, efficiency, cost.",
+      "why_now": "The field's share of publications is up ~1.27x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: degradation, efficiency, selectivity.",
       "n_works": 120
     },
     {
-      "topic": "Cancer-related molecular mechanisms research",
-      "id": "T10515",
-      "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 1.88,
+      "topic": "Recommender Systems and Techniques",
+      "id": "T10203",
+      "field": "Computer Science",
+      "research_growth": 1.22,
       "activate_present": false,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "The University of Texas MD Anderson Cancer Center",
-          "type": "healthcare",
-          "recent": 157,
-          "growth": 0.7,
-          "spec": 3.4,
-          "score": 6.830220185356081
-        },
-        {
-          "name": "Harvard University",
+          "name": "University of California San Diego",
           "type": "education",
-          "recent": 229,
-          "growth": 0.8,
-          "spec": 0.8,
-          "score": 5.221930481674139
-        },
-        {
-          "name": "Roswell Park Comprehensive Cancer Center",
-          "type": "facility",
-          "recent": 33,
-          "growth": null,
-          "spec": 5.0,
-          "score": 4.689698077046706
-        },
-        {
-          "name": "Washington University in St. Louis",
-          "type": "education",
-          "recent": 86,
-          "growth": 1.4,
-          "spec": 1.2,
-          "score": 4.156710376314775
-        },
-        {
-          "name": "New York University",
-          "type": "education",
-          "recent": 77,
-          "growth": 1.8,
-          "spec": 0.9,
-          "score": 4.117772942010384
-        },
-        {
-          "name": "University of Massachusetts Chan Medical School",
-          "type": "education",
-          "recent": 46,
-          "growth": 2.1,
-          "spec": 1.8,
-          "score": 4.093770043376163
-        },
-        {
-          "name": "Augusta University",
-          "type": "education",
-          "recent": 50,
-          "growth": 1.2,
-          "spec": 4.2,
-          "score": 4.0713372681442435
-        },
-        {
-          "name": "University of Virginia",
-          "type": "education",
-          "recent": 66,
-          "growth": 1.7,
-          "spec": 1.3,
-          "score": 4.0651440198906075
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "stability",
-          "count": 17,
-          "samples": [
-            "New insights into the interplay between long non\u2010coding RNAs and RNA\u2010binding proteins in cancer",
-            "LncRNA-PACERR induces pro-tumour macrophages via interacting with miR-671-3p and m6A-reader IGF2BP2 in pancreatic ductal adenocarcinoma",
-            "Hypoxia-induced HIF-1\u03b1/lncRNA-PMAN inhibits ferroptosis by promoting the cytoplasmic translocation of ELAVL1 in peritoneal dissemination from gastric "
-          ]
-        },
-        {
-          "term": "degradation",
-          "count": 7,
-          "samples": [
-            "Deferoxamine Alleviates Osteoarthritis by Inhibiting Chondrocyte Ferroptosis and Activating the Nrf2 Pathway",
-            "Hypoxia-induced lncRNA STEAP3-AS1 activates Wnt/\u03b2-catenin signaling to promote colorectal cancer progression by preventing m6A-mediated degradation of",
-            "LncRNA LINC00942 promotes chemoresistance in gastric cancer by suppressing MSI2 degradation to enhance c\u2010Myc mRNA stability"
-          ]
-        },
-        {
-          "term": "sensitivity",
-          "count": 7,
-          "samples": [
-            "Resveratrol reduces ROS-induced ferroptosis by activating SIRT3 and compensating the GSH/GPX4 pathway",
-            "Downregulation of MEIS1 mediated by ELFN1-AS1/EZH2/DNMT3a axis promotes tumorigenesis and oxaliplatin resistance in colorectal cancer",
-            "LncRNA HEPFAL accelerates ferroptosis in hepatocellular carcinoma by regulating SLC7A11 ubiquitination"
-          ]
-        },
-        {
-          "term": "efficiency",
-          "count": 3,
-          "samples": [
-            "Machine learning-based identification of tumor-infiltrating immune cell-associated lncRNAs for improving outcomes and immunotherapy responses in patie",
-            "Enterobacterial LPS-inducible LINC00152 is regulated by histone lactylation and promotes cancer cells invasion and migration",
-            "Non-coding RNA in cancer drug resistance: Underlying mechanisms and clinical applications"
-          ]
-        },
-        {
-          "term": "throughput",
-          "count": 3,
-          "samples": [
-            "Cross-Modal Translation and Alignment for Survival Analysis",
-            "RNADisease v4.0: an updated resource of RNA-associated diseases, providing RNA-disease analysis, enrichment and prediction",
-            "High-throughput single nucleus total RNA sequencing of formalin-fixed paraffin-embedded tissues by snRandom-seq"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "unavailable",
-        "abstract_coverage": 0.75
-      },
-      "why_now": "The field's share of publications is up ~1.88x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: stability, degradation, sensitivity.",
-      "n_works": 120
-    },
-    {
-      "topic": "Cancer, Hypoxia, and Metabolism",
-      "id": "T10631",
-      "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 1.85,
-      "activate_present": false,
-      "funding_phrase": "unavailable (no clean keyword match)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "The University of Texas MD Anderson Cancer Center",
-          "type": "healthcare",
-          "recent": 218,
-          "growth": 0.9,
-          "spec": 4.7,
-          "score": 13.13997143543329
-        },
-        {
-          "name": "Sidney Kimmel Comprehensive Cancer Center",
-          "type": "facility",
-          "recent": 45,
-          "growth": 2.1,
-          "spec": 9.6,
-          "score": 9.437467813629162
-        },
-        {
-          "name": "Moffitt Cancer Center",
-          "type": "healthcare",
-          "recent": 82,
-          "growth": 1.4,
-          "spec": 5.8,
-          "score": 8.980425243725996
-        },
-        {
-          "name": "Memorial Sloan Kettering Cancer Center",
-          "type": "healthcare",
-          "recent": 108,
-          "growth": 1.2,
-          "spec": 3.1,
-          "score": 7.521719254182488
-        },
-        {
-          "name": "University of Chicago",
-          "type": "education",
-          "recent": 103,
-          "growth": 1.8,
-          "spec": 1.3,
-          "score": 6.813952406015639
-        },
-        {
-          "name": "Johns Hopkins University",
-          "type": "education",
-          "recent": 172,
-          "growth": 1.0,
-          "spec": 1.3,
-          "score": 6.297052221871742
-        },
-        {
-          "name": "U-M Rogel Cancer Center",
-          "type": "healthcare",
-          "recent": 37,
-          "growth": 1.3,
-          "spec": 13.9,
-          "score": 5.559214093081016
-        },
-        {
-          "name": "Harvard University",
-          "type": "education",
-          "recent": 201,
-          "growth": 1.0,
-          "spec": 0.7,
-          "score": 5.212922424410713
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "degradation",
-          "count": 4,
-          "samples": [
-            "Tumor metabolite lactate promotes tumorigenesis by modulating MOESIN lactylation and enhancing TGF-\u03b2 signaling in regulatory T cells",
-            "Mitochondrial dysfunction promotes the transition of precursor to terminally exhausted T cells through HIF-1\u03b1-mediated glycolytic reprogramming",
-            "Von Hippel\u2013Lindau disease: insights into oxygen sensing, protein degradation, and cancer"
-          ]
-        },
-        {
-          "term": "sensitivity",
-          "count": 4,
-          "samples": [
-            "ROS/PI3K/Akt and Wnt/\u03b2-catenin signalings activate HIF-1\u03b1-induced metabolic reprogramming to impart 5-fluorouracil resistance in colorectal cancer",
-            "HIF-1\u03b1 signaling: Essential roles in tumorigenesis and implications in targeted therapies",
-            "Tumor hypoxia and radiotherapy: A major driver of resistance even for novel radiotherapy modalities"
-          ]
-        },
-        {
-          "term": "crosstalk",
-          "count": 4,
-          "samples": [
-            "Spatially resolved multi-omics highlights cell-specific metabolic remodeling and interactions in gastric cancer",
-            "Metabolic reprogramming in the tumor microenvironment of liver cancer",
-            "Stromal HIF2 Regulates Immune Suppression in the Pancreatic Cancer Microenvironment"
-          ]
-        },
-        {
-          "term": "stability",
-          "count": 3,
-          "samples": [
-            "Tumor metabolite lactate promotes tumorigenesis by modulating MOESIN lactylation and enhancing TGF-\u03b2 signaling in regulatory T cells",
-            "METTL5 stabilizes c\u2010Myc by facilitating USP5 translation to reprogram glucose metabolism and promote hepatocellular carcinoma progression",
-            "Ubiquitin-Specific Proteases (USPs) and Metabolic Disorders"
-          ]
-        },
-        {
-          "term": "efficiency",
-          "count": 1,
-          "samples": [
-            "Lactylation-Related Gene Signature Effectively Predicts Prognosis and Treatment Responsiveness in Hepatocellular Carcinoma"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "unavailable",
-        "abstract_coverage": 0.75
-      },
-      "why_now": "The field's share of publications is up ~1.85x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: degradation, sensitivity, crosstalk.",
-      "n_works": 120
-    },
-    {
-      "topic": "EEG and Brain-Computer Interfaces",
-      "id": "T10429",
-      "field": "Neuroscience",
-      "research_growth": 1.84,
-      "activate_present": false,
-      "funding_phrase": "unavailable (no clean keyword match)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "Center for Translational Research in Neuroimaging and Data Science",
-          "type": "facility",
-          "recent": 46,
+          "recent": 128,
           "growth": 3,
-          "spec": 38.7,
-          "score": 27.132169501327013
+          "spec": 1.0,
+          "score": 12.080639605265109
         },
         {
-          "name": "Emory University",
+          "name": "University of Illinois Urbana-Champaign",
           "type": "education",
-          "recent": 160,
-          "growth": 2.4,
-          "spec": 2.3,
-          "score": 18.660747009801575
+          "recent": 110,
+          "growth": 2.1,
+          "spec": 1.7,
+          "score": 9.566533510457845
         },
         {
-          "name": "Harvard University",
+          "name": "University of Illinois Chicago",
           "type": "education",
-          "recent": 315,
+          "recent": 115,
           "growth": 1.3,
-          "spec": 1.1,
-          "score": 13.042673035065624
+          "spec": 2.9,
+          "score": 8.1332600445511
         },
         {
-          "name": "Massachusetts General Hospital",
-          "type": "healthcare",
-          "recent": 183,
-          "growth": 1.2,
-          "spec": 2.5,
-          "score": 11.203941641147605
-        },
-        {
-          "name": "Providence VA Medical Center",
-          "type": "healthcare",
-          "recent": 46,
-          "growth": 1.4,
-          "spec": 28.1,
-          "score": 10.432570361580847
-        },
-        {
-          "name": "Shirley Ryan AbilityLab",
-          "type": "healthcare",
-          "recent": 39,
-          "growth": 1.6,
-          "spec": 24.0,
-          "score": 9.42529227133037
+          "name": "Northeastern University",
+          "type": "education",
+          "recent": 63,
+          "growth": 2.6,
+          "spec": 1.9,
+          "score": 7.126354172266172
         },
         {
           "name": "Carnegie Mellon University",
           "type": "education",
-          "recent": 118,
+          "recent": 88,
           "growth": 1.5,
-          "spec": 2.7,
-          "score": 8.98937710225476
+          "spec": 2.5,
+          "score": 6.406188373065197
         },
         {
-          "name": "Washington University in St. Louis",
+          "name": "University of Southern California",
           "type": "education",
-          "recent": 93,
-          "growth": 2.5,
+          "recent": 64,
+          "growth": 2.8,
+          "spec": 1.0,
+          "score": 5.670186256724529
+        },
+        {
+          "name": "Cornell University",
+          "type": "education",
+          "recent": 77,
+          "growth": 1.9,
+          "spec": 1.1,
+          "score": 5.0204292095030185
+        },
+        {
+          "name": "Georgia Institute of Technology",
+          "type": "education",
+          "recent": 62,
+          "growth": 1.8,
           "spec": 1.3,
-          "score": 8.333724126661101
+          "score": 3.9030255421391753
         }
       ],
       "bottlenecks": [
         {
-          "term": "sensitivity",
-          "count": 6,
+          "term": "efficiency",
+          "count": 10,
           "samples": [
-            "Brain-Like Initial-Boosted Hyperchaos and Application in Biomedical Image Encryption",
-            "Automated Interpretation of Clinical Electroencephalograms Using Artificial Intelligence",
-            "EEG-ITNet: An Explainable Inception Temporal Convolutional Network for Motor Imagery Classification"
+            "A Survey of Graph Neural Networks for Recommender Systems: Challenges, Methods, and Directions",
+            "Are Graph Augmentations Necessary?",
+            "XSimGCL: Towards Extremely Simple Graph Contrastive Learning for Recommendation"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 5,
+          "samples": [
+            "Bootstrap Latent Representations for Multi-modal Recommendation",
+            "A Tale of Two Graphs: Freezing and Denoising Graph Structures for Multimodal Recommendation",
+            "Uncovering ChatGPT\u2019s Capabilities in Recommender Systems"
+          ]
+        },
+        {
+          "term": "scalability",
+          "count": 3,
+          "samples": [
+            "A systematic review and research perspective on recommender systems",
+            "Reinforcement Learning based Recommender Systems: A Survey",
+            "Representation Learning with Large Language Models for Recommendation"
+          ]
+        },
+        {
+          "term": "reproducibility",
+          "count": 3,
+          "samples": [
+            "LLMRec: Large Language Models with Graph Augmentation for Recommendation",
+            "Debiased Contrastive Learning for Sequential Recommendation",
+            "Leveraging Large Language Models for Sequential Recommendation"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 1,
+          "samples": [
+            "Hypergraph Contrastive Collaborative Filtering"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.86
+      },
+      "why_now": "The field's share of publications is up ~1.22x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: efficiency, cost, scalability.",
+      "n_works": 120
+    },
+    {
+      "topic": "Nanoparticles: synthesis and applications",
+      "id": "T10079",
+      "field": "Materials Science",
+      "research_growth": 1.2,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Connecticut Agricultural Experiment Station",
+          "type": "government",
+          "recent": 63,
+          "growth": 1.0,
+          "spec": 55.3,
+          "score": 14.810113898421259
+        },
+        {
+          "name": "North Carolina Agricultural and Technical State University",
+          "type": "education",
+          "recent": 27,
+          "growth": 3,
+          "spec": 5.6,
+          "score": 6.062383163950956
+        },
+        {
+          "name": "Stanford Cardiovascular Institute",
+          "type": "facility",
+          "recent": 16,
+          "growth": null,
+          "spec": 8.6,
+          "score": 2.9687270850733647
+        },
+        {
+          "name": "Missouri State University",
+          "type": "education",
+          "recent": 16,
+          "growth": 1.8,
+          "spec": 6.5,
+          "score": 2.2935152931379226
+        },
+        {
+          "name": "University of Illinois Chicago",
+          "type": "education",
+          "recent": 27,
+          "growth": 3,
+          "spec": 0.7,
+          "score": 2.124073938873012
+        },
+        {
+          "name": "University of Missouri",
+          "type": "education",
+          "recent": 27,
+          "growth": 2.1,
+          "spec": 0.9,
+          "score": 1.6543910091524132
+        },
+        {
+          "name": "University of Florida",
+          "type": "education",
+          "recent": 39,
+          "growth": 1.8,
+          "spec": 0.5,
+          "score": 1.4675834032850166
+        },
+        {
+          "name": "The University of Texas at El Paso",
+          "type": "education",
+          "recent": 35,
+          "growth": 0.7,
+          "spec": 3.8,
+          "score": 1.4293422642092883
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "toxicity",
+          "count": 34,
+          "samples": [
+            "Nanoparticles\u2010induced potential toxicity on human health: Applications, toxicity mechanisms, and evaluation models",
+            "Structural parameters of nanoparticles affecting their toxicity for biomedical applications: a review",
+            "Nanoparticles in Plants: Uptake, Transport and Physiological Activity in Leaf and Root"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 21,
+          "samples": [
+            "A review on nanoparticles: characteristics, synthesis, applications, and challenges",
+            "Synthesis of green nanoparticles for energy, biomedical, environmental, agricultural, and food applications: A review",
+            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its "
           ]
         },
         {
           "term": "stability",
+          "count": 16,
+          "samples": [
+            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its ",
+            "Silver Nanoparticles (AgNPs): Comprehensive Insights into Bio/Synthesis, Key Influencing Factors, Multifaceted Applications, and Toxicity\u2500A 2024 Updat",
+            "Green synthesis of silver nanoparticles: A comprehensive review of methods, influencing factors, and applications"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 11,
+          "samples": [
+            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its ",
+            "Nanoparticles in Plants: Uptake, Transport and Physiological Activity in Leaf and Root",
+            "Biological agents for synthesis of nanoparticles and their applications"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 6,
+          "samples": [
+            "A review on green synthesis of silver nanoparticles (SNPs) using plant extracts: a multifaceted approach in photocatalysis, environmental remediation,",
+            "Plant-Based Extracts as Reducing, Capping, and Stabilizing Agents for the Green Synthesis of Inorganic Nanoparticles",
+            "Green synthesis of copper oxide nanoparticles and its efficiency in degradation of rifampicin antibiotic"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.88
+      },
+      "why_now": "The field's share of publications is up ~1.2x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: toxicity, cost, stability.",
+      "n_works": 120
+    },
+    {
+      "topic": "Pharmacovigilance and Adverse Drug Reactions",
+      "id": "T11943",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "research_growth": 1.15,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "United States Food and Drug Administration",
+          "type": "government",
+          "recent": 148,
+          "growth": 0.9,
+          "spec": 20.6,
+          "score": 18.58496136960317
+        },
+        {
+          "name": "Center for Drug Evaluation and Research",
+          "type": "facility",
+          "recent": 74,
+          "growth": 0.8,
+          "spec": 34.6,
+          "score": 10.840496776814543
+        },
+        {
+          "name": "Harvard Pilgrim Health Care",
+          "type": "healthcare",
+          "recent": 40,
+          "growth": 0.8,
+          "spec": 18.9,
+          "score": 4.493729653576982
+        },
+        {
+          "name": "Harvard University",
+          "type": "education",
+          "recent": 136,
+          "growth": 1.1,
+          "spec": 0.6,
+          "score": 3.6356713215027097
+        },
+        {
+          "name": "Centers for Disease Control and Prevention",
+          "type": "government",
+          "recent": 59,
+          "growth": 0.9,
+          "spec": 4.1,
+          "score": 3.4923283080315737
+        },
+        {
+          "name": "Center for Biologics Evaluation and Research",
+          "type": "facility",
+          "recent": 28,
+          "growth": 0.7,
+          "spec": 26.5,
+          "score": 3.2733957350428255
+        },
+        {
+          "name": "Zucker Hillside Hospital",
+          "type": "healthcare",
+          "recent": 14,
+          "growth": null,
+          "spec": 12.1,
+          "score": 3.0787028199455344
+        },
+        {
+          "name": "University of California, Los Angeles",
+          "type": "education",
+          "recent": 37,
+          "growth": 3,
+          "spec": 0.4,
+          "score": 2.0821448639184577
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "toxicity",
+          "count": 8,
+          "samples": [
+            "Association between different GLP-1 receptor agonists and gastrointestinal adverse reactions: A real-world disproportionality study based on FDA adver",
+            "Adverse Drug Reactions and Toxicity of the Food and Drug Administration\u2013Approved Antisense Oligonucleotide Drugs",
+            "A review of criteria strictness in \u201cToxicity Grading Scale for Healthy Adult and Adolescent Volunteers Enrolled in Preventive Vaccine Clinical Trials\u201d"
+          ]
+        },
+        {
+          "term": "sensitivity",
+          "count": 6,
+          "samples": [
+            "Disproportionality Analysis From World Health Organization Data on Semaglutide, Liraglutide, and Suicidality",
+            "Association of Glucagon-Like Peptide-1 Receptor Agonists With Optic Nerve and Retinal Adverse Events: A Population-Based Observational Study Across 18",
+            "Background rates of 41 adverse events of special interest for COVID-19 vaccines in 10 European healthcare databases - an ACCESS cohort study"
+          ]
+        },
+        {
+          "term": "yield",
+          "count": 2,
+          "samples": [
+            "Adverse drug reaction signal detection methods in spontaneous reporting system: A systematic review",
+            "A Gender Hypothesis of sex disparities in adverse drug events"
+          ]
+        },
+        {
+          "term": "lifetime",
+          "count": 1,
+          "samples": [
+            "Pharmacovigilance: reporting requirements throughout a product\u2019s lifecycle"
+          ]
+        },
+        {
+          "term": "stability",
+          "count": 1,
+          "samples": [
+            "Emerging Toxicities of Antibody-Drug Conjugates for Breast Cancer: Clinical Prioritization of Adverse Events from the FDA Adverse Event Reporting Syst"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.79
+      },
+      "why_now": "The field's share of publications is up ~1.15x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: toxicity, sensitivity, yield.",
+      "n_works": 120
+    },
+    {
+      "topic": "Remote Sensing in Agriculture",
+      "id": "T10111",
+      "field": "Environmental Science",
+      "research_growth": 1.15,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Agricultural Research Service",
+          "type": "government",
+          "recent": 299,
+          "growth": 1.1,
+          "spec": 10.6,
+          "score": 32.99215739642375
+        },
+        {
+          "name": "United States Department of Agriculture",
+          "type": "government",
+          "recent": 240,
+          "growth": 1.2,
+          "spec": 7.6,
+          "score": 26.097236285909148
+        },
+        {
+          "name": "Mississippi State University",
+          "type": "education",
+          "recent": 77,
+          "growth": 2.2,
+          "spec": 6.2,
+          "score": 13.291750901986441
+        },
+        {
+          "name": "South Dakota State University",
+          "type": "education",
+          "recent": 78,
+          "growth": 1.2,
+          "spec": 16.1,
+          "score": 12.248132198575341
+        },
+        {
+          "name": "University of Maryland, College Park",
+          "type": "education",
+          "recent": 184,
+          "growth": 0.9,
+          "spec": 4.0,
+          "score": 10.085735044492212
+        },
+        {
+          "name": "University of Wisconsin\u2013Madison",
+          "type": "education",
+          "recent": 156,
+          "growth": 1.3,
+          "spec": 1.9,
+          "score": 8.852268809970102
+        },
+        {
+          "name": "Beltsville Agricultural Research Center",
+          "type": "facility",
+          "recent": 53,
+          "growth": 1.2,
+          "spec": 18.2,
+          "score": 8.82061166958624
+        },
+        {
+          "name": "University of Nebraska\u2013Lincoln",
+          "type": "education",
+          "recent": 137,
+          "growth": 1.1,
+          "spec": 3.1,
+          "score": 8.203575415822932
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "yield",
+          "count": 18,
+          "samples": [
+            "A Systematic Literature Review on Crop Yield Prediction with Deep Learning and Remote Sensing",
+            "Remote-Sensing Data and Deep-Learning Techniques in Crop Mapping and Yield Prediction: A Systematic Review",
+            "Need and vision for global medium-resolution Landsat and Sentinel-2 data products"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 5,
+          "samples": [
+            "Development of the GLASS 250-m leaf area index product (version 6) from MODIS data using the bidirectional LSTM deep learning model",
+            "Remote Sensing in Field Crop Monitoring: A Comprehensive Review of Sensor Systems, Data Analyses and Recent Advances",
+            "Review of Remote Sensing Applications in Grassland Monitoring"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 5,
+          "samples": [
+            "Spatiotemporally consistent global dataset of the GIMMS Normalized Difference Vegetation Index (PKU GIMMS NDVI) from 1982 to 2022",
+            "NDVI-based vegetation dynamics and their responses to climate change and human activities from 1982 to 2020: A case study in the Mu Us Sandy Land, Chi",
+            "Review of Remote Sensing Applications in Grassland Monitoring"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 5,
+          "samples": [
+            "Review of Remote Sensing Applications in Grassland Monitoring",
+            "State of Major Vegetation Indices in Precision Agriculture Studies Indexed in Web of Science: A Review",
+            "A comprehensive review of remote sensing platforms, sensors, and applications in nut crops"
+          ]
+        },
+        {
+          "term": "contamination",
+          "count": 4,
+          "samples": [
+            "Development of the GLASS 250-m leaf area index product (version 6) from MODIS data using the bidirectional LSTM deep learning model",
+            "A global seamless 1 km resolution daily land surface temperature dataset (2003\u20132020)",
+            "phenofit : An R package for extracting vegetation phenology from time series remote sensing"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.69
+      },
+      "why_now": "The field's share of publications is up ~1.15x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: yield, efficiency, degradation.",
+      "n_works": 120
+    },
+    {
+      "topic": "Plant-Microbe Interactions and Immunity",
+      "id": "T10076",
+      "field": "Agricultural and Biological Sciences",
+      "research_growth": 1.13,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Agricultural Research Service",
+          "type": "government",
+          "recent": 300,
+          "growth": 1.5,
+          "spec": 10.6,
+          "score": 47.84519785187164
+        },
+        {
+          "name": "United States Department of Agriculture",
+          "type": "government",
+          "recent": 242,
+          "growth": 1.7,
+          "spec": 7.6,
+          "score": 36.026138367308576
+        },
+        {
+          "name": "Montana State University",
+          "type": "education",
+          "recent": 70,
+          "growth": 3,
+          "spec": 8.2,
+          "score": 19.01250666892889
+        },
+        {
+          "name": "Connecticut Agricultural Experiment Station",
+          "type": "government",
+          "recent": 33,
+          "growth": 2.1,
+          "spec": 28.9,
+          "score": 11.580103509303543
+        },
+        {
+          "name": "University of Florida",
+          "type": "education",
+          "recent": 137,
+          "growth": 1.4,
+          "spec": 1.6,
+          "score": 7.6982788568565255
+        },
+        {
+          "name": "University of California, Davis",
+          "type": "education",
+          "recent": 151,
+          "growth": 1.0,
+          "spec": 2.3,
+          "score": 7.434855736712011
+        },
+        {
+          "name": "Institute of Food and Agricultural Sciences",
+          "type": "facility",
+          "recent": 55,
+          "growth": 1.1,
+          "spec": 14.4,
+          "score": 6.980261593839441
+        },
+        {
+          "name": "Michigan State University",
+          "type": "education",
+          "recent": 122,
+          "growth": 1.6,
+          "spec": 0.7,
+          "score": 4.966087827435614
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "yield",
+          "count": 17,
+          "samples": [
+            "How do plants defend themselves against pathogens-Biochemical mechanisms and genetic interventions",
+            "Plant growth-promoting microorganisms as biocontrol agents of plant diseases: Mechanisms, challenges and future perspectives",
+            "The rhizosphere microbiome: Plant\u2013microbial interactions for resource acquisition"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 8,
+          "samples": [
+            "Trichoderma: The Current Status of Its Application in Agriculture for the Biocontrol of Fungal Phytopathogens and Stimulation of Plant Growth",
+            "Bacterial Siderophores: Classification, Biosynthesis, Perspectives of Use in Agriculture",
+            "Plant domestication shapes rhizosphere microbiome assembly and metabolic functions"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 7,
+          "samples": [
+            "Trichoderma and its role in biological control of plant fungal and nematode disease",
+            "Soil phosphorus transformation and plant uptake driven by phosphate-solubilizing microorganisms",
+            "Prospects for Using Phosphate-Solubilizing Microorganisms as Natural Fertilizers in Agriculture"
+          ]
+        },
+        {
+          "term": "stability",
+          "count": 4,
+          "samples": [
+            "Co-occurrence networks reveal more complexity than community composition in resistance and resilience of microbial communities",
+            "Bacillus subtilis impact on plant growth, soil health and environment: Dr. Jekyll and Mr. Hyde",
+            "The Role of Synthetic Microbial Communities (SynCom) in Sustainable Agriculture"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 4,
+          "samples": [
+            "Trichoderma and its role in biological control of plant fungal and nematode disease",
+            "The Role of Plant Growth-Promoting Rhizobacteria (PGPR) in Mitigating Plant\u2019s Environmental Stresses",
+            "Prospects for Using Phosphate-Solubilizing Microorganisms as Natural Fertilizers in Agriculture"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.86
+      },
+      "why_now": "The field's share of publications is up ~1.13x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: yield, degradation, efficiency.",
+      "n_works": 120
+    },
+    {
+      "topic": "Medicinal Plant Research",
+      "id": "T14521",
+      "field": "Agricultural and Biological Sciences",
+      "research_growth": 1.13,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Appalachian State University",
+          "type": "education",
+          "recent": 10,
+          "growth": null,
+          "spec": 2.6,
+          "score": 1.0224863355200124
+        },
+        {
+          "name": "University of California, Los Angeles",
+          "type": "education",
+          "recent": 19,
+          "growth": 3,
+          "spec": 0.2,
+          "score": 0.7661940186698095
+        },
+        {
+          "name": "University of Missouri",
+          "type": "education",
+          "recent": 17,
+          "growth": 1.4,
+          "spec": 0.5,
+          "score": 0.5637845373859178
+        },
+        {
+          "name": "Lake Erie College of Osteopathic Medicine",
+          "type": "education",
+          "recent": 6,
+          "growth": 1.5,
+          "spec": 3.0,
+          "score": 0.49160025482298003
+        },
+        {
+          "name": "University of Alabama at Birmingham",
+          "type": "education",
+          "recent": 9,
+          "growth": 3,
+          "spec": 0.2,
+          "score": 0.4083260920559523
+        },
+        {
+          "name": "University of Maryland, College Park",
+          "type": "education",
+          "recent": 11,
+          "growth": null,
+          "spec": 0.2,
+          "score": 0.33971747050692486
+        },
+        {
+          "name": "Thomas Jefferson University",
+          "type": "education",
+          "recent": 8,
+          "growth": null,
+          "spec": 0.4,
+          "score": 0.3348812306112493
+        },
+        {
+          "name": "University of New Haven",
+          "type": "education",
+          "recent": 6,
+          "growth": null,
+          "spec": 3.0,
+          "score": 0.32912759672317715
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "toxicity",
+          "count": 18,
+          "samples": [
+            "Plants in Anticancer Drug Discovery: From Molecular Mechanism to Chemoprevention",
+            "Synergistic effects of natural compounds and conventional chemotherapeutic agents: recent insights for the development of cancer treatment strategies",
+            "Natural Products for Cancer Therapy: A Review of Their Mechanism of Actions and Toxicity in the Past Decade"
+          ]
+        },
+        {
+          "term": "selectivity",
+          "count": 4,
+          "samples": [
+            "Synergistic effects of natural compounds and conventional chemotherapeutic agents: recent insights for the development of cancer treatment strategies",
+            "Combination Anticancer Therapies Using Selected Phytochemicals",
+            "Plants as a Source of Anticancer Agents: From Bench to Bedside"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 4,
+          "samples": [
+            "Phytochemical Profile, Biological Properties, and Food Applications of the Medicinal Plant Syzygium cumini",
+            "Phytochemical Testing Methodologies and Principles for Preliminary Screening/ Qualitative Testing",
+            "Anti-breast cancer effects of phytochemicals: primary, secondary, and tertiary care"
+          ]
+        },
+        {
+          "term": "yield",
           "count": 3,
           "samples": [
-            "Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients",
-            "GANSER: A Self-Supervised Data Augmentation Framework for EEG-Based Emotion Recognition",
-            "PR-PL: A Novel Prototypical Representation Based Pairwise Learning Framework for Emotion Recognition Using EEG Signals"
+            "Natural Products/Bioactive Compounds as a Source of Anticancer Drugs",
+            "Extraction and Processing of Bioactive Phytoconstituents from Widely Used South African Medicinal Plants for the Preparation of Effective Traditional ",
+            "GC-MS Analysis of Bioactive Compounds Extracted from Plant Rhazya stricta Using Various Solvents"
           ]
         },
         {
           "term": "efficiency",
           "count": 2,
           "samples": [
-            "Automated Interpretation of Clinical Electroencephalograms Using Artificial Intelligence",
-            "An automated detection of epileptic seizures EEG using CNN classifier based on feature fusion with high accuracy"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 1,
-          "samples": [
-            "Non-Invasive Brain-Computer Interfaces: State of the Art and Trends"
-          ]
-        },
-        {
-          "term": "contamination",
-          "count": 1,
-          "samples": [
-            "Removal of movement-induced EEG artifacts: current state of the art and guidelines"
+            "Anti-inflammatory activity of phytochemicals from medicinal plants and their nanoparticles: A review",
+            "Medicinal plants and human health: a comprehensive review of bioactive compounds, therapeutic effects, and applications"
           ]
         }
       ],
@@ -2035,111 +2164,485 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "unavailable",
-        "abstract_coverage": 0.8
+        "abstract_coverage": 0.92
       },
-      "why_now": "The field's share of publications is up ~1.84x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: sensitivity, stability, efficiency.",
+      "why_now": "The field's share of publications is up ~1.13x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: toxicity, selectivity, cost.",
       "n_works": 120
     },
     {
-      "topic": "Supercapacitor Materials and Fabrication",
-      "id": "T10179",
-      "field": "Materials Science",
-      "research_growth": 1.83,
-      "activate_present": true,
+      "topic": "Arduino and IoT Applications",
+      "id": "T13420",
+      "field": "Engineering",
+      "research_growth": 1.12,
+      "activate_present": false,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Central Connecticut State University",
+          "name": "California State Polytechnic University",
+          "type": "education",
+          "recent": 11,
+          "growth": null,
+          "spec": 3.5,
+          "score": 1.29554479574447
+        },
+        {
+          "name": "University of Wyoming",
+          "type": "education",
+          "recent": 19,
+          "growth": 0.9,
+          "spec": 2.0,
+          "score": 0.7995150003927088
+        },
+        {
+          "name": "Carnegie Mellon University",
+          "type": "education",
+          "recent": 7,
+          "growth": 3,
+          "spec": 0.2,
+          "score": 0.2939764828220237
+        },
+        {
+          "name": "Harvard University",
           "type": "education",
           "recent": 13,
           "growth": null,
-          "spec": 10.9,
-          "score": 2.710687382741972
+          "spec": 0.1,
+          "score": 0.1975114969988997
         },
         {
-          "name": "South Dakota School of Mines and Technology",
+          "name": "Texas A&M University",
           "type": "education",
-          "recent": 17,
-          "growth": 1.5,
-          "spec": 9.7,
-          "score": 2.58872873990437
+          "recent": 9,
+          "growth": 1.8,
+          "spec": 0.1,
+          "score": 0.19366085146414766
+        },
+        {
+          "name": "University of Florida",
+          "type": "education",
+          "recent": 6,
+          "growth": 3.0,
+          "spec": 0.1,
+          "score": 0.1498690951714653
+        },
+        {
+          "name": "Pennsylvania State University",
+          "type": "education",
+          "recent": 7,
+          "growth": 1.8,
+          "spec": 0.1,
+          "score": 0.1229142164899584
         },
         {
           "name": "Northeastern University",
           "type": "education",
-          "recent": 36,
-          "growth": 2.2,
-          "spec": 1.0,
-          "score": 2.5057872245667268
-        },
-        {
-          "name": "The University of Texas at Dallas",
-          "type": "education",
-          "recent": 43,
-          "growth": 1.0,
-          "spec": 1.7,
-          "score": 1.868682139332789
-        },
-        {
-          "name": "University at Buffalo, State University of New York",
-          "type": "education",
-          "recent": 32,
-          "growth": 1.5,
-          "spec": 1.1,
-          "score": 1.6188893777262978
-        },
-        {
-          "name": "Southern Connecticut State University",
-          "type": "education",
-          "recent": 9,
+          "recent": 7,
           "growth": null,
-          "spec": 7.4,
-          "score": 1.5472842886653826
-        },
-        {
-          "name": "University of Memphis",
-          "type": "education",
-          "recent": 20,
-          "growth": 1.5,
-          "spec": 2.4,
-          "score": 1.521998835551479
-        },
-        {
-          "name": "University of Arkansas at Fayetteville",
-          "type": "education",
-          "recent": 20,
-          "growth": null,
-          "spec": 1.2,
-          "score": 1.39393131389723
+          "spec": 0.2,
+          "score": 0.10054820701610118
         }
       ],
       "bottlenecks": [
         {
-          "term": "stability",
-          "count": 15,
+          "term": "cost",
+          "count": 38,
           "samples": [
-            "Review on Graphene-, Graphene Oxide-, Reduced Graphene Oxide-Based Flexible Composites: From Fabrication to Applications",
-            "Supercapacitor and electrochemical techniques: A brief review",
-            "Conductive Metal\u2013Organic Frameworks for Supercapacitors"
+            "Advances in real time smart monitoring of environmental parameters using IoT and sensors",
+            "Getting Started with Raspberry Pi",
+            "Arduino-Based Weather Monitoring System"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 16,
+          "samples": [
+            "IoT enabled smart solar water heater system using real time ThingSpeak IoT platform",
+            "Performance Evaluation of C/C++, MicroPython, Rust and TinyGo Programming Languages on ESP32 Microcontroller",
+            "Smart Electronic Arm Module using Arduino Applications"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 3,
+          "samples": [
+            "An IoT Based Automatic Waste Segregation and Monitoring System",
+            "Design and implementation of 3-D printed radiation shields for environmental sensors",
+            "Iot Based Milk Monitoring System for the Detection of Milk Adulteration"
+          ]
+        },
+        {
+          "term": "yield",
+          "count": 1,
+          "samples": [
+            "Arduino based weather monitoring system"
+          ]
+        },
+        {
+          "term": "sensitivity",
+          "count": 1,
+          "samples": [
+            "Solar panel surface dirt detection and removal based on arduino color recognition"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.89
+      },
+      "why_now": "The field's share of publications is up ~1.12x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: cost, efficiency, degradation.",
+      "n_works": 120
+    },
+    {
+      "topic": "Amphibian and Reptile Biology",
+      "id": "T10332",
+      "field": "Environmental Science",
+      "research_growth": 1.11,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "United States Geological Survey",
+          "type": "government",
+          "recent": 118,
+          "growth": 1.0,
+          "spec": 5.1,
+          "score": 8.45125744436226
+        },
+        {
+          "name": "Stephen F. Austin State University",
+          "type": "education",
+          "recent": 26,
+          "growth": null,
+          "spec": 22.0,
+          "score": 7.715517645093734
+        },
+        {
+          "name": "Villanova University",
+          "type": "education",
+          "recent": 71,
+          "growth": 0.8,
+          "spec": 13.4,
+          "score": 6.784369385899137
+        },
+        {
+          "name": "Western Ecological Research Center",
+          "type": "facility",
+          "recent": 39,
+          "growth": 1.1,
+          "spec": 22.7,
+          "score": 6.371283859434667
+        },
+        {
+          "name": "University of Florida",
+          "type": "education",
+          "recent": 144,
+          "growth": 1.0,
+          "spec": 1.7,
+          "score": 6.084927175724756
+        },
+        {
+          "name": "National Park Service",
+          "type": "government",
+          "recent": 32,
+          "growth": 2.0,
+          "spec": 9.0,
+          "score": 6.066929891126749
+        },
+        {
+          "name": "United States Fish and Wildlife Service",
+          "type": "government",
+          "recent": 38,
+          "growth": 1.3,
+          "spec": 12.7,
+          "score": 5.60870476980145
+        },
+        {
+          "name": "Texas State University",
+          "type": "education",
+          "recent": 36,
+          "growth": 1.7,
+          "spec": 4.3,
+          "score": 4.044242829026394
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "sensitivity",
+          "count": 3,
+          "samples": [
+            "Global exposure risk of frogs to increasing environmental dryness",
+            "\u201cHeat waves\u201d experienced during larval life have species-specific consequences on life-history traits and sexual development in anuran amphibians",
+            "Can nesting behaviour allow reptiles to adapt to climate change?"
+          ]
+        },
+        {
+          "term": "stability",
+          "count": 2,
+          "samples": [
+            "Microbiome function predicts amphibian chytridiomycosis disease dynamics",
+            "Unnecessary splitting of genus-level clades reduces taxonomic stability in amphibians"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 2,
+          "samples": [
+            "Response of farmland reptiles to agricultural intensification: Collapse of the common adder Vipera berus and the western green lizard Lacerta bilineat",
+            "Description of three new Boulenophrys species from eastern Guangdong, China, emphasizing the urgency of ecological conservation in this region (Anura,"
+          ]
+        },
+        {
+          "term": "throughput",
+          "count": 1,
+          "samples": [
+            "Microbiome function predicts amphibian chytridiomycosis disease dynamics"
+          ]
+        },
+        {
+          "term": "yield",
+          "count": 1,
+          "samples": [
+            "Complex Organisms Must Deal with Complex Threats: How Does Amphibian Conservation Deal with Biphasic Life Cycles?"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.9
+      },
+      "why_now": "The field's share of publications is up ~1.11x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: sensitivity, stability, degradation.",
+      "n_works": 120
+    },
+    {
+      "topic": "Medical Image Segmentation Techniques",
+      "id": "T10052",
+      "field": "Computer Science",
+      "research_growth": 1.1,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Athinoula A. Martinos Center for Biomedical Imaging",
+          "type": "facility",
+          "recent": 112,
+          "growth": 1.5,
+          "spec": 33.3,
+          "score": 30.508913210365474
+        },
+        {
+          "name": "Harvard University",
+          "type": "education",
+          "recent": 405,
+          "growth": 1.5,
+          "spec": 1.8,
+          "score": 25.29019748995263
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "type": "healthcare",
+          "recent": 252,
+          "growth": 1.7,
+          "spec": 3.6,
+          "score": 25.168606004370172
+        },
+        {
+          "name": "Johns Hopkins University",
+          "type": "education",
+          "recent": 336,
+          "growth": 1.2,
+          "spec": 2.7,
+          "score": 21.415296922719275
+        },
+        {
+          "name": "National Institutes of Health Clinical Center",
+          "type": "healthcare",
+          "recent": 69,
+          "growth": 1.7,
+          "spec": 24.4,
+          "score": 18.138408041667102
+        },
+        {
+          "name": "Vanderbilt University",
+          "type": "education",
+          "recent": 178,
+          "growth": 1.2,
+          "spec": 4.8,
+          "score": 14.790240478025193
+        },
+        {
+          "name": "Northwestern University",
+          "type": "education",
+          "recent": 102,
+          "growth": 3,
+          "spec": 1.4,
+          "score": 11.417714077275702
+        },
+        {
+          "name": "University of Pennsylvania",
+          "type": "education",
+          "recent": 200,
+          "growth": 1.2,
+          "spec": 2.0,
+          "score": 10.383641318875709
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "efficiency",
+          "count": 9,
+          "samples": [
+            "Dual u-net with resnet encoder for segmentation of medical images",
+            "Dynamic Snake Convolution based on Topological Geometric Constraints for Tubular Structure Segmentation",
+            "EMCAD: Efficient Multi-Scale Convolutional Attention Decoding for Medical Image Segmentation"
           ]
         },
         {
           "term": "cost",
           "count": 7,
           "samples": [
-            "Recent Advances in Laser\u2010Induced Graphene: Mechanism, Fabrication, Properties, and Applications in Flexible Electronics",
-            "Functional Carbon from Nature: Biomass\u2010Derived Carbon Materials and the Recent Progress of Their Applications",
-            "A review on carbon materials for electrochemical energy storage applications: State of the art, implementation, and synergy with metallic compounds fo"
+            "VM-UNet: Vision Mamba UNet for Medical Image Segmentation",
+            "UNETR++: Delving Into Efficient and Accurate 3D Medical Image Segmentation",
+            "MALUNet: A Multi-Attention and Light-weight UNet for Skin Lesion Segmentation"
+          ]
+        },
+        {
+          "term": "reproducibility",
+          "count": 1,
+          "samples": [
+            "Towards a guideline for evaluation metrics in medical image segmentation"
+          ]
+        },
+        {
+          "term": "sensitivity",
+          "count": 1,
+          "samples": [
+            "Towards a guideline for evaluation metrics in medical image segmentation"
+          ]
+        },
+        {
+          "term": "yield",
+          "count": 1,
+          "samples": [
+            "Local contrastive loss with pseudo-label based self-training for semi-supervised medical image segmentation"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.55
+      },
+      "why_now": "The field's share of publications is up ~1.1x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: efficiency, cost, reproducibility.",
+      "n_works": 120
+    },
+    {
+      "topic": "Supercapacitor Materials and Fabrication",
+      "id": "T10179",
+      "field": "Materials Science",
+      "research_growth": 1.09,
+      "activate_present": true,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "South Dakota School of Mines and Technology",
+          "type": "education",
+          "recent": 18,
+          "growth": 1.6,
+          "spec": 10.9,
+          "score": 3.075495110929795
+        },
+        {
+          "name": "Central Connecticut State University",
+          "type": "education",
+          "recent": 14,
+          "growth": null,
+          "spec": 12.0,
+          "score": 3.07339927971133
+        },
+        {
+          "name": "North Carolina Agricultural and Technical State University",
+          "type": "education",
+          "recent": 22,
+          "growth": null,
+          "spec": 4.6,
+          "score": 2.9726275452571547
+        },
+        {
+          "name": "Iowa State University",
+          "type": "education",
+          "recent": 29,
+          "growth": 3,
+          "spec": 1.1,
+          "score": 2.842950902807826
+        },
+        {
+          "name": "The University of Texas at Dallas",
+          "type": "education",
+          "recent": 41,
+          "growth": 1.1,
+          "spec": 1.7,
+          "score": 1.839466792585793
+        },
+        {
+          "name": "Northeastern University",
+          "type": "education",
+          "recent": 31,
+          "growth": 1.9,
+          "spec": 0.9,
+          "score": 1.8155638319800071
+        },
+        {
+          "name": "Southern Connecticut State University",
+          "type": "education",
+          "recent": 9,
+          "growth": null,
+          "spec": 7.7,
+          "score": 1.5827680307534828
+        },
+        {
+          "name": "University at Buffalo, State University of New York",
+          "type": "education",
+          "recent": 31,
+          "growth": 1.5,
+          "spec": 1.1,
+          "score": 1.5514163510471854
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "stability",
+          "count": 16,
+          "samples": [
+            "Supercapacitor and electrochemical techniques: A brief review",
+            "Recent Advances in Carbon\u2010Based Electrodes for Energy Storage and Conversion",
+            "Conductive Metal\u2013Organic Frameworks for Supercapacitors"
           ]
         },
         {
           "term": "efficiency",
-          "count": 6,
+          "count": 7,
           "samples": [
             "A Comprehensive Review on Supercapacitor Applications and Developments",
             "A review of supercapacitors: Materials, technology, challenges, and renewable energy applications",
             "Recent Advanced Supercapacitor: A Review of Storage Mechanisms, Electrode Materials, Modification, and Perspectives"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 5,
+          "samples": [
+            "A review on carbon materials for electrochemical energy storage applications: State of the art, implementation, and synergy with metallic compounds fo",
+            "Status and Opportunities of Zinc Ion Hybrid Capacitors: Focus on Carbon Materials, Current Collectors, and Separators",
+            "High Energy Density Supercapacitors: An Overview of Efficient Electrode Materials, Electrolytes, Design, and Fabrication"
           ]
         },
         {
@@ -2165,387 +2668,122 @@
         "funding_match": "unavailable",
         "abstract_coverage": 0.55
       },
-      "why_now": "The field's share of publications is up ~1.83x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: stability, cost, efficiency.",
+      "why_now": "The field's share of publications is up ~1.09x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: stability, efficiency, cost.",
       "n_works": 120
     },
     {
-      "topic": "CRISPR and Genetic Engineering",
-      "id": "T10878",
+      "topic": "Genetic Associations and Epidemiology",
+      "id": "T10261",
       "field": "Biochemistry, Genetics and Molecular Biology",
-      "research_growth": 1.78,
-      "activate_present": true,
+      "research_growth": 1.08,
+      "activate_present": false,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Innovative Genomics Institute",
-          "type": "education",
-          "recent": 158,
-          "growth": 0.9,
-          "spec": 135.3,
-          "score": 51.29420049634904
-        },
-        {
-          "name": "Howard Hughes Medical Institute",
-          "type": "facility",
-          "recent": 405,
-          "growth": 0.9,
-          "spec": 17.7,
-          "score": 48.05828799009179
+          "name": "Philadelphia VA Medical Center",
+          "type": "healthcare",
+          "recent": 209,
+          "growth": 3,
+          "spec": 69.1,
+          "score": 164.80788816073095
         },
         {
           "name": "Harvard University",
           "type": "education",
-          "recent": 595,
-          "growth": 0.9,
-          "spec": 2.0,
-          "score": 25.154746586275127
-        },
-        {
-          "name": "Stanford University",
-          "type": "education",
-          "recent": 338,
-          "growth": 1.0,
-          "spec": 2.3,
-          "score": 17.14267506146736
-        },
-        {
-          "name": "Koch Institute for Integrative Cancer Research At MIT",
-          "type": "healthcare",
-          "recent": 57,
-          "growth": 1.7,
-          "spec": 28.6,
-          "score": 16.148342559938968
-        },
-        {
-          "name": "Massachusetts Institute of Technology",
-          "type": "education",
-          "recent": 289,
-          "growth": 0.9,
-          "spec": 3.3,
-          "score": 14.732187010085882
-        },
-        {
-          "name": "University of California, San Francisco",
-          "type": "education",
-          "recent": 260,
-          "growth": 0.9,
-          "spec": 3.1,
-          "score": 13.102329882900426
-        },
-        {
-          "name": "Stanford Medicine",
-          "type": "healthcare",
-          "recent": 191,
+          "recent": 1216,
           "growth": 1.1,
-          "spec": 3.8,
-          "score": 12.993333144205657
+          "spec": 5.4,
+          "score": 101.81619771555593
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "type": "healthcare",
+          "recent": 789,
+          "growth": 1.2,
+          "spec": 11.4,
+          "score": 101.31006786513812
+        },
+        {
+          "name": "Stanley Center for Psychiatric Research",
+          "type": "facility",
+          "recent": 207,
+          "growth": 1.1,
+          "spec": 138.6,
+          "score": 85.77940225203515
+        },
+        {
+          "name": "University of Pennsylvania",
+          "type": "education",
+          "recent": 678,
+          "growth": 1.4,
+          "spec": 6.8,
+          "score": 80.52913384331221
+        },
+        {
+          "name": "Vanderbilt University Medical Center",
+          "type": "healthcare",
+          "recent": 461,
+          "growth": 1.4,
+          "spec": 14.0,
+          "score": 79.11044816739118
+        },
+        {
+          "name": "Brigham and Women's Hospital",
+          "type": "healthcare",
+          "recent": 517,
+          "growth": 1.2,
+          "spec": 9.1,
+          "score": 59.453003075911134
+        },
+        {
+          "name": "VA Boston Healthcare System",
+          "type": "healthcare",
+          "recent": 171,
+          "growth": 1.8,
+          "spec": 29.9,
+          "score": 52.6694756377798
         }
       ],
       "bottlenecks": [
         {
-          "term": "efficiency",
-          "count": 23,
-          "samples": [
-            "CRISPR/Cas9 therapeutics: progress and prospects",
-            "Past, present, and future of CRISPR genome editing technologies",
-            "Current applications and future perspective of CRISPR/Cas9 gene editing in cancer"
-          ]
-        },
-        {
           "term": "sensitivity",
-          "count": 10,
+          "count": 8,
           "samples": [
-            "A CRISPR/Cas12a-empowered surface plasmon resonance platform for rapid and specific diagnosis of the Omicron variant of SARS-CoV-2",
-            "Amplification-free CRISPR/Cas detection technology: challenges, strategies, and perspectives",
-            "Photocontrolled crRNA activation enables robust CRISPR-Cas12a diagnostics"
-          ]
-        },
-        {
-          "term": "contamination",
-          "count": 5,
-          "samples": [
-            "Amplification-free CRISPR/Cas detection technology: challenges, strategies, and perspectives",
-            "Photocontrolled crRNA activation enables robust CRISPR-Cas12a diagnostics",
-            "Glycerol Additive Boosts 100-fold Sensitivity Enhancement for One-Pot RPA-CRISPR/Cas12a Assay"
+            "High-coverage whole-genome sequencing of the expanded 1000 Genomes Project cohort including 602 trios",
+            "Guidelines for performing Mendelian randomization investigations: update for summer 2023",
+            "The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity"
           ]
         },
         {
           "term": "throughput",
-          "count": 4,
-          "samples": [
-            "Automated assembly scaffolding using RagTag elevates a new tomato system for high-throughput genome editing",
-            "CRISPR-Cas12a-Derived Photoelectrochemical Biosensor for Point-Of-Care Diagnosis of Nucleic Acid",
-            "Multiplexed CRISPR-based microfluidic platform for clinical testing of respiratory viruses and identification of SARS-CoV-2 variants"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 4,
-          "samples": [
-            "A CRISPR/Cas12a-empowered surface plasmon resonance platform for rapid and specific diagnosis of the Omicron variant of SARS-CoV-2",
-            "Multiplexed CRISPR-based microfluidic platform for clinical testing of respiratory viruses and identification of SARS-CoV-2 variants",
-            "Split crRNA with CRISPR-Cas12a enabling highly sensitive and multiplexed detection of RNA and DNA"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "unavailable",
-        "abstract_coverage": 0.72
-      },
-      "why_now": "The field's share of publications is up ~1.78x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: efficiency, sensitivity, contamination.",
-      "n_works": 120
-    },
-    {
-      "topic": "Adsorption and biosorption for pollutant removal",
-      "id": "T10016",
-      "field": "Environmental Science",
-      "research_growth": 1.74,
-      "activate_present": false,
-      "funding_phrase": "unavailable (no clean keyword match)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "Kansas State University",
-          "type": "education",
-          "recent": 17,
-          "growth": 3,
-          "spec": 1.0,
-          "score": 1.5766346844675996
-        },
-        {
-          "name": "Indiana University of Pennsylvania",
-          "type": "education",
-          "recent": 6,
-          "growth": 2.0,
-          "spec": 5.2,
-          "score": 0.8652746230591912
-        },
-        {
-          "name": "Northeastern University",
-          "type": "education",
-          "recent": 14,
-          "growth": 3,
-          "spec": 0.4,
-          "score": 0.8102540857949021
-        },
-        {
-          "name": "University of Missouri",
-          "type": "education",
-          "recent": 12,
-          "growth": 3.0,
-          "spec": 0.4,
-          "score": 0.7161432120174831
-        },
-        {
-          "name": "Purdue University West Lafayette",
-          "type": "education",
-          "recent": 15,
-          "growth": 3.0,
-          "spec": 0.2,
-          "score": 0.6779538392426216
-        },
-        {
-          "name": "University of Arkansas at Fayetteville",
-          "type": "education",
-          "recent": 10,
-          "growth": 2.5,
-          "spec": 0.6,
-          "score": 0.6160364278531284
-        },
-        {
-          "name": "Christopher Newport University",
-          "type": "education",
-          "recent": 7,
-          "growth": null,
-          "spec": 6.9,
-          "score": 0.5824672106086518
-        },
-        {
-          "name": "Mississippi State University",
-          "type": "education",
-          "recent": 17,
-          "growth": 0.8,
-          "spec": 1.3,
-          "score": 0.5156460258452861
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "cost",
-          "count": 27,
-          "samples": [
-            "Adsorption of Heavy Metals: Mechanisms, Kinetics, and Applications of Various Adsorbents in Wastewater Remediation\u2014A Review",
-            "A comprehensive review on the chemical regeneration of biochar adsorbent for sustainable wastewater treatment",
-            "A comprehensive review on conventional and biological-driven heavy metals removal from industrial wastewater"
-          ]
-        },
-        {
-          "term": "efficiency",
-          "count": 19,
-          "samples": [
-            "Prediction of Soil Heavy Metal Immobilization by Biochar Using Machine Learning",
-            "A comprehensive review on conventional and biological-driven heavy metals removal from industrial wastewater",
-            "Review on the impact of heavy metals from industrial wastewater effluent and removal technologies"
-          ]
-        },
-        {
-          "term": "contamination",
-          "count": 13,
-          "samples": [
-            "Innovations and challenges in adsorption-based wastewater remediation: A comprehensive review",
-            "Adsorption of Heavy Metals: Mechanisms, Kinetics, and Applications of Various Adsorbents in Wastewater Remediation\u2014A Review",
-            "A comprehensive review on the chemical regeneration of biochar adsorbent for sustainable wastewater treatment"
-          ]
-        },
-        {
-          "term": "toxicity",
-          "count": 7,
-          "samples": [
-            "Removal of lead ions (Pb2+) from water and wastewater: a review on the low-cost adsorbents",
-            "Heavy Metal Contamination in the Aquatic Ecosystem: Toxicity and Its Remediation Using Eco-Friendly Approaches",
-            "Hydrogel-Based Adsorbent Material for the Effective Removal of Heavy Metals from Wastewater: A Comprehensive Review"
-          ]
-        },
-        {
-          "term": "yield",
-          "count": 4,
-          "samples": [
-            "Activated carbon from biomass precursors using phosphoric acid: A review",
-            "Adsorption of Pollutants from Wastewater by Biochar: A Review",
-            "A comprehensive assessment of the method for producing biochar, its characterization, stability, and potential applications in regenerative economic s"
-          ]
-        }
-      ],
-      "evidence": {
-        "topic_match": "by OpenAlex topic ID",
-        "us_institutions": "strong",
-        "funding_match": "unavailable",
-        "abstract_coverage": 0.51
-      },
-      "why_now": "The field's share of publications is up ~1.74x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: cost, efficiency, contamination.",
-      "n_works": 120
-    },
-    {
-      "topic": "Gas Sensing Nanomaterials and Sensors",
-      "id": "T10461",
-      "field": "Engineering",
-      "research_growth": 1.74,
-      "activate_present": true,
-      "funding_phrase": "unavailable (no clean keyword match)",
-      "orphan": false,
-      "institutions": [
-        {
-          "name": "Northeastern University",
-          "type": "education",
-          "recent": 68,
-          "growth": 2.7,
-          "spec": 1.8,
-          "score": 7.863940059230945
-        },
-        {
-          "name": "University of Notre Dame",
-          "type": "education",
-          "recent": 28,
-          "growth": 3,
-          "spec": 1.2,
-          "score": 2.9501586607075927
-        },
-        {
-          "name": "National Energy Technology Laboratory",
-          "type": "facility",
-          "recent": 26,
-          "growth": 1.0,
-          "spec": 8.5,
-          "score": 2.4924855431890744
-        },
-        {
-          "name": "Cornell University",
-          "type": "education",
-          "recent": 34,
-          "growth": null,
-          "spec": 0.5,
-          "score": 1.4489515170995104
-        },
-        {
-          "name": "San Francisco Bay University",
-          "type": "education",
-          "recent": 11,
-          "growth": null,
-          "spec": 4.1,
-          "score": 1.4120933009672922
-        },
-        {
-          "name": "New Jersey Institute of Technology",
-          "type": "education",
-          "recent": 11,
-          "growth": 2.8,
-          "spec": 1.3,
-          "score": 1.0877610535208713
-        },
-        {
-          "name": "National Institute of Standards and Technology",
-          "type": "government",
-          "recent": 14,
-          "growth": 2.0,
-          "spec": 1.2,
-          "score": 0.9583406851852139
-        },
-        {
-          "name": "Sandia National Laboratories",
-          "type": "facility",
-          "recent": 18,
-          "growth": 1.6,
-          "spec": 1.0,
-          "score": 0.9079787016841082
-        }
-      ],
-      "bottlenecks": [
-        {
-          "term": "selectivity",
-          "count": 25,
-          "samples": [
-            "Selectivity in Chemiresistive Gas Sensors: Strategies and Challenges",
-            "A review on chemiresistive ZnO gas sensors",
-            "Porous materials as effective chemiresistive gas sensors"
-          ]
-        },
-        {
-          "term": "cost",
-          "count": 18,
-          "samples": [
-            "A review on chemiresistive ZnO gas sensors",
-            "Porous materials as effective chemiresistive gas sensors",
-            "Metal oxide semiconductors for gas sensing"
-          ]
-        },
-        {
-          "term": "sensitivity",
-          "count": 17,
-          "samples": [
-            "A review on chemiresistive ZnO gas sensors",
-            "Recent advances in SnO2 nanostructure based gas sensors",
-            "Advancements in nanomaterials for nanosensors: a comprehensive review"
-          ]
-        },
-        {
-          "term": "stability",
-          "count": 14,
-          "samples": [
-            "A review on chemiresistive ZnO gas sensors",
-            "Stability of Metal Oxide Semiconductor Gas Sensors: A Review",
-            "Recent advances in ethanol gas sensors based on metal oxide semiconductor heterojunctions"
-          ]
-        },
-        {
-          "term": "efficiency",
           "count": 3,
           "samples": [
-            "Exploiting Photoelectric Activities and Piezoelectric Properties of NaNbO3 Semiconductors for Point-of-Care Immunoassay",
-            "A critical review of facets and defects in different MnO2 crystalline phases and controlled synthesis \u2013 Its properties and applications in the energy ",
-            "H 2 O 2 Photosynthesis from H 2 O and O 2 under Weak Light by Carbon Nitrides with the Piezoelectric Effect"
+            "Large-scale plasma proteomics comparisons through genetics and disease associations",
+            "Genome-wide characterization of circulating metabolic biomarkers",
+            "Multiple causal variants underlie genetic associations in humans"
+          ]
+        },
+        {
+          "term": "cost",
+          "count": 2,
+          "samples": [
+            "Refining the impact of genetic evidence on clinical success",
+            "Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 1,
+          "samples": [
+            "Improving polygenic prediction in ancestrally diverse populations"
+          ]
+        },
+        {
+          "term": "lifetime",
+          "count": 1,
+          "samples": [
+            "A polygenic risk score improves risk stratification of coronary artery disease: a large-scale prospective Chinese cohort study"
           ]
         }
       ],
@@ -2553,129 +2791,126 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "unavailable",
-        "abstract_coverage": 0.52
+        "abstract_coverage": 0.78
       },
-      "why_now": "The field's share of publications is up ~1.74x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: selectivity, cost, sensitivity.",
+      "why_now": "The field's share of publications is up ~1.08x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: sensitivity, throughput, cost.",
       "n_works": 120
     },
     {
-      "topic": "Nanoparticles: synthesis and applications",
-      "id": "T10079",
-      "field": "Materials Science",
-      "research_growth": 1.73,
+      "topic": "Probiotics and Fermented Foods",
+      "id": "T10141",
+      "field": "Agricultural and Biological Sciences",
+      "research_growth": 1.07,
       "activate_present": false,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Connecticut Agricultural Experiment Station",
-          "type": "government",
-          "recent": 51,
-          "growth": 0.9,
-          "spec": 39.5,
-          "score": 9.066075422963628
+          "name": "Louisiana State University Agricultural Center",
+          "type": "education",
+          "recent": 24,
+          "growth": 1.5,
+          "spec": 11.7,
+          "score": 3.89141816638446
+        },
+        {
+          "name": "University of Illinois Urbana-Champaign",
+          "type": "education",
+          "recent": 50,
+          "growth": 2.6,
+          "spec": 0.8,
+          "score": 3.647099717312257
         },
         {
           "name": "North Carolina Agricultural and Technical State University",
           "type": "education",
-          "recent": 26,
-          "growth": 2.9,
-          "spec": 5.2,
-          "score": 5.418507085852068
+          "recent": 28,
+          "growth": 1.6,
+          "spec": 5.8,
+          "score": 3.514978216195403
         },
         {
-          "name": "Michigan Technological University",
+          "name": "Oklahoma State University",
           "type": "education",
-          "recent": 20,
-          "growth": null,
-          "spec": 2.5,
-          "score": 1.983579462258462
+          "recent": 21,
+          "growth": 3,
+          "spec": 1.5,
+          "score": 2.4037665418092633
         },
         {
-          "name": "Stanford Cardiovascular Institute",
+          "name": "Agricultural Research Service",
+          "type": "government",
+          "recent": 42,
+          "growth": 1.2,
+          "spec": 1.5,
+          "score": 1.9448769516421587
+        },
+        {
+          "name": "Carl R. Woese Institute for Genomic Biology",
           "type": "facility",
           "recent": 12,
           "growth": null,
-          "spec": 6.4,
-          "score": 1.9210248199288582
+          "spec": 6.3,
+          "score": 1.9008348236129557
         },
         {
-          "name": "University of Florida",
+          "name": "New York State College of Agriculture & Life Sciences",
           "type": "education",
-          "recent": 47,
+          "recent": 12,
           "growth": 1.7,
-          "spec": 0.5,
-          "score": 1.7143382750740757
+          "spec": 6.7,
+          "score": 1.6862204338158335
         },
         {
-          "name": "University of Illinois Chicago",
+          "name": "University of Minnesota",
           "type": "education",
-          "recent": 23,
-          "growth": 3,
-          "spec": 0.5,
-          "score": 1.6053496703624222
-        },
-        {
-          "name": "Clarkson University",
-          "type": "education",
-          "recent": 13,
-          "growth": 1.6,
-          "spec": 4.4,
-          "score": 1.3966832077645162
-        },
-        {
-          "name": "Iowa State University",
-          "type": "education",
-          "recent": 19,
-          "growth": 2.4,
-          "spec": 0.7,
-          "score": 1.2180035335144426
+          "recent": 35,
+          "growth": 2.1,
+          "spec": 0.4,
+          "score": 1.448587361805155
         }
       ],
       "bottlenecks": [
         {
-          "term": "toxicity",
-          "count": 29,
+          "term": "stability",
+          "count": 8,
           "samples": [
-            "Nanoparticles\u2010induced potential toxicity on human health: Applications, toxicity mechanisms, and evaluation models",
-            "Structural parameters of nanoparticles affecting their toxicity for biomedical applications: a review",
-            "Nanoparticles in Plants: Uptake, Transport and Physiological Activity in Leaf and Root"
+            "An overview of fermentation in the food industry - looking back from a new perspective",
+            "A comprehensive review of probiotics and human health-current prospective and applications",
+            "Biomaterials and Encapsulation Techniques for Probiotics: Current Status and Future Prospects in Biomedical Applications"
           ]
         },
         {
           "term": "cost",
-          "count": 16,
+          "count": 3,
           "samples": [
-            "A review on nanoparticles: characteristics, synthesis, applications, and challenges",
-            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its ",
-            "Biological agents for synthesis of nanoparticles and their applications"
+            "The Current and Future Perspectives of Postbiotics",
+            "Probiotics, Prebiotics, Synbiotics, and Fermented Foods as Potential Biotics in Nutrition Improving Health via Microbiome-Gut-Brain Axis",
+            "Whole genome sequencing for the risk assessment of probiotic lactic acid bacteria"
           ]
         },
         {
-          "term": "stability",
-          "count": 14,
+          "term": "throughput",
+          "count": 3,
           "samples": [
-            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its ",
-            "Silver Nanoparticles (AgNPs): Comprehensive Insights into Bio/Synthesis, Key Influencing Factors, Multifaceted Applications, and Toxicity\u2500A 2024 Updat",
-            "Green synthesis of silver nanoparticles: A comprehensive review of methods, influencing factors, and applications"
+            "Postoperative Probiotics Administration Attenuates Gastrointestinal Complications and Gut Microbiota Dysbiosis Caused by Chemotherapy in Colorectal Ca",
+            "Whole genome sequencing for the risk assessment of probiotic lactic acid bacteria",
+            "African fermented foods: overview, emerging benefits, and novel approaches to microbiome profiling"
           ]
         },
         {
-          "term": "efficiency",
-          "count": 12,
+          "term": "sensitivity",
+          "count": 2,
           "samples": [
-            "Revisiting the Green Synthesis of Nanoparticles: Uncovering Influences of Plant Extracts as Reducing Agents for Enhanced Synthesis Efficiency and Its ",
-            "Nanoparticles in Plants: Uptake, Transport and Physiological Activity in Leaf and Root",
-            "Biological agents for synthesis of nanoparticles and their applications"
+            "A comprehensive review of probiotics and human health-current prospective and applications",
+            "Modified Prebiotic-Based \u201cShield\u201d Armed Probiotics with Enhanced Resistance of Gastrointestinal Stresses and Prolonged Intestinal Retention for Synerg"
           ]
         },
         {
           "term": "yield",
-          "count": 6,
+          "count": 1,
           "samples": [
-            "Green synthesis of nanoparticles: Current developments and limitations",
-            "Nanoparticles: Taking a Unique Position in Medicine",
-            "Nano-priming as emerging seed priming technology for sustainable agriculture\u2014recent developments and future perspectives"
+            "Role of Lactic Acid Bacteria in Food Preservation and Safety"
           ]
         }
       ],
@@ -2683,129 +2918,249 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "unavailable",
-        "abstract_coverage": 0.86
+        "abstract_coverage": 0.91
       },
-      "why_now": "The field's share of publications is up ~1.73x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: toxicity, cost, stability.",
+      "why_now": "The field's share of publications is up ~1.07x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: stability, cost, throughput.",
       "n_works": 120
     },
     {
-      "topic": "Soil Carbon and Nitrogen Dynamics",
-      "id": "T10004",
-      "field": "Agricultural and Biological Sciences",
-      "research_growth": 1.7,
-      "activate_present": true,
+      "topic": "Breast Cancer Treatment Studies",
+      "id": "T10183",
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "research_growth": 1.06,
+      "activate_present": false,
       "funding_phrase": "unavailable (no clean keyword match)",
       "orphan": false,
       "institutions": [
         {
-          "name": "Agricultural Research Service",
-          "type": "government",
-          "recent": 345,
-          "growth": 0.9,
-          "spec": 11.6,
-          "score": 34.51028225085399
-        },
-        {
-          "name": "Tennessee State University",
-          "type": "education",
-          "recent": 64,
-          "growth": 1.7,
-          "spec": 26.2,
-          "score": 17.460651255363533
-        },
-        {
-          "name": "Colorado State University",
-          "type": "education",
-          "recent": 204,
-          "growth": 1.1,
-          "spec": 6.4,
-          "score": 17.257466033305676
-        },
-        {
-          "name": "United States Department of Agriculture",
-          "type": "government",
-          "recent": 211,
-          "growth": 0.9,
-          "spec": 6.8,
-          "score": 16.39484204299025
-        },
-        {
-          "name": "Cornell University",
-          "type": "education",
-          "recent": 192,
-          "growth": 1.5,
-          "spec": 2.6,
-          "score": 14.69788460998399
-        },
-        {
-          "name": "Institute of Food and Agricultural Sciences",
+          "name": "Dana-Farber Cancer Institute",
           "type": "facility",
-          "recent": 44,
-          "growth": 2.2,
-          "spec": 11.3,
-          "score": 10.267336306709769
+          "recent": 443,
+          "growth": 1.2,
+          "spec": 17.1,
+          "score": 69.58800374439608
         },
         {
-          "name": "University of Florida",
-          "type": "education",
-          "recent": 159,
-          "growth": 1.4,
-          "spec": 1.6,
-          "score": 8.94178607101286
+          "name": "The University of Texas MD Anderson Cancer Center",
+          "type": "healthcare",
+          "recent": 547,
+          "growth": 1.0,
+          "spec": 12.1,
+          "score": 61.92457654099763
         },
         {
-          "name": "Lawrence Livermore National Laboratory",
+          "name": "Yale Cancer Center",
           "type": "facility",
-          "recent": 83,
+          "recent": 139,
+          "growth": 2.0,
+          "spec": 42.3,
+          "score": 58.446754611370054
+        },
+        {
+          "name": "Dana-Farber Brigham Cancer Center",
+          "type": "healthcare",
+          "recent": 170,
+          "growth": 1.3,
+          "spec": 50.0,
+          "score": 47.87545921146368
+        },
+        {
+          "name": "Memorial Sloan Kettering Cancer Center",
+          "type": "healthcare",
+          "recent": 411,
+          "growth": 1.0,
+          "spec": 12.4,
+          "score": 47.17671737172788
+        },
+        {
+          "name": "Winship Cancer Institute",
+          "type": "healthcare",
+          "recent": 119,
           "growth": 2.1,
-          "spec": 2.4,
-          "score": 8.627494386258551
+          "spec": 22.8,
+          "score": 38.15149730018698
+        },
+        {
+          "name": "Mayo Clinic",
+          "type": "healthcare",
+          "recent": 359,
+          "growth": 1.3,
+          "spec": 4.6,
+          "score": 32.32134159875581
+        },
+        {
+          "name": "UPMC Hillman Cancer Center",
+          "type": "facility",
+          "recent": 122,
+          "growth": 1.6,
+          "spec": 27.8,
+          "score": 31.788946257138818
         }
       ],
       "bottlenecks": [
         {
+          "term": "toxicity",
+          "count": 11,
+          "samples": [
+            "Triple negative breast cancer: Pitfalls and progress",
+            "Triple Negative Breast Cancer Treatment Options and Limitations: Future Outlook",
+            "Understanding breast cancer complexity to improve patient outcomes: The St Gallen International Consensus Conference for the Primary Therapy of Indivi"
+          ]
+        },
+        {
+          "term": "sensitivity",
+          "count": 4,
+          "samples": [
+            "Leveraging diverse cell-death patterns to predict the prognosis and drug sensitivity of triple-negative breast cancer patients after surgery",
+            "Triple-Negative Breast Cancer and Predictive Markers of Response to Neoadjuvant Chemotherapy: A Systematic Review",
+            "Proteogenomic Markers of Chemotherapy Resistance and Response in Triple-Negative Breast Cancer"
+          ]
+        },
+        {
+          "term": "throughput",
+          "count": 1,
+          "samples": [
+            "An update on the pathological classification of breast cancer"
+          ]
+        },
+        {
           "term": "efficiency",
-          "count": 15,
+          "count": 1,
           "samples": [
-            "Global stocks and capacity of mineral-associated soil organic carbon",
-            "Microbial carbon use efficiency promotes global soil carbon storage",
-            "Clarifying the evidence for microbial\u2010 and plant\u2010derived soil organic matter, and the path toward a more quantitative understanding"
-          ]
-        },
-        {
-          "term": "yield",
-          "count": 14,
-          "samples": [
-            "Soil salinity and its associated effects on soil microorganisms, greenhouse gas emissions, crop yield, biodiversity and desertification: A review",
-            "Critical review of the impact of cover crops on soil properties",
-            "Regenerative Agriculture\u2014A Literature Review on the Practices and Mechanisms Used to Improve Soil Health"
-          ]
-        },
-        {
-          "term": "degradation",
-          "count": 13,
-          "samples": [
-            "Soil microbiota as game-changers in restoration of degraded lands",
-            "Regenerative Agriculture\u2014A Literature Review on the Practices and Mechanisms Used to Improve Soil Health",
-            "From energy to (soil organic) matter"
+            "Triple negative breast cancer: approved treatment options and their mechanisms of action"
           ]
         },
         {
           "term": "stability",
-          "count": 9,
+          "count": 1,
           "samples": [
-            "Carbon Sequestration Strategies in Soil Using Biochar: Advances, Challenges, and Opportunities",
-            "A review on effective soil health bio-indicators for ecosystem restoration and sustainability",
-            "Nutrient-induced acidification modulates soil biodiversity-function relationships"
+            "Breast Cancer; Discovery of Novel Diagnostic Biomarkers, Drug Resistance, and Therapeutic Implications"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.85
+      },
+      "why_now": "The field's share of publications is up ~1.06x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: toxicity, sensitivity, throughput.",
+      "n_works": 120
+    },
+    {
+      "topic": "EEG and Brain-Computer Interfaces",
+      "id": "T10429",
+      "field": "Neuroscience",
+      "research_growth": 1.05,
+      "activate_present": false,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Virginia Tech",
+          "type": "education",
+          "recent": 84,
+          "growth": null,
+          "spec": 2.2,
+          "score": 7.882563984524492
+        },
+        {
+          "name": "Harvard University",
+          "type": "education",
+          "recent": 202,
+          "growth": 1.2,
+          "spec": 0.9,
+          "score": 7.405285997343919
+        },
+        {
+          "name": "Emory University",
+          "type": "education",
+          "recent": 73,
+          "growth": 3,
+          "spec": 1.1,
+          "score": 7.336494070507188
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "type": "healthcare",
+          "recent": 134,
+          "growth": 1.2,
+          "spec": 1.9,
+          "score": 7.106248909262971
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "type": "healthcare",
+          "recent": 32,
+          "growth": 1.5,
+          "spec": 20.3,
+          "score": 6.943879114448744
+        },
+        {
+          "name": "Center for Translational Research in Neuroimaging and Data Science",
+          "type": "facility",
+          "recent": 22,
+          "growth": null,
+          "spec": 21.0,
+          "score": 6.372007419251876
+        },
+        {
+          "name": "Shirley Ryan AbilityLab",
+          "type": "healthcare",
+          "recent": 23,
+          "growth": 1.9,
+          "spec": 15.4,
+          "score": 5.477031135538392
+        },
+        {
+          "name": "University of California San Diego",
+          "type": "education",
+          "recent": 152,
+          "growth": 0.8,
+          "spec": 1.2,
+          "score": 4.258432276832334
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "sensitivity",
+          "count": 10,
+          "samples": [
+            "Automated Interpretation of Clinical Electroencephalograms Using Artificial Intelligence",
+            "EEG-ITNet: An Explainable Inception Temporal Convolutional Network for Motor Imagery Classification",
+            "IFNet: An Interactive Frequency Convolutional Neural Network for Enhancing Motor Imagery Decoding From EEG"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 4,
+          "samples": [
+            "Automated Interpretation of Clinical Electroencephalograms Using Artificial Intelligence",
+            "An automated detection of epileptic seizures EEG using CNN classifier based on feature fusion with high accuracy",
+            "MXene-Enabled Self-Adaptive Hydrogel Interface for Active Electroencephalogram Interactions"
           ]
         },
         {
           "term": "cost",
           "count": 4,
           "samples": [
-            "Grassland soil carbon sequestration: Current understanding, challenges, and solutions",
-            "An evaluation of carbon indicators of soil health in long-term agricultural experiments",
-            "Conservation Agriculture and Soil Organic Carbon: Principles, Processes, Practices and Policy Options"
+            "Non-Invasive Brain-Computer Interfaces: State of the Art and Trends",
+            "An Attention-Based Wavelet Convolution Neural Network for Epilepsy EEG Classification",
+            "An explainable and interpretable model for attention deficit hyperactivity disorder in children using EEG signals"
+          ]
+        },
+        {
+          "term": "throughput",
+          "count": 1,
+          "samples": [
+            "The lab streaming layer for synchronized multimodal recording"
+          ]
+        },
+        {
+          "term": "stability",
+          "count": 1,
+          "samples": [
+            "Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients"
           ]
         }
       ],
@@ -2813,9 +3168,139 @@
         "topic_match": "by OpenAlex topic ID",
         "us_institutions": "strong",
         "funding_match": "unavailable",
-        "abstract_coverage": 0.65
+        "abstract_coverage": 0.81
       },
-      "why_now": "The field's share of publications is up ~1.7x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: efficiency, yield, degradation.",
+      "why_now": "The field's share of publications is up ~1.05x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is not yet in this space. Recurring bottlenecks: sensitivity, efficiency, cost.",
+      "n_works": 120
+    },
+    {
+      "topic": "Metal-Organic Frameworks: Synthesis and Applications",
+      "id": "T10096",
+      "field": "Chemistry",
+      "research_growth": 1.02,
+      "activate_present": true,
+      "funding_phrase": "unavailable (no clean keyword match)",
+      "orphan": false,
+      "institutions": [
+        {
+          "name": "Northwestern University",
+          "type": "education",
+          "recent": 248,
+          "growth": 0.9,
+          "spec": 3.4,
+          "score": 13.05979290149624
+        },
+        {
+          "name": "University of North Texas",
+          "type": "education",
+          "recent": 72,
+          "growth": 2.2,
+          "spec": 5.4,
+          "score": 11.912712957330717
+        },
+        {
+          "name": "Oak Ridge National Laboratory",
+          "type": "facility",
+          "recent": 84,
+          "growth": 1.8,
+          "spec": 2.6,
+          "score": 7.762178069077801
+        },
+        {
+          "name": "Sandia National Laboratories",
+          "type": "facility",
+          "recent": 70,
+          "growth": 1.3,
+          "spec": 3.9,
+          "score": 5.590060809412686
+        },
+        {
+          "name": "University of Oregon",
+          "type": "education",
+          "recent": 44,
+          "growth": 1.6,
+          "spec": 3.4,
+          "score": 4.015610842133834
+        },
+        {
+          "name": "Rutgers, The State University of New Jersey",
+          "type": "education",
+          "recent": 85,
+          "growth": 1.1,
+          "spec": 1.6,
+          "score": 3.798417092239893
+        },
+        {
+          "name": "California State University, Long Beach",
+          "type": "education",
+          "recent": 37,
+          "growth": 1.0,
+          "spec": 8.9,
+          "score": 3.3915050934863853
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "type": "facility",
+          "recent": 68,
+          "growth": 0.9,
+          "spec": 2.7,
+          "score": 3.152336147551944
+        }
+      ],
+      "bottlenecks": [
+        {
+          "term": "stability",
+          "count": 16,
+          "samples": [
+            "Review on Metal\u2013Organic Framework Classification, Synthetic Approaches, and Influencing Factors: Applications in Energy, Drug Delivery, and Wastewater",
+            "Bioinspired Framework Catalysts: From Enzyme Immobilization to Biomimetic Catalysis",
+            "Construction and application of base-stable MOFs: a critical review"
+          ]
+        },
+        {
+          "term": "selectivity",
+          "count": 12,
+          "samples": [
+            "Bioinspired Framework Catalysts: From Enzyme Immobilization to Biomimetic Catalysis",
+            "MOF-enabled confinement and related effects for chemical catalyst presentation and utilization",
+            "Fine pore engineering in a series of isoreticular metal-organic frameworks for efficient C2H2/CO2 separation"
+          ]
+        },
+        {
+          "term": "efficiency",
+          "count": 6,
+          "samples": [
+            "Bioinspired Framework Catalysts: From Enzyme Immobilization to Biomimetic Catalysis",
+            "Hierarchically encapsulating enzymes with multi-shelled metal-organic frameworks for tandem biocatalytic reactions",
+            "Defect-enabling zirconium-based metal\u2013organic frameworks for energy and environmental remediation applications"
+          ]
+        },
+        {
+          "term": "toxicity",
+          "count": 5,
+          "samples": [
+            "Toxicity of metal\u2013organic framework nanoparticles: from essential analyses to potential applications",
+            "Mitigating metal-organic framework (MOF) toxicity for biomedical applications",
+            "Recent advances in application of metal-organic frameworks (MOFs) as adsorbent and catalyst in removal of persistent organic pollutants (POPs)"
+          ]
+        },
+        {
+          "term": "degradation",
+          "count": 5,
+          "samples": [
+            "Recent advances in application of metal-organic frameworks (MOFs) as adsorbent and catalyst in removal of persistent organic pollutants (POPs)",
+            "A review of metal\u2013organic framework (MOF) materials as an effective photocatalyst for degradation of organic pollutants",
+            "Synthesis of acidic MIL-125 from plastic waste: Significant contribution of N orbital for efficient photocatalytic degradation of chlorobenzene and to"
+          ]
+        }
+      ],
+      "evidence": {
+        "topic_match": "by OpenAlex topic ID",
+        "us_institutions": "strong",
+        "funding_match": "unavailable",
+        "abstract_coverage": 0.66
+      },
+      "why_now": "The field's share of publications is up ~1.02x over the past several years; the federal funding signal is unavailable (no clean keyword match); Activate is already in this space. Recurring bottlenecks: stability, selectivity, efficiency.",
       "n_works": 120
     }
   ]

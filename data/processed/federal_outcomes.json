@@ -124,14 +124,9 @@
     "agencies": []
   },
   "Hypermelt": {
-    "federal_total": 275721,
-    "federal_count": 1,
-    "agencies": [
-      {
-        "name": "Department of Health and Human Services",
-        "amount": 275721
-      }
-    ]
+    "federal_total": 0,
+    "federal_count": 0,
+    "agencies": []
   },
   "Intero Biosystems": {
     "federal_total": 349952,
@@ -776,16 +771,12 @@
     ]
   },
   "Opera Bioscience": {
-    "federal_total": 2097436,
-    "federal_count": 3,
+    "federal_total": 1773792,
+    "federal_count": 2,
     "agencies": [
       {
         "name": "National Science Foundation",
         "amount": 1773792
-      },
-      {
-        "name": "Department of Health and Human Services",
-        "amount": 323644
       }
     ]
   },
@@ -1212,14 +1203,9 @@
     "agencies": []
   },
   "Kano Therapeutics": {
-    "federal_total": 1334233,
-    "federal_count": 1,
-    "agencies": [
-      {
-        "name": "Department of Health and Human Services",
-        "amount": 1334233
-      }
-    ]
+    "federal_total": 0,
+    "federal_count": 0,
+    "agencies": []
   },
   "LintrinsIC": {
     "federal_total": 0,
@@ -1672,12 +1658,12 @@
     ]
   },
   "Tandem PV": {
-    "federal_total": 7873685,
-    "federal_count": 4,
+    "federal_total": 2675833,
+    "federal_count": 3,
     "agencies": [
       {
         "name": "Department of Energy",
-        "amount": 7648783
+        "amount": 2450931
       },
       {
         "name": "National Science Foundation",
@@ -1715,13 +1701,9 @@
     ]
   },
   "PolySpectra": {
-    "federal_total": 4390837,
-    "federal_count": 3,
+    "federal_total": 1640837,
+    "federal_count": 2,
     "agencies": [
-      {
-        "name": "Department of Energy",
-        "amount": 2750000
-      },
       {
         "name": "National Science Foundation",
         "amount": 1640837

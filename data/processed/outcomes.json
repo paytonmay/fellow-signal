@@ -390,7 +390,7 @@
     ],
     "nsf_total": 150000,
     "nsf_count": 1,
-    "edgar_formD": 53,
+    "edgar_formD": 54,
     "has_outcome": true
   },
   {
@@ -505,8 +505,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 2,
-    "has_outcome": true
+    "edgar_formD": 0,
+    "has_outcome": false
   },
   {
     "slug": "nextset-materials",
@@ -672,7 +672,7 @@
     "nsf_awards": [
       {
         "source": "NSF",
-        "awardee": "WAVE LUMINA LLC",
+        "awardee": "WAVE LUMINA INC",
         "amount": 305000,
         "title": "SBIR Phase I: Development of a Portable Contaminant Field Screening Device for Rapid Measurement of PFAS in Water.",
         "date": "05/15/2025"
@@ -1318,8 +1318,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 13,
-    "has_outcome": true
+    "edgar_formD": 0,
+    "has_outcome": false
   },
   {
     "slug": "rapid-radicals-technology",
@@ -1852,7 +1852,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 311,
+    "edgar_formD": 316,
     "has_outcome": true
   },
   {
@@ -2235,7 +2235,7 @@
     ],
     "nsf_total": 274770,
     "nsf_count": 1,
-    "edgar_formD": 1,
+    "edgar_formD": 2,
     "has_outcome": true
   },
   {
@@ -3364,7 +3364,7 @@
     ],
     "nsf_total": 1755999,
     "nsf_count": 2,
-    "edgar_formD": 4,
+    "edgar_formD": 6,
     "has_outcome": true
   },
   {
@@ -3542,7 +3542,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 1898,
+    "edgar_formD": 1908,
     "has_outcome": true
   },
   {
@@ -3699,7 +3699,7 @@
     ],
     "nsf_total": 256000,
     "nsf_count": 1,
-    "edgar_formD": 0,
+    "edgar_formD": 8,
     "has_outcome": true
   },
   {
@@ -4110,7 +4110,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 42,
+    "edgar_formD": 43,
     "has_outcome": true
   },
   {

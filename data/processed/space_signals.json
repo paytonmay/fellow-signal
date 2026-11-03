@@ -34,7 +34,7 @@
           "amount": 157622127.93
         }
       ],
-      "research_momentum": 3.33,
+      "research_momentum": 3.12,
       "activate_presence": 0.42
     },
     {
@@ -71,7 +71,7 @@
           "amount": 314300858.22
         }
       ],
-      "research_momentum": 3.64,
+      "research_momentum": 3.6,
       "activate_presence": 0.261
     },
     {
@@ -108,7 +108,7 @@
           "amount": 457867436.16
         }
       ],
-      "research_momentum": 6.54,
+      "research_momentum": 6.42,
       "activate_presence": 0.205
     },
     {
@@ -145,7 +145,7 @@
           "amount": 49439575.36
         }
       ],
-      "research_momentum": 2.82,
+      "research_momentum": 2.66,
       "activate_presence": 0.182
     },
     {
@@ -182,25 +182,25 @@
           "amount": 341207377.37
         }
       ],
-      "research_momentum": 2.6,
+      "research_momentum": 2.47,
       "activate_presence": 0.17
     },
     {
       "vertical": "Computing",
-      "federal_total": 8439758282,
+      "federal_total": 8453289319,
       "federal_by_year": {
         "2016": 74402507,
         "2017": 58477763,
         "2018": 74247508,
         "2019": 456264010,
-        "2020": 1096294602,
-        "2021": 1073620013,
-        "2022": 1344900177,
+        "2020": 1098694741,
+        "2021": 1075095253,
+        "2022": 1346715487,
         "2023": 1463524636,
-        "2024": 1488975118,
-        "2025": 1309051947
+        "2024": 1492295666,
+        "2025": 1313571747
       },
-      "federal_momentum": 8.45,
+      "federal_momentum": 8.47,
       "top_agencies": [
         {
           "name": "Department of Defense",
@@ -219,12 +219,12 @@
           "amount": 496743016.41
         }
       ],
-      "research_momentum": 11.85,
+      "research_momentum": 11.03,
       "activate_presence": 0.182
     },
     {
       "vertical": "Food & Agriculture",
-      "federal_total": 1724664725,
+      "federal_total": 1724614738,
       "federal_by_year": {
         "2016": 28061817,
         "2017": 40643547,
@@ -234,14 +234,14 @@
         "2021": 56693589,
         "2022": 114328260,
         "2023": 383517790,
-        "2024": 251447208,
+        "2024": 251397222,
         "2025": 632326075
       },
       "federal_momentum": 6.46,
       "top_agencies": [
         {
           "name": "Department of Agriculture",
-          "amount": 935394075.71
+          "amount": 935344088.89
         },
         {
           "name": "Environmental Protection Agency",
@@ -256,7 +256,7 @@
           "amount": 124510709.0
         }
       ],
-      "research_momentum": 3.15,
+      "research_momentum": 3.11,
       "activate_presence": 0.176
     },
     {
@@ -293,7 +293,7 @@
           "amount": 18538853.0
         }
       ],
-      "research_momentum": 3.68,
+      "research_momentum": 3.55,
       "activate_presence": 0.17
     },
     {
@@ -330,7 +330,7 @@
           "amount": 151551769.33
         }
       ],
-      "research_momentum": 3.22,
+      "research_momentum": 3.05,
       "activate_presence": 0.142
     },
     {
@@ -367,7 +367,7 @@
           "amount": 14175391.29
         }
       ],
-      "research_momentum": 3.92,
+      "research_momentum": 3.81,
       "activate_presence": 0.114
     },
     {
@@ -402,12 +402,12 @@
           "amount": 2740000.0
         }
       ],
-      "research_momentum": 2.7,
+      "research_momentum": 2.67,
       "activate_presence": 0.085
     },
     {
       "vertical": "Energy Generation & Delivery",
-      "federal_total": 9315731236,
+      "federal_total": 9314971483,
       "federal_by_year": {
         "2016": 2143115,
         "2017": 30492864,
@@ -416,11 +416,11 @@
         "2020": 56186386,
         "2021": 89903596,
         "2022": 130972778,
-        "2023": 155246320,
+        "2023": 154486567,
         "2024": 7737848667,
         "2025": 1052263161
       },
-      "federal_momentum": 97.27,
+      "federal_momentum": 97.26,
       "top_agencies": [
         {
           "name": "Environmental Protection Agency",
@@ -439,7 +439,7 @@
           "amount": 114959222.59
         }
       ],
-      "research_momentum": 3.37,
+      "research_momentum": 3.3,
       "activate_presence": 0.08
     },
     {
@@ -476,7 +476,7 @@
           "amount": 80386992.7
         }
       ],
-      "research_momentum": 3.22,
+      "research_momentum": 3.08,
       "activate_presence": 0.085
     },
     {
@@ -513,7 +513,7 @@
           "amount": 198694141.0
         }
       ],
-      "research_momentum": 3.27,
+      "research_momentum": 3.21,
       "activate_presence": 0.085
     },
     {
@@ -550,12 +550,12 @@
           "amount": 15321112.0
         }
       ],
-      "research_momentum": 4.65,
+      "research_momentum": 4.59,
       "activate_presence": 0.068
     },
     {
       "vertical": "Space & Aeronautics",
-      "federal_total": 21333038859,
+      "federal_total": 21333038679,
       "federal_by_year": {
         "2016": 3377919894,
         "2017": 3907482577,
@@ -566,13 +566,13 @@
         "2022": 1581097669,
         "2023": 1171522340,
         "2024": 438571366,
-        "2025": 728463067
+        "2025": 728462887
       },
       "federal_momentum": 0.28,
       "top_agencies": [
         {
           "name": "National Aeronautics and Space Administration",
-          "amount": 20436621288.23
+          "amount": 20436621108.23
         },
         {
           "name": "Department of Defense",
@@ -587,7 +587,7 @@
           "amount": 7948017.22
         }
       ],
-      "research_momentum": 1.79,
+      "research_momentum": 1.76,
       "activate_presence": 0.062
     }
   ],
@@ -613,10 +613,10 @@
     "National Aeronautics and Space Administration": {
       "Chemistry & Materials": 202616068.78,
       "Industrial Biotechnology": 21654797.4,
-      "Electronics & Connectivity": 161160393.97,
+      "Electronics & Connectivity": 161160393.94,
       "Energy Storage & Batteries": 8985164.76,
       "Water": 178843784.02,
-      "Space & Aeronautics": 20436621288.23
+      "Space & Aeronautics": 20436621108.23
     },
     "Department of Health and Human Services": {
       "Chemistry & Materials": 159281944.02,
@@ -686,7 +686,7 @@
     "Department of Agriculture": {
       "Climate": 183652190.81,
       "Industrial Biotechnology": 69743424.9,
-      "Food & Agriculture": 935394075.71,
+      "Food & Agriculture": 935344088.89,
       "Carbon Management / CO2e": 7931366.36,
       "Life Science": 144102978.51,
       "Energy Storage & Batteries": 2925262.33
