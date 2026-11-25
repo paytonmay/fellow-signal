@@ -24,3 +24,6 @@ web/.vercel/
 web/next-env.d.ts
 web/tsconfig.tsbuildinfo
 web/.vercel
+
+# Local agent/editor state
+.claude/

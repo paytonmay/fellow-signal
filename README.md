@@ -38,3 +38,11 @@ Static export → no backend, minimal attack surface. Data: Activate's public
 directory, NSF Awards API, SEC EDGAR, OpenAlex. Momentum/whitespace figures are
 directional — trust the ranking over exact magnitudes. See `ROADMAP.md` and
 `docs/research-backlog.md`.
+
+## License and data
+
+The code in this repository is released under the MIT License (see `LICENSE`).
+The license covers the code only. The records under `data/` are drawn from
+Activate's public directory and from public sources (NSF, USAspending, SEC
+EDGAR, OpenAlex) and remain subject to their original owners' terms. This
+project is independent and is not affiliated with or endorsed by Activate.
