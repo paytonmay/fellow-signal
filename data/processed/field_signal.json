@@ -3,113 +3,113 @@
   "fields": [
     {
       "vertical": "Chemistry & Materials",
-      "field_share_recent": 0.01163,
-      "field_momentum": 3.12,
+      "field_share_recent": 0.01384,
+      "field_momentum": 2.84,
       "activate_presence_recent": 0.42,
       "activate_trajectory": 0.9
     },
     {
       "vertical": "Climate",
-      "field_share_recent": 0.01255,
-      "field_momentum": 3.6,
+      "field_share_recent": 0.01423,
+      "field_momentum": 3.33,
       "activate_presence_recent": 0.261,
       "activate_trajectory": 0.64
     },
     {
       "vertical": "Advanced Manufacturing & Robotics",
-      "field_share_recent": 0.00132,
-      "field_momentum": 6.42,
+      "field_share_recent": 0.00156,
+      "field_momentum": 5.62,
       "activate_presence_recent": 0.205,
       "activate_trajectory": 0.82
     },
     {
       "vertical": "Industrial Biotechnology",
-      "field_share_recent": 0.00079,
-      "field_momentum": 2.66,
+      "field_share_recent": 0.0009,
+      "field_momentum": 2.37,
       "activate_presence_recent": 0.182,
       "activate_trajectory": 0.97
     },
     {
       "vertical": "Electronics & Connectivity",
-      "field_share_recent": 0.00041,
-      "field_momentum": 2.47,
+      "field_share_recent": 0.00048,
+      "field_momentum": 2.17,
       "activate_presence_recent": 0.17,
       "activate_trajectory": 0.78
     },
     {
       "vertical": "Computing",
-      "field_share_recent": 0.00182,
-      "field_momentum": 11.03,
+      "field_share_recent": 0.00208,
+      "field_momentum": 9.59,
       "activate_presence_recent": 0.182,
       "activate_trajectory": 1.94
     },
     {
       "vertical": "Food & Agriculture",
-      "field_share_recent": 0.01314,
-      "field_momentum": 3.11,
+      "field_share_recent": 0.0149,
+      "field_momentum": 2.8,
       "activate_presence_recent": 0.176,
       "activate_trajectory": 2.82
     },
     {
       "vertical": "Carbon Management / CO2e",
-      "field_share_recent": 0.00254,
-      "field_momentum": 3.55,
+      "field_share_recent": 0.00304,
+      "field_momentum": 3.2,
       "activate_presence_recent": 0.17,
       "activate_trajectory": 1.36
     },
     {
       "vertical": "Life Science",
-      "field_share_recent": 0.0009,
-      "field_momentum": 3.05,
+      "field_share_recent": 0.00107,
+      "field_momentum": 2.87,
       "activate_presence_recent": 0.142,
       "activate_trajectory": 0.91
     },
     {
       "vertical": "Energy Storage & Batteries",
-      "field_share_recent": 0.00163,
-      "field_momentum": 3.81,
+      "field_share_recent": 0.00186,
+      "field_momentum": 3.49,
       "activate_presence_recent": 0.114,
       "activate_trajectory": 0.73
     },
     {
       "vertical": "Built Environment",
-      "field_share_recent": 0.00969,
-      "field_momentum": 2.67,
+      "field_share_recent": 0.0115,
+      "field_momentum": 2.37,
       "activate_presence_recent": 0.085,
       "activate_trajectory": 0.91
     },
     {
       "vertical": "Energy Generation & Delivery",
-      "field_share_recent": 0.00408,
-      "field_momentum": 3.3,
+      "field_share_recent": 0.00465,
+      "field_momentum": 2.98,
       "activate_presence_recent": 0.08,
       "activate_trajectory": 0.64
     },
     {
       "vertical": "Earth Resources",
-      "field_share_recent": 0.00039,
-      "field_momentum": 3.08,
+      "field_share_recent": 0.00048,
+      "field_momentum": 2.68,
       "activate_presence_recent": 0.085,
       "activate_trajectory": 1.36
     },
     {
       "vertical": "Water",
-      "field_share_recent": 0.00045,
-      "field_momentum": 3.21,
+      "field_share_recent": 0.00054,
+      "field_momentum": 2.92,
       "activate_presence_recent": 0.085,
       "activate_trajectory": 2.73
     },
     {
       "vertical": "Transportation & Mobility",
-      "field_share_recent": 0.00088,
-      "field_momentum": 4.59,
+      "field_share_recent": 0.00106,
+      "field_momentum": 3.98,
       "activate_presence_recent": 0.068,
       "activate_trajectory": null
     },
     {
       "vertical": "Space & Aeronautics",
-      "field_share_recent": 0.00011,
-      "field_momentum": 1.76,
+      "field_share_recent": 0.00013,
+      "field_momentum": 1.6,
       "activate_presence_recent": 0.062,
       "activate_trajectory": null
     }

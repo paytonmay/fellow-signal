@@ -129,14 +129,9 @@
     "agencies": []
   },
   "Intero Biosystems": {
-    "federal_total": 349952,
-    "federal_count": 1,
-    "agencies": [
-      {
-        "name": "Department of Health and Human Services",
-        "amount": 349952
-      }
-    ]
+    "federal_total": 0,
+    "federal_count": 0,
+    "agencies": []
   },
   "KIRA": {
     "federal_total": 0,
@@ -199,14 +194,9 @@
     "agencies": []
   },
   "OsmoPure Technologies": {
-    "federal_total": 1525915,
-    "federal_count": 1,
-    "agencies": [
-      {
-        "name": "National Science Foundation",
-        "amount": 1525915
-      }
-    ]
+    "federal_total": 0,
+    "federal_count": 0,
+    "agencies": []
   },
   "PAGE Technologies": {
     "federal_total": 175000,
@@ -555,13 +545,9 @@
     "agencies": []
   },
   "Solidec": {
-    "federal_total": 1755000,
-    "federal_count": 2,
+    "federal_total": 200000,
+    "federal_count": 1,
     "agencies": [
-      {
-        "name": "National Science Foundation",
-        "amount": 1555000
-      },
       {
         "name": "Department of Energy",
         "amount": 200000
@@ -896,14 +882,9 @@
     ]
   },
   "BluumBio": {
-    "federal_total": 188466,
-    "federal_count": 1,
-    "agencies": [
-      {
-        "name": "Department of Health and Human Services",
-        "amount": 188466
-      }
-    ]
+    "federal_total": 0,
+    "federal_count": 0,
+    "agencies": []
   },
   "Closed Composites": {
     "federal_total": 0,
@@ -1228,12 +1209,12 @@
     "agencies": []
   },
   "Osmoses": {
-    "federal_total": 7203586,
-    "federal_count": 4,
+    "federal_total": 2003810,
+    "federal_count": 3,
     "agencies": [
       {
         "name": "Department of Energy",
-        "amount": 6949771
+        "amount": 1749995
       },
       {
         "name": "National Science Foundation",

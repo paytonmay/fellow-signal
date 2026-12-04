@@ -2,20 +2,20 @@
   "spaces": [
     {
       "vertical": "Chemistry & Materials",
-      "federal_total": 2184762708,
+      "federal_total": 2194836697,
       "federal_by_year": {
-        "2016": 84629339,
-        "2017": 54584270,
-        "2018": 56405496,
-        "2019": 40535435,
-        "2020": 65063030,
-        "2021": 67735988,
-        "2022": 383596158,
-        "2023": 488296274,
-        "2024": 440410825,
+        "2016": 85629300,
+        "2017": 56084190,
+        "2018": 58399432,
+        "2019": 41035047,
+        "2020": 67163177,
+        "2021": 68835830,
+        "2022": 384146108,
+        "2023": 489645584,
+        "2024": 440392134,
         "2025": 503505895
       },
-      "federal_momentum": 7.69,
+      "federal_momentum": 7.54,
       "top_agencies": [
         {
           "name": "National Science Foundation",
@@ -26,20 +26,20 @@
           "amount": 202616068.78
         },
         {
-          "name": "Department of Health and Human Services",
-          "amount": 159281944.02
+          "name": "Department of Defense",
+          "amount": 163636333.89
         },
         {
-          "name": "Department of Commerce",
-          "amount": 157622127.93
+          "name": "Department of Health and Human Services",
+          "amount": 159281944.02
         }
       ],
-      "research_momentum": 3.12,
+      "research_momentum": 2.84,
       "activate_presence": 0.42
     },
     {
       "vertical": "Climate",
-      "federal_total": 3360660441,
+      "federal_total": 3362160441,
       "federal_by_year": {
         "2016": 21104577,
         "2017": 22327794,
@@ -48,11 +48,11 @@
         "2020": 33021856,
         "2021": 65351129,
         "2022": 219732595,
-        "2023": 436555180,
+        "2023": 438055180,
         "2024": 1622888626,
         "2025": 896232261
       },
-      "federal_momentum": 36.55,
+      "federal_momentum": 36.57,
       "top_agencies": [
         {
           "name": "Department of Commerce",
@@ -71,25 +71,25 @@
           "amount": 314300858.22
         }
       ],
-      "research_momentum": 3.6,
+      "research_momentum": 3.33,
       "activate_presence": 0.261
     },
     {
       "vertical": "Advanced Manufacturing & Robotics",
-      "federal_total": 2865334271,
+      "federal_total": 2892165894,
       "federal_by_year": {
         "2016": 19343037,
         "2017": 43993077,
         "2018": 73623793,
         "2019": 94059892,
-        "2020": 635658732,
+        "2020": 636599388,
         "2021": 122846614,
-        "2022": 561199845,
-        "2023": 391282843,
-        "2024": 256717192,
-        "2025": 666609246
+        "2022": 580294425,
+        "2023": 391832383,
+        "2024": 256901717,
+        "2025": 672671568
       },
-      "federal_momentum": 8.12,
+      "federal_momentum": 8.23,
       "top_agencies": [
         {
           "name": "Department of Energy",
@@ -108,7 +108,7 @@
           "amount": 457867436.16
         }
       ],
-      "research_momentum": 6.42,
+      "research_momentum": 5.62,
       "activate_presence": 0.205
     },
     {
@@ -145,29 +145,29 @@
           "amount": 49439575.36
         }
       ],
-      "research_momentum": 2.66,
+      "research_momentum": 2.37,
       "activate_presence": 0.182
     },
     {
       "vertical": "Electronics & Connectivity",
-      "federal_total": 9148528782,
+      "federal_total": 9166791078,
       "federal_by_year": {
         "2016": 278203017,
         "2017": 293594694,
         "2018": 511774058,
-        "2019": 443786717,
-        "2020": 486745549,
+        "2019": 448110254,
+        "2020": 482484799,
         "2021": 796027068,
         "2022": 837500632,
         "2023": 1179933686,
-        "2024": 2124347465,
-        "2025": 2196615896
+        "2024": 2125831288,
+        "2025": 2213331582
       },
       "federal_momentum": 4.15,
       "top_agencies": [
         {
           "name": "Department of Defense",
-          "amount": 6677203411.49
+          "amount": 6695465707.16
         },
         {
           "name": "National Science Foundation",
@@ -182,16 +182,16 @@
           "amount": 341207377.37
         }
       ],
-      "research_momentum": 2.47,
+      "research_momentum": 2.17,
       "activate_presence": 0.17
     },
     {
       "vertical": "Computing",
-      "federal_total": 8453289319,
+      "federal_total": 8453695905,
       "federal_by_year": {
         "2016": 74402507,
         "2017": 58477763,
-        "2018": 74247508,
+        "2018": 74654094,
         "2019": 456264010,
         "2020": 1098694741,
         "2021": 1075095253,
@@ -200,11 +200,11 @@
         "2024": 1492295666,
         "2025": 1313571747
       },
-      "federal_momentum": 8.47,
+      "federal_momentum": 8.46,
       "top_agencies": [
         {
           "name": "Department of Defense",
-          "amount": 1842517964.33
+          "amount": 1842924550.32
         },
         {
           "name": "National Science Foundation",
@@ -219,7 +219,7 @@
           "amount": 496743016.41
         }
       ],
-      "research_momentum": 11.03,
+      "research_momentum": 9.59,
       "activate_presence": 0.182
     },
     {
@@ -256,12 +256,12 @@
           "amount": 124510709.0
         }
       ],
-      "research_momentum": 3.11,
+      "research_momentum": 2.8,
       "activate_presence": 0.176
     },
     {
       "vertical": "Carbon Management / CO2e",
-      "federal_total": 2940872061,
+      "federal_total": 2983766644,
       "federal_by_year": {
         "2016": -151850515,
         "2017": 20783495,
@@ -270,15 +270,15 @@
         "2020": 92246084,
         "2021": 101788356,
         "2022": 91579580,
-        "2023": 231169599,
-        "2024": 652507425,
+        "2023": 230875599,
+        "2024": 695696008,
         "2025": 1844067024
       },
       "federal_momentum": 99.0,
       "top_agencies": [
         {
           "name": "Department of Energy",
-          "amount": 2401524883.93
+          "amount": 2444713466.77
         },
         {
           "name": "Environmental Protection Agency",
@@ -293,7 +293,7 @@
           "amount": 18538853.0
         }
       ],
-      "research_momentum": 3.55,
+      "research_momentum": 3.2,
       "activate_presence": 0.17
     },
     {
@@ -330,25 +330,25 @@
           "amount": 151551769.33
         }
       ],
-      "research_momentum": 3.05,
+      "research_momentum": 2.87,
       "activate_presence": 0.142
     },
     {
       "vertical": "Energy Storage & Batteries",
-      "federal_total": 1514441072,
+      "federal_total": 1519061710,
       "federal_by_year": {
         "2016": 21772148,
         "2017": 7733358,
-        "2018": 42206930,
-        "2019": 18269649,
-        "2020": 23337838,
-        "2021": 20963753,
-        "2022": 20857614,
-        "2023": 623415751,
-        "2024": 50329882,
-        "2025": 685554147
+        "2018": 42409527,
+        "2019": 18355057,
+        "2020": 24337520,
+        "2021": 21163415,
+        "2022": 20947277,
+        "2023": 625350747,
+        "2024": 51451300,
+        "2025": 685541360
       },
-      "federal_momentum": 15.34,
+      "federal_momentum": 15.32,
       "top_agencies": [
         {
           "name": "Department of Energy",
@@ -360,14 +360,14 @@
         },
         {
           "name": "Department of Defense",
-          "amount": 77672180.12
+          "amount": 82292818.94
         },
         {
           "name": "Department of Transportation",
           "amount": 14175391.29
         }
       ],
-      "research_momentum": 3.81,
+      "research_momentum": 3.49,
       "activate_presence": 0.114
     },
     {
@@ -402,12 +402,12 @@
           "amount": 2740000.0
         }
       ],
-      "research_momentum": 2.67,
+      "research_momentum": 2.37,
       "activate_presence": 0.085
     },
     {
       "vertical": "Energy Generation & Delivery",
-      "federal_total": 9314971483,
+      "federal_total": 9314968865,
       "federal_by_year": {
         "2016": 2143115,
         "2017": 30492864,
@@ -417,7 +417,7 @@
         "2021": 89903596,
         "2022": 130972778,
         "2023": 154486567,
-        "2024": 7737848667,
+        "2024": 7737846048,
         "2025": 1052263161
       },
       "federal_momentum": 97.26,
@@ -439,7 +439,7 @@
           "amount": 114959222.59
         }
       ],
-      "research_momentum": 3.3,
+      "research_momentum": 2.98,
       "activate_presence": 0.08
     },
     {
@@ -476,12 +476,12 @@
           "amount": 80386992.7
         }
       ],
-      "research_momentum": 3.08,
+      "research_momentum": 2.68,
       "activate_presence": 0.085
     },
     {
       "vertical": "Water",
-      "federal_total": 11266756219,
+      "federal_total": 11266859821,
       "federal_by_year": {
         "2016": 145388405,
         "2017": 338187960,
@@ -492,7 +492,7 @@
         "2022": 2204819530,
         "2023": 3239408478,
         "2024": 2613317138,
-        "2025": 1661122900
+        "2025": 1661226502
       },
       "federal_momentum": 9.12,
       "top_agencies": [
@@ -506,14 +506,14 @@
         },
         {
           "name": "Department of Defense",
-          "amount": 1041395464.55
+          "amount": 1041499066.55
         },
         {
           "name": "National Science Foundation",
           "amount": 198694141.0
         }
       ],
-      "research_momentum": 3.21,
+      "research_momentum": 2.92,
       "activate_presence": 0.085
     },
     {
@@ -550,12 +550,12 @@
           "amount": 15321112.0
         }
       ],
-      "research_momentum": 4.59,
+      "research_momentum": 3.98,
       "activate_presence": 0.068
     },
     {
       "vertical": "Space & Aeronautics",
-      "federal_total": 21333038679,
+      "federal_total": 21333031997,
       "federal_by_year": {
         "2016": 3377919894,
         "2017": 3907482577,
@@ -565,14 +565,14 @@
         "2021": 1766076128,
         "2022": 1581097669,
         "2023": 1171522340,
-        "2024": 438571366,
+        "2024": 438564685,
         "2025": 728462887
       },
       "federal_momentum": 0.28,
       "top_agencies": [
         {
           "name": "National Aeronautics and Space Administration",
-          "amount": 20436621108.23
+          "amount": 20436614426.86
         },
         {
           "name": "Department of Defense",
@@ -587,7 +587,7 @@
           "amount": 7948017.22
         }
       ],
-      "research_momentum": 1.76,
+      "research_momentum": 1.6,
       "activate_presence": 0.062
     }
   ],
@@ -616,7 +616,20 @@
       "Electronics & Connectivity": 161160393.94,
       "Energy Storage & Batteries": 8985164.76,
       "Water": 178843784.02,
-      "Space & Aeronautics": 20436621108.23
+      "Space & Aeronautics": 20436614426.86
+    },
+    "Department of Defense": {
+      "Chemistry & Materials": 163636333.89,
+      "Advanced Manufacturing & Robotics": 452648734.02,
+      "Industrial Biotechnology": 49439575.36,
+      "Electronics & Connectivity": 6695465707.16,
+      "Computing": 1842924550.32,
+      "Carbon Management / CO2e": 18538853.0,
+      "Life Science": 7435126933.66,
+      "Energy Storage & Batteries": 82292818.94,
+      "Earth Resources": 65473836.4,
+      "Water": 1041499066.55,
+      "Space & Aeronautics": 741281922.55
     },
     "Department of Health and Human Services": {
       "Chemistry & Materials": 159281944.02,
@@ -638,24 +651,11 @@
       "Transportation & Mobility": 4175000.0,
       "Space & Aeronautics": 7948017.22
     },
-    "Department of Defense": {
-      "Chemistry & Materials": 153562345.53,
-      "Advanced Manufacturing & Robotics": 425817111.22,
-      "Industrial Biotechnology": 49439575.36,
-      "Electronics & Connectivity": 6677203411.49,
-      "Computing": 1842517964.33,
-      "Carbon Management / CO2e": 18538853.0,
-      "Life Science": 7435126933.66,
-      "Energy Storage & Batteries": 77672180.12,
-      "Earth Resources": 65473836.4,
-      "Water": 1041395464.55,
-      "Space & Aeronautics": 741281922.55
-    },
     "Department of Energy": {
       "Chemistry & Materials": 61427215.04,
       "Advanced Manufacturing & Robotics": 591052012.99,
       "Electronics & Connectivity": 467395116.96,
-      "Carbon Management / CO2e": 2401524883.93,
+      "Carbon Management / CO2e": 2444713466.77,
       "Energy Storage & Batteries": 1305216906.05,
       "Built Environment": 352591675.01,
       "Energy Generation & Delivery": 1448013933.49,
@@ -687,7 +687,7 @@
       "Climate": 183652190.81,
       "Industrial Biotechnology": 69743424.9,
       "Food & Agriculture": 935344088.89,
-      "Carbon Management / CO2e": 7931366.36,
+      "Carbon Management / CO2e": 7637366.36,
       "Life Science": 144102978.51,
       "Energy Storage & Batteries": 2925262.33
     },

@@ -6333,7 +6333,18 @@
   "Nitricity": [
     {
       "name": "Josh McEnaney",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Josh McEnaney",
+      "institution": null,
+      "training_institution": null,
+      "affiliations": [],
+      "field": "Physics and Astronomy",
+      "works_count": 1,
+      "cited_by_count": 0,
+      "h_index": 0,
+      "pre_founding_topics": [],
+      "first_pub_year": 2022,
+      "years_to_founding": -2
     },
     {
       "name": "Jay Schwalbe",
@@ -7389,7 +7400,30 @@
   "Antora Energy": [
     {
       "name": "David Bierman",
-      "resolved": false
+      "resolved": true,
+      "display_name": "David M. Bierman",
+      "institution": "Massachusetts Institute of Technology",
+      "training_institution": "Massachusetts Institute of Technology",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "type": "education",
+          "country": "US",
+          "since": 2013
+        }
+      ],
+      "field": "Physics and Astronomy",
+      "works_count": 27,
+      "cited_by_count": 2627,
+      "h_index": 12,
+      "pre_founding_topics": [
+        "Thermal Radiation and Cooling Technologies",
+        "Iron oxide chemistry and applications",
+        "Solar Thermal and Photovoltaic Systems",
+        "solar cell performance optimization"
+      ],
+      "first_pub_year": 2013,
+      "years_to_founding": 5
     },
     {
       "name": "Justin Briggs",
@@ -8296,7 +8330,61 @@
   "Mosaic Materials": [
     {
       "name": "Thomas McDonald",
-      "resolved": false
+      "resolved": true,
+      "display_name": "Thomas M. McDonald",
+      "institution": "University of California, Berkeley",
+      "training_institution": "Northwestern University",
+      "affiliations": [
+        {
+          "name": "Northwestern University",
+          "type": "education",
+          "country": "US",
+          "since": 2007
+        },
+        {
+          "name": "University of California, Berkeley",
+          "type": "education",
+          "country": "US",
+          "since": 2010
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "type": "facility",
+          "country": "US",
+          "since": 2013
+        },
+        {
+          "name": "University of California System",
+          "type": "education",
+          "country": "US",
+          "since": 2015
+        },
+        {
+          "name": "Pacific Northwest National Laboratory",
+          "type": "facility",
+          "country": "US",
+          "since": 2017
+        },
+        {
+          "name": "Radboud University Nijmegen",
+          "type": "education",
+          "country": "NL",
+          "since": 2017
+        }
+      ],
+      "field": "Chemistry",
+      "works_count": 48,
+      "cited_by_count": 12312,
+      "h_index": 18,
+      "pre_founding_topics": [
+        "Crystal Structures and Properties",
+        "Carbon Dioxide Capture Technologies",
+        "Metal-Organic Frameworks: Synthesis and Applications",
+        "Covalent Organic Framework Applications",
+        "Crystal structures of chemical compounds"
+      ],
+      "first_pub_year": 2007,
+      "years_to_founding": 8
     },
     {
       "name": "Steven Kaye",

@@ -294,12 +294,12 @@
       {
         "source": "NSF",
         "awardee": "FOURIER LLC",
-        "amount": 312379,
+        "amount": 1243737,
         "title": "SBIR Phase II: Thermoformable Technical Ceramics for Thermal Management Solutions - Scaled Manufacturing Viability",
         "date": "09/01/2026"
       }
     ],
-    "nsf_total": 312379,
+    "nsf_total": 1243737,
     "nsf_count": 1,
     "edgar_formD": 15,
     "has_outcome": true
@@ -390,7 +390,7 @@
     ],
     "nsf_total": 150000,
     "nsf_count": 1,
-    "edgar_formD": 54,
+    "edgar_formD": 56,
     "has_outcome": true
   },
   {
@@ -505,8 +505,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 0,
-    "has_outcome": false
+    "edgar_formD": 2,
+    "has_outcome": true
   },
   {
     "slug": "nextset-materials",
@@ -536,12 +536,12 @@
       {
         "source": "NSF",
         "awardee": "OSMOPURE TECHNOLOGIES, INC",
-        "amount": 1525915,
+        "amount": 1500681,
         "title": "SBIR Fast-Track: Scaling Up Pressure-Driven Distillation for Ultrapure Water Production",
         "date": "09/01/2025"
       }
     ],
-    "nsf_total": 1525915,
+    "nsf_total": 1500681,
     "nsf_count": 1,
     "edgar_formD": 0,
     "has_outcome": true
@@ -680,7 +680,7 @@
     ],
     "nsf_total": 305000,
     "nsf_count": 1,
-    "edgar_formD": 0,
+    "edgar_formD": 1,
     "has_outcome": true
   },
   {
@@ -1193,7 +1193,7 @@
       {
         "source": "NSF",
         "awardee": "NEXTGLASS LLC",
-        "amount": 312482,
+        "amount": 1249929,
         "title": "SBIR Phase II: Low-Cost, High-Performance, Vacuum Insulated Glass Window",
         "date": "09/01/2026"
       },
@@ -1205,7 +1205,7 @@
         "date": "08/01/2023"
       }
     ],
-    "nsf_total": 568482,
+    "nsf_total": 1505929,
     "nsf_count": 2,
     "edgar_formD": 1,
     "has_outcome": true
@@ -1318,8 +1318,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 0,
-    "has_outcome": false
+    "edgar_formD": 13,
+    "has_outcome": true
   },
   {
     "slug": "rapid-radicals-technology",
@@ -1514,12 +1514,12 @@
       {
         "source": "NSF",
         "awardee": "SOLIDEC INC.",
-        "amount": 1555000,
+        "amount": 1490903,
         "title": "SBIR Fast-Track: Direct Electrochemical Generation of Caustic Peroxide in a Porous Solid Electrolyte Reactor for Onsite Applications",
         "date": "09/01/2025"
       }
     ],
-    "nsf_total": 1555000,
+    "nsf_total": 1490903,
     "nsf_count": 1,
     "edgar_formD": 0,
     "has_outcome": true
@@ -1719,7 +1719,7 @@
     ],
     "nsf_total": 274094,
     "nsf_count": 1,
-    "edgar_formD": 1,
+    "edgar_formD": 0,
     "has_outcome": true
   },
   {
@@ -1852,7 +1852,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 316,
+    "edgar_formD": 317,
     "has_outcome": true
   },
   {
@@ -1971,7 +1971,7 @@
       {
         "source": "NSF",
         "awardee": "JUNO PROPULSION INC.",
-        "amount": 312500,
+        "amount": 1206649,
         "title": "SBIR Phase II: Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
         "date": "09/01/2026"
       },
@@ -1983,7 +1983,7 @@
         "date": "09/15/2024"
       }
     ],
-    "nsf_total": 587469,
+    "nsf_total": 1481618,
     "nsf_count": 2,
     "edgar_formD": 0,
     "has_outcome": true
@@ -2000,7 +2000,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 2,
+    "edgar_formD": 3,
     "has_outcome": true
   },
   {
@@ -2123,7 +2123,7 @@
     ],
     "nsf_total": 1731999,
     "nsf_count": 1,
-    "edgar_formD": 544,
+    "edgar_formD": 545,
     "has_outcome": true
   },
   {
@@ -2388,7 +2388,7 @@
       {
         "source": "NSF",
         "awardee": "AEPNUS TECHNOLOGY INC",
-        "amount": 310240,
+        "amount": 1240154,
         "title": "SBIR Phase II: Novel electrolyzer architectures to enable low-cost chemical manufacturing at industrial scales",
         "date": "09/01/2026"
       },
@@ -2400,7 +2400,7 @@
         "date": "09/15/2023"
       }
     ],
-    "nsf_total": 585226,
+    "nsf_total": 1515140,
     "nsf_count": 2,
     "edgar_formD": 0,
     "has_outcome": true
@@ -2580,7 +2580,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 3,
+    "edgar_formD": 4,
     "has_outcome": true
   },
   {
@@ -2594,8 +2594,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 1,
-    "has_outcome": true
+    "edgar_formD": 0,
+    "has_outcome": false
   },
   {
     "slug": "orien-energy",
@@ -3542,7 +3542,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 1908,
+    "edgar_formD": 1912,
     "has_outcome": true
   },
   {
@@ -3699,7 +3699,7 @@
     ],
     "nsf_total": 256000,
     "nsf_count": 1,
-    "edgar_formD": 8,
+    "edgar_formD": 12,
     "has_outcome": true
   },
   {
@@ -3771,7 +3771,7 @@
       {
         "source": "NSF",
         "awardee": "PERCEPTRA TECHNOLOGIES, INC.",
-        "amount": 462377,
+        "amount": 1249508,
         "title": "SBIR Phase II: High-Performance Integrated Photonic Raman Analyzers",
         "date": "09/01/2026"
       },
@@ -3783,7 +3783,7 @@
         "date": "09/15/2024"
       }
     ],
-    "nsf_total": 737377,
+    "nsf_total": 1524508,
     "nsf_count": 2,
     "edgar_formD": 0,
     "has_outcome": true
@@ -3799,8 +3799,8 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 1,
-    "has_outcome": true
+    "edgar_formD": 0,
+    "has_outcome": false
   },
   {
     "slug": "skygig",
@@ -4110,7 +4110,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 43,
+    "edgar_formD": 44,
     "has_outcome": true
   },
   {
@@ -4310,7 +4310,7 @@
     "nsf_awards": [],
     "nsf_total": 0,
     "nsf_count": 0,
-    "edgar_formD": 272,
+    "edgar_formD": 275,
     "has_outcome": true
   },
   {
